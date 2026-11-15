@@ -266,11 +266,11 @@ Utilizzando l'algoritmo \textit{Gradient Boosting} si hanno i seguenti risultati
     \begin{tabular}{|l|c|c|c|c|}
         \hline
         \textbf{Classe} & \textbf{Precision} & \textbf{Recall} & \textbf{F1-Score} & \textbf{Supporto} \\ \hline
-        Prezzo $>$ 0    & 0.97 & 0.99 & 0.98 & 84396 \\ \hline
-        Prezzo $\leq$ 0 & 0.74 & 0.31 & 0.43 & 5631  \\ \hline
-        \textit{Accuracy}     & \multicolumn{2}{c|}{} & 0.96 & 90027 \\ \hline
-        \textit{Macro avg}    & 0.86 & 0.65 & 0.71 & 90027 \\ \hline
-        \textit{Weighted avg} & 0.95 & 0.96 & 0.95 & 90027 \\ \hline
+        Prezzo $>$ 0    & 0.99 & 0.87 & 0.92 & 84396 \\ \hline
+        Prezzo $\leq$ 0 & 0.29 & 0.82 & 0.43 & 5631  \\ \hline
+        \textit{Accuracy}     & \multicolumn{2}{c|}{} & 0.86 & 90027 \\ \hline
+        \textit{Macro avg}    & 0.64 & 0.84 & 0.68 & 90027 \\ \hline
+        \textit{Weighted avg} & 0.94 & 0.86 & 0.89 & 90027 \\ \hline
     \end{tabular}
 \end{table}
 
@@ -282,12 +282,11 @@ Utilizzando l'algoritmo \textit{Gradient Boosting} si hanno i seguenti risultati
 \end{figure}
 
 
-Il quinto algoritmo analizzato per il Task 1 è il \textbf{Gradient Boosting}, un modello di \textit{ensemble} basato sul boosting sequenziale di alberi decisionali deboli (\textit{weak learners}). L'algoritmo costruisce iterativamente gli alberi in modo tale che ciascun nuovo albero corregga gli errori residui commessi dai precedenti, minimizzando una funzione di perdita differenziabile.
+Il quinto algoritmo analizzato per il Task 1 è il Gradient Boosting, un modello di ensemble basato sul boosting sequenziale di alberi decisionali deboli (\textit{weak learners}). L'algoritmo costruisce iterativamente gli alberi in modo tale che ciascun nuovo albero corregga gli errori residui commessi dai precedenti, minimizzando una funzione di perdita differenziabile.
 
-Nel contesto del Task 1, il Gradient Boosting standard non dispone di un parametro nativo \texttt{class\_weight}. Per colmare questa lacuna e gestire il forte sbilanciamento delle classi, in fase di addestramento è stata applicata una penalizzazione esplicita tramite vettori di pesi (\textit{sample weights}), assegnando un peso maggiore agli errori commessi sulla classe minoritaria dei prezzi negativi. 
+Nel contesto del Task 1, il Gradient Boosting standard non dispone di un parametro nativo \texttt{class\_weight}. Per colmare questa lacuna e gestire il forte sbilanciamento delle classi, in fase di addestramento è stata applicata una penalizzazione esplicita tramite vettori di pesi (\textit{sample weights}), assegnando un peso maggiore agli errori commessi sulla classe minoritaria dei prezzi nulli o negativi.
 
-I risultati evidenziano un'elevata \textit{Precision} ($74\%$), segno che il modello è molto affidabile quando prevede un crollo di prezzo, affiancata tuttavia da una \textit{Recall} contenuta ($31\%$), confermando la necessità di valutare ulteriori strategie di bilanciamento (quali l'oversampling) descritte nella sezione successiva.
-
+I risultati ottenuti con la soglia decisionale standard ($p = 0{,}5$) evidenziano un'elevata \textbf{Recall (82\%)}, segno che la penalizzazione tramite pesi consente al modello di intercettare la grande maggioranza dei crolli di prezzo reali (4.607 istanze individuate su 5.631). A questa elevata sensibilità si affianca tuttavia una \textbf{Precision contenuta (29\%)} --- con un F1-Score pari al \textbf{43\%} e un'Accuracy globale dell'\textbf{86\%} --- dovuta all'elevato numero di falsi allarmi (11.144 falsi positivi). Tale comportamento conferma la necessità di intervenire sulla calibrazione della soglia di classificazione, strategia approfondita nella sezione successiva.
 \section{T1: Gradient Boosting con Ottimizzazione della Soglia}
 \label{sec:t1_gradient_boosting_soglia}
 
