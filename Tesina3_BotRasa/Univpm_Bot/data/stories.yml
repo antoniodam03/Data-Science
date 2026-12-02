@@ -1,0 +1,82 @@
+version: "3.1"
+
+stories:
+
+  - story: Saluto, piano del primo anno e domanda sul docente
+    steps:
+      - intent: saluto
+      - action: utter_saluto
+      - intent: chiedi_piano_anno
+        entities:
+          - anno: "1"
+      - slot_was_set:
+          - anno: "1"
+      - action: action_piano_anno
+      - intent: chiedi_info_esame
+        entities:
+          - esame: intelligenza_artificiale
+      - slot_was_set:
+          - esame: intelligenza_artificiale
+      - action: action_info_esame
+      - intent: chiedi_docente
+      - action: action_info_esame
+
+  - story: Domande di approfondimento su un esame
+    steps:
+      - intent: chiedi_modalita_esame
+        entities:
+          - esame: programmazione_avanzata
+      - slot_was_set:
+          - esame: programmazione_avanzata
+      - action: action_info_esame
+      - intent: chiedi_prerequisiti
+      - action: action_info_esame
+      - intent: chiedi_testi
+      - action: action_info_esame
+      - intent: ringraziamento
+      - action: utter_prego
+
+  - story: Confronto e poi richiesta di consiglio
+    steps:
+      - intent: chiedi_confronto
+        entities:
+          - esame: intelligenza_artificiale
+          - esame: big_data_analytics_ml
+      - action: action_confronta_esami
+      - intent: chiedi_consiglio
+      - action: form_consulenza
+      - active_loop: form_consulenza
+      - slot_was_set:
+          - requested_slot: ambito_interesse
+      - intent: inform
+        entities:
+          - ambito: ai_dati
+      - slot_was_set:
+          - ambito_interesse: ai_dati
+      - slot_was_set:
+          - requested_slot: stile_preferito
+      - intent: inform
+        entities:
+          - stile: pratico
+      - slot_was_set:
+          - stile_preferito: pratico
+      - slot_was_set:
+          - requested_slot: semestre_preferito
+      - intent: inform
+        entities:
+          - ciclo: indifferente
+      - slot_was_set:
+          - semestre_preferito: indifferente
+      - slot_was_set:
+          - requested_slot: null
+      - active_loop: null
+      - action: action_consiglia_esami
+
+  - story: Filtro per caratteristiche e poi menu
+    steps:
+      - intent: chiedi_filtro_esami
+        entities:
+          - caratteristica: progetto
+      - action: action_filtra_esami
+      - intent: torna_menu
+      - action: utter_menu

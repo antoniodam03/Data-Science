@@ -1,0 +1,927 @@
+version: "3.1"
+
+nlu:
+- intent: start
+  examples: |
+    - /start
+    - start
+    - avvia il bot
+    - inizia
+    - apri il menu iniziale
+
+- intent: saluto
+  examples: |
+    - ciao
+    - buongiorno
+    - buonasera
+    - salve
+    - hey
+    - ehi
+    - hello
+    - buondì
+    - buon pomeriggio
+    - ciao bot
+    - ciao a tutti
+    - salve a tutti
+
+- intent: addio
+  examples: |
+    - arrivederci
+    - a presto
+    - alla prossima
+    - buonanotte
+    - ci sentiamo
+    - addio
+    - a dopo
+    - bye
+    - grazie e arrivederci
+    - ci vediamo
+    - buona giornata
+
+- intent: ringraziamento
+  examples: |
+    - grazie
+    - grazie mille
+    - ti ringrazio
+    - perfetto grazie
+    - ottimo grazie
+    - gentilissimo
+    - molto utile
+    - grazie dell'aiuto
+    - grazie ancora
+    - ok grazie
+
+- intent: aiuto
+  examples: |
+    - cosa sai fare
+    - come funzioni
+    - aiuto
+    - help
+    - a cosa servi
+    - cosa puoi fare
+    - chi sei
+    - come ti uso
+    - come posso usarti
+    - che funzioni hai
+    - quali comandi ci sono
+    - puoi aiutarmi
+
+- intent: torna_menu
+  examples: |
+    - menu
+    - torna al menu
+    - mostra il menu
+    - indietro
+    - torna indietro
+    - opzioni
+    - mostrami le opzioni
+    - ricominciamo
+    - ricomincia
+    - apri il menu
+
+- intent: annulla
+  examples: |
+    - annulla
+    - lascia perdere
+    - non importa
+    - basta così
+    - stop
+    - cancella
+    - fermati
+    - non voglio più
+    - lasciamo stare
+    - interrompi
+
+- intent: out_of_scope
+  examples: |
+    - quanto costano le tasse
+    - come mi iscrivo
+    - orari delle lezioni
+    - dov'è la segreteria
+    - che tempo fa oggi
+    - raccontami una barzelletta
+    - chi ha vinto la partita
+    - ricetta della carbonara
+    - quando sono gli appelli d'esame
+    - come si paga la retta
+    - mensa universitaria
+    - alloggi per studenti
+    - come arrivo in università
+    - scadenza immatricolazione
+    - borse di studio
+    - come cambio corso di laurea
+    - bando erasmus
+    - dove posso mangiare ad Ancona
+    - che ore sono
+    - consigliami un film
+
+- intent: chiedi_piano_anno
+  examples: |
+    - piano del [primo anno](anno)
+    - che esami ci sono al [primo anno](anno)
+    - mostrami il [primo anno](anno)
+    - esami del [secondo anno](anno)
+    - cosa devo fare al [secondo anno](anno)
+    - com'è fatto il [secondo anno](anno)
+    - piano di studi [1° anno](anno)
+    - quali esami ci sono nel [1° anno](anno)
+    - piano del [1° anno](anno)
+    - che esami ci sono al [2° anno](anno)
+    - mostrami il [2° anno](anno)
+    - esami del [2° anno](anno)
+    - cosa devo fare al [anno 1](anno)
+    - com'è fatto il [anno 1](anno)
+    - piano di studi [anno 1](anno)
+    - quali esami ci sono nel [anno 2](anno)
+    - piano del [anno 2](anno)
+    - che esami ci sono al [anno 2](anno)
+    - voglio vedere il piano
+    - mostrami il piano di studi
+    - com'è strutturato il corso di laurea
+    - che esami ci sono
+
+- intent: chiedi_info_esame
+  examples: |
+    - parlami di [Organizzazione Impresa](esame)
+    - info su [Paradigmi di programmazione](esame)
+    - dimmi qualcosa su [MPRAI](esame)
+    - cos'è [Computer Graphics](esame)
+    - di cosa tratta [Linguaggi](esame)
+    - dettagli su [SSB](esame)
+    - voglio sapere di più su [RTOS](esame)
+    - scheda di [Sistemi Operativi](esame)
+    - che corso è [Lab Meccatronica](esame)
+    - vorrei informazioni su [Tesi magistrale](esame)
+    - mi racconti [Meccanica delle Macchine Automatiche](esame)
+    - [Stage](esame)
+    - parlami di [CAOAP](esame)
+    - info su [Blockchain](esame)
+    - dimmi qualcosa su [Spagnolo](esame)
+    - cos'è [Digital Adaptive Circuits and Learning Systems](esame)
+    - di cosa tratta [Controllo Avanzato](esame)
+    - dettagli su [Dissertazione](esame)
+    - voglio sapere di più su [CVDL](esame)
+    - scheda di [Advanced Cybersecurity for IT](esame)
+    - che corso è [Organizzazione dell'Impresa](esame)
+    - vorrei informazioni su [FMI](esame)
+    - mi racconti [CPS](esame)
+    - [Reti di Petri](esame)
+    - parlami di [Ricerca Operativa](esame)
+    - info su [PM e BI](esame)
+    - info su un esame
+    - voglio informazioni su un esame
+    - parlami di un esame
+    - dettagli su un corso
+
+- intent: chiedi_docente
+  examples: |
+    - chi insegna [Tirocinio](esame)
+    - chi è il docente di [Laboratorio di Meccatronica e Sistemi Cyber-Physical](esame)
+    - chi tiene il corso di [Intelligenza Artificiale](esame)
+    - professore di [NoSQL](esame)
+    - chi è il prof di [Dynamics and Control of Intelligent Robots and Vehicles](esame)
+    - di chi è il corso [Computer Vision](esame)
+    - docente [Machine Learning](esame)
+    - chi è il titolare di [Computer Vision e Deep Learning](esame)
+    - chi insegna [Cybersecurity for Networks](esame)
+    - chi è il docente di [BDAML](esame)
+    - chi tiene il corso di [CfN](esame)
+    - professore di [FCO](esame)
+    - chi è il prof di [Fisica Moderna](esame)
+    - di chi è il corso [Big Data Analytics e Machine Learning](esame)
+    - docente [Fisica Moderna per l'Ingegneria](esame)
+    - chi è il titolare di [Ethical Hacking](esame)
+    - chi insegna [Cyber-Physical](esame)
+    - chi è il docente di [DCIRV](esame)
+    - chi tiene il corso di [DACLS](esame)
+    - professore di [Learning Systems](esame)
+    - e il docente?
+    - chi lo insegna?
+    - chi è il professore?
+
+- intent: chiedi_modalita_esame
+  examples: |
+    - come funziona l'esame di [Robotica](esame)
+    - come si svolge l'esame di [Big Data](esame)
+    - com'è l'esame di [Meccatronica](esame)
+    - come si fa l'esame di [Computer Graphics e Multimedia](esame)
+    - [Dynamics and Control](esame) esame scritto o orale
+    - come viene valutato [RO2](esame)
+    - come si calcola il voto di [EH](esame)
+    - modalità d'esame di [Manutenzione Preventiva per la Robotica e l'Automazione Intelligente](esame)
+    - che esame è [CSAL](esame)
+    - [Meccanica Macchine Automatiche](esame) ha il progetto?
+    - com'è l'esame di [Database](esame), difficile?
+    - come funziona l'esame di [ML](esame)
+    - come si svolge l'esame di [PMBI](esame)
+    - com'è l'esame di [GenAI](esame)
+    - come si fa l'esame di [Diagnosi e prognosi guasti](esame)
+    - [Prova Finale](esame) esame scritto o orale
+    - come viene valutato [Kalman](esame)
+    - come si calcola il voto di [Prog Avanzata](esame)
+    - modalità d'esame di [Controllo ottimo](esame)
+    - che esame è [OI](esame)
+    - [SOD](esame) ha il progetto?
+    - com'è l'esame di [Francese](esame), difficile?
+    - come funziona l'esame di [Sicurezza delle reti](esame)
+    - come si svolge l'esame di [Penetration testing](esame)
+    - come funziona l'esame?
+    - com'è l'esame?
+    - come si svolge l'esame?
+    - è scritto o orale?
+
+- intent: chiedi_prerequisiti
+  examples: |
+    - quali sono i prerequisiti di [Ricerca Operativa 2](esame)
+    - cosa devo sapere per [Filtraggio e Controllo Ottimi di Sistemi Stocastici](esame)
+    - servono basi per [Programmazione Avanzata](esame)
+    - prerequisiti [PA](esame)
+    - che conoscenze servono per [Lingua Straniera Livello Avanzato](esame)
+    - propedeuticità di [MMA](esame)
+    - cosa serve sapere prima di [NLP](esame)
+    - per [Advanced Cybersecurity](esame) servono delle basi?
+    - quali sono i prerequisiti di [Linguaggi di Programmazione](esame)
+    - cosa devo sapere per [Natural Language Processing e Generative AI](esame)
+    - servono basi per [Controllo non Lineare](esame)
+    - prerequisiti [ACIT](esame)
+    - che conoscenze servono per [Data Mining](esame)
+    - propedeuticità di [Sistemi di Azionamento per l'Automazione e la Robotica](esame)
+    - cosa serve sapere prima di [CNL](esame)
+    - per [Project Management e Business Intelligence](esame) servono delle basi?
+    - quali sono i prerequisiti di [Multimedia](esame)
+    - cosa devo sapere per [Sistemi di Azionamento](esame)
+    - servono basi per [Hacking](esame)
+    - prerequisiti [CGM](esame)
+    - e i prerequisiti?
+    - servono delle basi?
+    - cosa devo sapere prima?
+
+- intent: chiedi_programma
+  examples: |
+    - qual è il programma di [Deep Learning](esame)
+    - cosa si studia in [Azionamenti elettrici](esame)
+    - di cosa parla [Real-time](esame)
+    - argomenti di [LdP](esame)
+    - cosa si fa a [Controllo Avanzato, Ottimizzazione e Analisi di Processi](esame)
+    - contenuti di [Robot e veicoli](esame)
+    - che argomenti tratta [Manutenzione Preventiva](esame)
+    - cosa si impara in [Generative AI](esame)
+    - programma di [Laurea](esame)
+    - qual è il programma di [Circuiti adattativi](esame)
+    - cosa si studia in [Software Security and Blockchain](esame)
+    - di cosa parla [IA](esame)
+    - argomenti di [Azionamenti](esame)
+    - cosa si fa a [NGD](esame)
+    - contenuti di [Business Intelligence](esame)
+    - che argomenti tratta [Visione artificiale](esame)
+    - cosa si impara in [Tesi](esame)
+    - programma di [Org Impresa](esame)
+    - qual è il programma di [Crittografia](esame)
+    - cosa si studia in [Cybersecurity IT](esame)
+    - e il programma?
+    - cosa si studia?
+    - che argomenti ci sono?
+
+- intent: chiedi_periodo
+  examples: |
+    - in che semestre è [Sistemi Operativi Dedicati](esame)
+    - quando si tiene [Lingua](esame)
+    - [New Generation Databases](esame) è al primo o al secondo semestre
+    - quando si svolge [Tedesco](esame)
+    - in che periodo è [AI](esame)
+    - quando inizia [Software Security](esame)
+    - [Filtraggio e Controllo](esame) in che semestre si fa
+    - in che semestre è [MPC](esame)
+    - quando si tiene [Project Management](esame)
+    - [Inglese](esame) è al primo o al secondo semestre
+    - quando si svolge [Tirocinio formativo](esame)
+    - in che periodo è [Organizzazione Impresa](esame)
+    - quando inizia [Paradigmi di programmazione](esame)
+    - [MPRAI](esame) in che semestre si fa
+    - in che semestre è [Computer Graphics](esame)
+    - quando si tiene [Linguaggi](esame)
+    - [SSB](esame) è al primo o al secondo semestre
+    - quando si svolge [RTOS](esame)
+    - e in che semestre?
+    - quando si tiene?
+    - in che periodo è?
+
+- intent: chiedi_testi
+  examples: |
+    - che libri servono per [Sistemi Operativi](esame)
+    - testi di [Lab Meccatronica](esame)
+    - bibliografia di [Tesi magistrale](esame)
+    - quali libri per [Meccanica delle Macchine Automatiche](esame)
+    - su cosa si studia [Stage](esame)
+    - libri di [CAOAP](esame)
+    - testi consigliati per [Blockchain](esame)
+    - che libri servono per [Spagnolo](esame)
+    - testi di [Digital Adaptive Circuits and Learning Systems](esame)
+    - bibliografia di [Controllo Avanzato](esame)
+    - quali libri per [Dissertazione](esame)
+    - su cosa si studia [CVDL](esame)
+    - libri di [Advanced Cybersecurity for IT](esame)
+    - testi consigliati per [Organizzazione dell'Impresa](esame)
+    - che libri servono per [FMI](esame)
+    - testi di [CPS](esame)
+    - bibliografia di [Reti di Petri](esame)
+    - quali libri per [Ricerca Operativa](esame)
+    - e i libri?
+    - che testi servono?
+    - quali libri servono?
+
+- intent: chiedi_scelte_obbligate
+  examples: |
+    - quanti esami devo scegliere
+    - quali esami sono a scelta
+    - quali sono gli esami obbligatori
+    - devo scegliere degli esami?
+    - quali esami posso scegliere
+    - come sono strutturate le scelte
+    - quanti crediti a scelta ho
+    - 3 su 7
+    - esami opzionali
+    - quali sono gli esami fissi
+    - cosa devo scegliere
+    - quali esami sono obbligatori
+    - quali sono le scelte da fare
+    - quanti esami posso scegliere tra quelli caratterizzanti
+
+- intent: chiedi_esami_scelta_libera
+  examples: |
+    - quali sono gli esami a scelta libera
+    - che esami posso scegliere liberamente
+    - esami a libera scelta
+    - quali corsi di altri corsi di laurea posso scegliere
+    - cosa posso scegliere con i 9 crediti liberi
+    - corsi a scelta dello studente
+    - esami fuori piano
+    - crediti liberi
+    - quali esami OL
+    - posso scegliere esami di altri corsi di laurea
+    - che esami posso prendere a scelta libera
+    - quali sono i corsi che posso scegliere come esame libero
+
+- intent: chiedi_tirocinio_tesi
+  examples: |
+    - come funziona il tirocinio
+    - quanti crediti vale la tesi
+    - come si fa la tesi
+    - voglio informazioni sul tirocinio
+    - quante ore è il tirocinio
+    - come funziona la prova finale
+    - come si calcola il voto di laurea
+    - devo fare il tirocinio?
+    - info sulla tesi
+    - quanto vale la prova finale
+    - come si svolge la discussione della tesi
+    - stage
+    - come si calcola il voto finale di laurea
+    - posso fare la tesi in inglese
+
+- intent: chiedi_filtro_esami
+  examples: |
+    - quali esami hanno il [progetto](caratteristica)
+    - esami con [progetto di gruppo](caratteristica)
+    - quali esami sono [solo orali](caratteristica)
+    - esami con [scritto](caratteristica)
+    - quali esami ci sono nel [primo semestre](ciclo)
+    - esami del [secondo semestre](ciclo)
+    - esami con [laboratorio](caratteristica)
+    - esami con [progetto](caratteristica) nel [secondo semestre](ciclo)
+    - quali esami del [primo semestre](ciclo) sono [solo orali](caratteristica)
+    - elenca gli esami del [secondo semestre](ciclo)
+    - ci sono esami con [lavoro di gruppo](caratteristica)
+    - esami con [prova scritta](caratteristica)
+    - quali esami hanno [esercitazioni in laboratorio](caratteristica)
+    - vorrei esami con [progetti](caratteristica) nel [primo semestre](ciclo)
+    - esami [orali](caratteristica)
+    - esami del [1° semestre](ciclo)
+    - esami del [2° semestre](ciclo) con [progetto di gruppo](caratteristica)
+    - quali esami si fanno nel [semestre 1](ciclo)
+
+- intent: chiedi_confronto
+  examples: |
+    - confronta [PM e BI](esame) e [Tirocinio](esame)
+    - differenza tra [Laboratorio di Meccatronica e Sistemi Cyber-Physical](esame) e [Intelligenza Artificiale](esame)
+    - meglio [NoSQL](esame) o [Dynamics and Control of Intelligent Robots and Vehicles](esame)
+    - [Computer Vision](esame) oppure [Machine Learning](esame)
+    - che differenza c'è tra [Computer Vision e Deep Learning](esame) e [Cybersecurity for Networks](esame)
+    - quale scelgo tra [BDAML](esame) e [CfN](esame)
+    - [FCO](esame) vs [Fisica Moderna](esame)
+    - [Big Data Analytics e Machine Learning](esame) o [Fisica Moderna per l'Ingegneria](esame), quale conviene
+    - confronta [Ethical Hacking](esame) e [Cyber-Physical](esame)
+    - differenza tra [DCIRV](esame) e [DACLS](esame)
+    - meglio [Learning Systems](esame) o [Robotica](esame)
+    - [Big Data](esame) oppure [Meccatronica](esame)
+    - che differenza c'è tra [Computer Graphics e Multimedia](esame) e [Dynamics and Control](esame)
+    - quale scelgo tra [RO2](esame) e [EH](esame)
+    - [Manutenzione Preventiva per la Robotica e l'Automazione Intelligente](esame) vs [CSAL](esame)
+    - [Meccanica Macchine Automatiche](esame) o [Database](esame), quale conviene
+    - Confronta [Advanced Cybersecurity for IT](esame) e [Natural Language Processing e Generative AI](esame) per modalità d'esame e semestre
+    - Confronta gli esami di [Advanced Cybersecurity for IT](esame) e [Natural Language Processing e Generative AI](esame): modalità d'esame e semestre
+    - Metti a confronto [ACIT](esame) e [NLP](esame), considerando CFU, semestre e prova finale
+    - Quali differenze ci sono tra [Intelligenza Artificiale](esame) e [Big Data Analytics e Machine Learning](esame) per esame e semestre?
+
+- intent: chiedi_consiglio
+  examples: |
+    - consigliami gli esami
+    - che esami mi consigli
+    - non so quali esami scegliere
+    - aiutami a scegliere gli esami
+    - quali esami mi conviene scegliere
+    - consigliami
+    - mi aiuti a scegliere il percorso
+    - vorrei un consiglio sugli esami
+    - che esami scelgo se mi interessa [sicurezza informatica](ambito)
+    - mi interessa [AI e dati](ambito), cosa scelgo
+    - mi piace [software e programmazione](ambito) che esami mi consigli
+    - vorrei esami più [pratici](stile)
+    - mi interessa [controllo e robotica](ambito), che esami mi consigli
+    - ho voglia di esami [teorici](stile), cosa mi consigli
+    - che esami prendere se mi piace la [cybersecurity](ambito)
+    - che esami mi consigli per lavorare nel [sviluppo software](ambito)
+    - Creami un piano di studi completo orientato all'intelligenza artificiale
+    - Vorrei un curriculum completo per [AI e dati](ambito)
+    - Suggerisci gli esami per un percorso magistrale focalizzato su [intelligenza artificiale e dati](ambito)
+    - Fammi un piano ad hoc per un curriculum in [AI e dati](ambito)
+    - Creami un piano completo incentrato su [AI e dati](ambito), con esami [pratici](stile) e semestre [indifferente](ciclo)
+    - Creami un piano completo rispettando le regole del corso e orientato all'intelligenza artificiale, preferibilmente [pratico](stile) e con semestre [indifferente](ciclo)
+    - Preparami un curriculum per [AI e dati](ambito), preferisco esami [pratici](stile) nel [secondo semestre](ciclo)
+    - Vorrei un piano di studi orientato alla [cybersecurity](ambito), con corsi [teorici](stile) nel [primo semestre](ciclo)
+    - Suggeriscimi un percorso completo di [AI e dati](ambito), più [teorico](stile), senza preferenze sul semestre
+
+- intent: inform
+  examples: |
+    - [AI e dati](ambito)
+    - mi interessa [controllo e robotica](ambito)
+    - [sicurezza informatica](ambito)
+    - [software e programmazione](ambito)
+    - [sicurezza](ambito)
+    - mi piace [data science](ambito)
+    - [automazione](ambito)
+    - [cybersecurity](ambito)
+    - [programmazione](ambito)
+    - [più teorici](stile)
+    - [più pratici](stile)
+    - [indifferente](stile)
+    - preferisco [teorici](stile)
+    - preferisco esami [pratici](stile)
+    - [teorica](stile)
+    - [più pratica](stile)
+    - [primo semestre](ciclo)
+    - [secondo semestre](ciclo)
+    - [qualsiasi semestre](ciclo)
+    - preferisco il [secondo semestre](ciclo)
+    - [non importa il semestre](ciclo)
+    - meglio il [primo semestre](ciclo)
+    - [1° semestre](ciclo)
+    - [2° semestre](ciclo)
+
+# ---- sinonimi esami (valore = chiave in piano_lm32.yml) ----
+
+- synonym: "project_management_bi"
+  examples: |
+    - Project Management e Business Intelligence
+    - PM e BI
+    - PMBI
+    - Project Management
+    - Business Intelligence
+
+- synonym: "ricerca_operativa_2"
+  examples: |
+    - Ricerca Operativa 2
+    - RO2
+    - Ricerca Operativa
+
+- synonym: "organizzazione_impresa"
+  examples: |
+    - Organizzazione dell'Impresa
+    - Organizzazione Impresa
+    - OI
+    - Org Impresa
+
+- synonym: "lingua_straniera_avanzato"
+  examples: |
+    - Lingua Straniera Livello Avanzato
+    - Lingua
+    - Inglese
+    - Francese
+    - Spagnolo
+    - Tedesco
+    - CSAL
+
+- synonym: "controllo_non_lineare"
+  examples: |
+    - Controllo non Lineare
+    - CNL
+
+- synonym: "dynamics_control_robots_vehicles"
+  examples: |
+    - Dynamics and Control of Intelligent Robots and Vehicles
+    - DCIRV
+    - Robotica
+    - Dynamics and Control
+    - Robot e veicoli
+
+- synonym: "intelligenza_artificiale"
+  examples: |
+    - Intelligenza Artificiale
+    - IA
+    - AI
+
+- synonym: "software_security_blockchain"
+  examples: |
+    - Software Security and Blockchain
+    - SSB
+    - Software Security
+    - Blockchain
+
+- synonym: "filtraggio_controllo_ottimi"
+  examples: |
+    - Filtraggio e Controllo Ottimi di Sistemi Stocastici
+    - FCO
+    - Filtraggio e Controllo
+    - Kalman
+    - Controllo ottimo
+
+- synonym: "big_data_analytics_ml"
+  examples: |
+    - Big Data Analytics e Machine Learning
+    - BDAML
+    - Big Data
+    - Machine Learning
+    - ML
+    - Data Mining
+
+- synonym: "programmazione_avanzata"
+  examples: |
+    - Programmazione Avanzata
+    - PA
+    - Prog Avanzata
+
+- synonym: "meccanica_macchine_automatiche"
+  examples: |
+    - Meccanica delle Macchine Automatiche
+    - MMA
+    - Meccanica Macchine Automatiche
+
+- synonym: "computer_vision_deep_learning"
+  examples: |
+    - Computer Vision e Deep Learning
+    - CVDL
+    - Computer Vision
+    - Deep Learning
+    - Visione artificiale
+
+- synonym: "ethical_hacking"
+  examples: |
+    - Ethical Hacking
+    - EH
+    - Hacking
+    - Penetration testing
+
+- synonym: "fisica_moderna_ingegneria"
+  examples: |
+    - Fisica Moderna per l'Ingegneria
+    - Fisica Moderna
+    - FMI
+
+- synonym: "digital_adaptive_circuits_learning_systems"
+  examples: |
+    - Digital Adaptive Circuits and Learning Systems
+    - DACLS
+    - Circuiti adattativi
+    - Learning Systems
+
+- synonym: "cybersecurity_for_networks"
+  examples: |
+    - Cybersecurity for Networks
+    - CfN
+    - Sicurezza delle reti
+    - Crittografia
+
+- synonym: "manutenzione_preventiva_robotica"
+  examples: |
+    - Manutenzione Preventiva per la Robotica e l'Automazione Intelligente
+    - Manutenzione Preventiva
+    - MPRAI
+    - Diagnosi e prognosi guasti
+
+- synonym: "prova_finale"
+  examples: |
+    - Prova Finale
+    - Tesi
+    - Tesi magistrale
+    - Laurea
+    - Dissertazione
+
+- synonym: "tirocinio"
+  examples: |
+    - Tirocinio
+    - Stage
+    - Tirocinio formativo
+
+- synonym: "linguaggi_programmazione"
+  examples: |
+    - Linguaggi di Programmazione
+    - LdP
+    - Linguaggi
+    - Paradigmi di programmazione
+
+- synonym: "sistemi_operativi_dedicati"
+  examples: |
+    - Sistemi Operativi Dedicati
+    - SOD
+    - Sistemi Operativi
+    - Real-time
+    - RTOS
+
+- synonym: "controllo_avanzato_ottimizzazione"
+  examples: |
+    - Controllo Avanzato, Ottimizzazione e Analisi di Processi
+    - CAOAP
+    - Controllo Avanzato
+    - MPC
+    - Reti di Petri
+
+- synonym: "laboratorio_meccatronica_cps"
+  examples: |
+    - Laboratorio di Meccatronica e Sistemi Cyber-Physical
+    - Lab Meccatronica
+    - Cyber-Physical
+    - CPS
+    - Meccatronica
+
+- synonym: "nlp_generative_ai"
+  examples: |
+    - Natural Language Processing e Generative AI
+    - NLP
+    - Generative AI
+    - GenAI
+
+- synonym: "sistemi_azionamento_automazione_robotica"
+  examples: |
+    - Sistemi di Azionamento per l'Automazione e la Robotica
+    - Sistemi di Azionamento
+    - Azionamenti
+    - Azionamenti elettrici
+
+- synonym: "advanced_cybersecurity_for_it"
+  examples: |
+    - Advanced Cybersecurity for IT
+    - ACIT
+    - Advanced Cybersecurity
+    - Cybersecurity IT
+
+- synonym: "computer_graphics_multimedia"
+  examples: |
+    - Computer Graphics e Multimedia
+    - CGM
+    - Computer Graphics
+    - Multimedia
+
+- synonym: "new_generation_databases"
+  examples: |
+    - New Generation Databases
+    - NGD
+    - Database
+    - NoSQL
+
+# ---- sinonimi anno, semestre, stile, ambito, caratteristica ----
+
+- synonym: "1"
+  examples: |
+    - primo anno
+    - 1° anno
+    - 1 anno
+    - anno 1
+
+- synonym: "2"
+  examples: |
+    - secondo anno
+    - 2° anno
+    - 2 anno
+    - anno 2
+
+- synonym: "primo"
+  examples: |
+    - primo semestre
+    - 1° semestre
+    - 1 semestre
+    - semestre 1
+
+- synonym: "secondo"
+  examples: |
+    - secondo semestre
+    - 2° semestre
+    - 2 semestre
+    - semestre 2
+
+- synonym: "indifferente"
+  examples: |
+    - qualsiasi semestre
+    - non importa il semestre
+
+- synonym: "teorico"
+  examples: |
+    - teorici
+    - teorico
+    - più teorici
+    - più teorica
+    - teorica
+
+- synonym: "pratico"
+  examples: |
+    - pratici
+    - pratico
+    - più pratici
+    - più pratica
+    - applicativi
+
+- synonym: "indifferente"
+  examples: |
+    - indifferente
+    - non ho preferenze sullo stile
+
+- synonym: "ai_dati"
+  examples: |
+    - AI e dati
+    - intelligenza artificiale e dati
+    - dati e machine learning
+    - data science
+
+- synonym: "controllo_robotica"
+  examples: |
+    - controllo e robotica
+    - automazione
+    - controlli automatici
+
+- synonym: "sicurezza"
+  examples: |
+    - sicurezza
+    - sicurezza informatica
+    - cybersecurity
+
+- synonym: "software"
+  examples: |
+    - software e programmazione
+    - programmazione
+    - sviluppo software
+
+- synonym: "progetto"
+  examples: |
+    - progetto
+    - progetti
+    - con progetto
+
+- synonym: "gruppo"
+  examples: |
+    - progetto di gruppo
+    - lavoro di gruppo
+    - in gruppo
+
+- synonym: "scritto"
+  examples: |
+    - scritto
+    - prova scritta
+    - con scritto
+
+- synonym: "orale"
+  examples: |
+    - orale
+    - orali
+    - solo orale
+    - solo orali
+
+- synonym: "laboratorio"
+  examples: |
+    - laboratorio
+    - con laboratorio
+    - esercitazioni in laboratorio
+
+# ---- lookup table per aiutare il riconoscimento dei nomi degli esami ----
+
+- lookup: esame
+  examples: |
+    - Project Management e Business Intelligence
+    - PM e BI
+    - PMBI
+    - Project Management
+    - Business Intelligence
+    - Ricerca Operativa 2
+    - RO2
+    - Ricerca Operativa
+    - Organizzazione dell'Impresa
+    - Organizzazione Impresa
+    - OI
+    - Org Impresa
+    - Lingua Straniera Livello Avanzato
+    - Lingua
+    - Inglese
+    - Francese
+    - Spagnolo
+    - Tedesco
+    - CSAL
+    - Controllo non Lineare
+    - CNL
+    - Dynamics and Control of Intelligent Robots and Vehicles
+    - DCIRV
+    - Robotica
+    - Dynamics and Control
+    - Robot e veicoli
+    - Intelligenza Artificiale
+    - IA
+    - AI
+    - Software Security and Blockchain
+    - SSB
+    - Software Security
+    - Blockchain
+    - Filtraggio e Controllo Ottimi di Sistemi Stocastici
+    - FCO
+    - Filtraggio e Controllo
+    - Kalman
+    - Controllo ottimo
+    - Big Data Analytics e Machine Learning
+    - BDAML
+    - Big Data
+    - Machine Learning
+    - ML
+    - Data Mining
+    - Programmazione Avanzata
+    - PA
+    - Prog Avanzata
+    - Meccanica delle Macchine Automatiche
+    - MMA
+    - Meccanica Macchine Automatiche
+    - Computer Vision e Deep Learning
+    - CVDL
+    - Computer Vision
+    - Deep Learning
+    - Visione artificiale
+    - Ethical Hacking
+    - EH
+    - Hacking
+    - Penetration testing
+    - Fisica Moderna per l'Ingegneria
+    - Fisica Moderna
+    - FMI
+    - Digital Adaptive Circuits and Learning Systems
+    - DACLS
+    - Circuiti adattativi
+    - Learning Systems
+    - Cybersecurity for Networks
+    - CfN
+    - Sicurezza delle reti
+    - Crittografia
+    - Manutenzione Preventiva per la Robotica e l'Automazione Intelligente
+    - Manutenzione Preventiva
+    - MPRAI
+    - Diagnosi e prognosi guasti
+    - Prova Finale
+    - Tesi
+    - Tesi magistrale
+    - Laurea
+    - Dissertazione
+    - Tirocinio
+    - Stage
+    - Tirocinio formativo
+    - Linguaggi di Programmazione
+    - LdP
+    - Linguaggi
+    - Paradigmi di programmazione
+    - Sistemi Operativi Dedicati
+    - SOD
+    - Sistemi Operativi
+    - Real-time
+    - RTOS
+    - Controllo Avanzato, Ottimizzazione e Analisi di Processi
+    - CAOAP
+    - Controllo Avanzato
+    - MPC
+    - Reti di Petri
+    - Laboratorio di Meccatronica e Sistemi Cyber-Physical
+    - Lab Meccatronica
+    - Cyber-Physical
+    - CPS
+    - Meccatronica
+    - Natural Language Processing e Generative AI
+    - NLP
+    - Generative AI
+    - GenAI
+    - Sistemi di Azionamento per l'Automazione e la Robotica
+    - Sistemi di Azionamento
+    - Azionamenti
+    - Azionamenti elettrici
+    - Advanced Cybersecurity for IT
+    - ACIT
+    - Advanced Cybersecurity
+    - Cybersecurity IT
+    - Computer Graphics e Multimedia
+    - CGM
+    - Computer Graphics
+    - Multimedia
+    - New Generation Databases
+    - NGD
+    - Database
+    - NoSQL

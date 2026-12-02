@@ -1,0 +1,1343 @@
+meta:
+  corso: "Ingegneria Informatica e dell'Automazione"
+  classe: "LM-32"
+  sede: "Ancona"
+  aa_primo_anno: "2026/2027"
+  aa_secondo_anno: "2027/2028"
+  cfu_totali: 120
+  fonte: "Report UNIVPM del 20/11/2026 e piano IM32 LM IA A.A. 2026/2027"
+  semestri:
+    1: "Primo semestre (21/09/2026 - 12/12/2026)"
+    2: "Secondo semestre (22/02/2027 - 22/05/2027)"
+  avviso: "Dati a scopo orientativo. Fa fede il sito ufficiale dell'ateneo."
+
+gruppi:
+  anno1_fissi:
+    descrizione: "Insegnamenti obbligatori del primo anno"
+    anno: 1
+    tipo: fisso
+  anno1_scelta_3_su_7:
+    descrizione: "3 insegnamenti a scelta per un totale di 27 CFU"
+    anno: 1
+    tipo: scelta
+    n_da_scegliere: 3
+    cfu_totali: 27
+  anno1_scelta_libera:
+    descrizione: "1 insegnamento a scelta libera dello studente (9 CFU)"
+    anno: 1
+    tipo: scelta
+    n_da_scegliere: 1
+    cfu_totali: 9
+    nota: "I corsi di altri CdS sono approvati in automatico, ma la non sovrapposizione delle lezioni non è garantita."
+  anno1_lingua:
+    descrizione: "1 lingua straniera livello avanzato (3 CFU)"
+    anno: 1
+    tipo: scelta
+    n_da_scegliere: 1
+    cfu_totali: 3
+  anno2_fissi:
+    descrizione: "Insegnamenti obbligatori del secondo anno"
+    anno: 2
+    tipo: fisso
+  anno2_scelta_1_su_2:
+    descrizione: "1 insegnamento a scelta per 9 CFU"
+    anno: 2
+    tipo: scelta
+    n_da_scegliere: 1
+    cfu_totali: 9
+  anno2_scelta_3_su_7:
+    descrizione: "3 insegnamenti a scelta per un totale di 27 CFU"
+    anno: 2
+    tipo: scelta
+    n_da_scegliere: 3
+    cfu_totali: 27
+
+riepilogo_cfu:
+  caratterizzanti: {previsti: 81, minimo_dm: 45, range_ordinamento: "72-84"}
+  affini_integrative: {previsti: 12, range_ordinamento: "12-18"}
+  altre_attivita: {previsti: 27, range_ordinamento: "24-36", dettaglio: "21 CFU tra scelta libera e prova finale, 3 tirocinio, 3 lingua"}
+  totale: 120
+
+insegnamenti:
+
+  # ================= PRIMO ANNO - FISSI =================
+
+  project_management_bi:
+    codice: "W004132"
+    nome: "Project Management e Business Intelligence"
+    alias: ["PM e BI", "PMBI", "Project Management", "Business Intelligence"]
+    anno: 1
+    ciclo: 1
+    periodo: "Primo semestre (21/09/2026 - 12/12/2026)"
+    cfu: 9
+    ore: 72
+    ssd: "IINF-05/A"
+    docente: "Ursino Domenico"
+    tipo: caratterizzante
+    obbligatorio: true
+    ambito: informatica
+    gruppo: anno1_fissi
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    frequenza_obbligatoria: false
+    prerequisiti: ["Nessuno"]
+    obiettivo: "Concetti di base della Business Intelligence e della Data Science, social network analysis e fondamenti di project management."
+    programma:
+      - "Introduzione alla Data Analytics e statistica di base"
+      - "Tipi di dati ed Exploratory Data Analysis, serie temporali"
+      - "Machine learning e deep learning nella data science"
+      - "Motori di ricerca, Social Network Analysis, fondamenti di NLP"
+      - "Integrazione AI - Data Science"
+      - "Fondamenti del Project Management"
+    strumenti: ["Qlik", "Tableau", "PowerBI", "Python", "Pandas", "Scikit-Learn", "Statsmodels", "NetworkX"]
+    didattica: {teoria_ore: 54, esercitazioni_ore: 18}
+    esame:
+      tipo: "progetti di gruppo + orale"
+      scritto: false
+      orale: true
+      progetto: true
+      progetto_gruppo: true
+      descrizione: "Tre progetti di gruppo (tool di BI, ecosistema Python per la data science, social network analysis) e prova orale che discute i progetti e la teoria."
+      voto: "Trentesimi con eventuale lode. Dipende dalla qualità dei progetti, dal contributo individuale e dall'orale."
+    testi:
+      - "Levene, Harris - Just enough data science and machine learning (Addison-Wesley, 2025)"
+      - "Tsvetovat, Kouznetsov - Social Network Analysis for Startups (O'Reilly, 2011)"
+      - "Dispense su learn.univpm.it"
+    tag: [dati, data_science, project_management, ai, progetto, pratico, gruppo]
+
+  ricerca_operativa_2:
+    codice: "51002"
+    nome: "Ricerca Operativa 2"
+    alias: ["RO2", "Ricerca Operativa"]
+    anno: 1
+    ciclo: 1
+    periodo: "Primo semestre (21/09/2026 - 12/12/2026)"
+    cfu: 6
+    ore: 48
+    ssd: "MATH-06/A"
+    docente: "Marinelli Fabrizio"
+    tipo: affine
+    obbligatorio: true
+    ambito: matematica
+    gruppo: anno1_fissi
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    frequenza_obbligatoria: false
+    prerequisiti: ["Elementi di programmazione lineare e di teoria della dualità", "Concetti elementari di programmazione strutturata"]
+    obiettivo: "Strumenti avanzati per l'ottimizzazione discreta: teoria dei grafi, ottimizzazione su rete, programmazione lineare intera, ottimizzazione combinatoria."
+    programma:
+      - "Programmazione lineare e lineare intera, dualità"
+      - "Cenni di complessità computazionale"
+      - "Teoria dei grafi e ottimizzazione su reti (albero ricoprente, cammino minimo, massimo flusso, flusso a costo minimo)"
+      - "Cenni su problemi multi-obiettivo e teoria dei giochi"
+    didattica: {lezioni_ore: 48}
+    esame:
+      tipo: "scritto + orale"
+      scritto: true
+      orale: true
+      progetto: false
+      progetto_gruppo: false
+      descrizione: "Scritto di 2 ore (domande chiuse ed esercizi di modellazione/ottimizzazione), senza testi o appunti. All'orale si accede con almeno 18 allo scritto; l'orale discute lo scritto e verifica le conoscenze."
+      voto: "Semisomma di scritto (da -6 a 30) e orale (da 0 a 30). Minimo 18."
+    testi:
+      - "Caramia, Giordani, Guerriero, Musmanno, Pacciarelli - Ricerca Operativa (ISEDI, 2018)"
+      - "Vercellis - Ottimizzazione. Teoria, metodi, applicazioni (McGraw-Hill, 2008)"
+    tag: [matematica, ottimizzazione, grafi, teorico, scritto]
+
+  organizzazione_impresa:
+    codice: "51445"
+    nome: "Organizzazione dell'Impresa"
+    alias: ["Organizzazione Impresa", "OI", "Org Impresa"]
+    anno: 1
+    ciclo: 2
+    periodo: "Secondo semestre (22/02/2027 - 22/05/2027)"
+    cfu: 6
+    ore: 48
+    ssd: "ECON-04/A"
+    docente: "Iacobucci Donato"
+    tipo: affine
+    obbligatorio: true
+    ambito: economia
+    gruppo: anno1_fissi
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    frequenza_obbligatoria: false
+    prerequisiti: ["Nessun prerequisito oltre a quelli di accesso alla laurea magistrale"]
+    obiettivo: "Strutture organizzative dell'impresa, rapporto tra tecnologie dell'informazione e organizzazione, scelte di make or buy, innovazione e internazionalizzazione."
+    programma:
+      - "Organizzazioni e imprese, strategia ed efficacia"
+      - "Strutture organizzative (funzionale, multidivisionale, a matrice, a rete)"
+      - "Relazioni interorganizzative, filiera, make or buy, costi di transazione"
+      - "Internazionalizzazione"
+      - "Tecnologia e organizzazione"
+      - "Innovazione e cambiamento organizzativo"
+    didattica: {lezioni_ore: 48}
+    esame:
+      tipo: "scritto + orale"
+      scritto: true
+      orale: true
+      progetto: false
+      progetto_gruppo: false
+      descrizione: "Prova scritta a domande aperte (propedeutica all'orale) e orale che discute lo scritto. Se l'orale è negativo va ripetuto anche lo scritto."
+      voto: "Scritto su 30; l'orale può modificarlo di al massimo 3 punti. Minimo 18."
+    testi:
+      - "Besanko, Dranove, Shanley, Schaefer - Economics of Strategy, 7th ed., Wiley"
+    tag: [economia, organizzazione, impresa, teorico, scritto]
+
+  lingua_straniera_avanzato:
+    codice: "W000655 (inglese), W000656 (francese), W000657 (spagnolo), W000658 (tedesco)"
+    nome: "Lingua Straniera Livello Avanzato"
+    alias: ["Lingua", "Inglese", "Francese", "Spagnolo", "Tedesco", "CSAL"]
+    anno: 1
+    ciclo: 2
+    periodo: "Secondo semestre (22/02/2027 - 22/05/2027)"
+    cfu: 3
+    ore: 24
+    ssd: "NN"
+    docente: "Docente CSAL"
+    tipo: altro
+    obbligatorio: true
+    ambito: lingua
+    gruppo: anno1_lingua
+    attivo: true
+    dati_completi: true
+    opzioni_lingua: [inglese, francese, spagnolo, tedesco]
+    frequenza_obbligatoria: false
+    esame:
+      tipo: "orale"
+      scritto: false
+      orale: true
+      progetto: false
+      progetto_gruppo: false
+      voto: "Voto finale"
+    tag: [lingua, csal, ulteriori_conoscenze_linguistiche]
+
+  # ================= PRIMO ANNO - 3 SU 7 =================
+
+  controllo_non_lineare:
+    codice: "51314"
+    nome: "Controllo non Lineare"
+    alias: ["CNL", "Controllo Non Lineare"]
+    anno: 1
+    ciclo: 1
+    periodo: "Primo semestre (21/09/2026 - 12/12/2026)"
+    cfu: 9
+    ore: 72
+    ssd: "IINF-04/A"
+    docente: "Orlando Giuseppe"
+    tipo: caratterizzante
+    obbligatorio: false
+    ambito: automazione
+    gruppo: anno1_scelta_3_su_7
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    frequenza_obbligatoria: false
+    prerequisiti: ["Algebra lineare e analisi matematica", "Equazioni differenziali", "Elementi di teoria dei sistemi e controlli automatici"]
+    obiettivo: "Analisi e sintesi di sistemi di controllo non lineari e a controreazione."
+    programma:
+      - "Richiami sui sistemi lineari e stazionari, analisi di sistemi non lineari"
+      - "Stabilità di sistemi autonomi e non autonomi, stabilità secondo Lyapunov"
+      - "Ultimate boundedness, stabilità ingresso-stato"
+      - "Sintesi: grado relativo, dinamica zero, linearizzazione a feedback, sliding mode, controllo basato su passività"
+    didattica: {lezioni_ore: 72}
+    esame:
+      tipo: "orale"
+      scritto: false
+      orale: true
+      progetto: false
+      progetto_gruppo: false
+      descrizione: "Orale con tre domande sui temi del corso."
+      voto: "Ogni domanda da 0 a 10, voto = somma. Minimo 18 con almeno 6 in ciascuna domanda."
+    testi:
+      - "Khalil - Nonlinear Control, Global Edition (Pearson, 2014)"
+      - "Khalil - Nonlinear Systems, 3rd ed. (Prentice Hall, 2002)"
+    tag: [controllo, automazione, teorico, matematica, orale]
+
+  dynamics_control_robots_vehicles:
+    codice: "W001259"
+    nome: "Dynamics and Control of Intelligent Robots and Vehicles"
+    alias: ["DCIRV", "Robotica", "Dynamics and Control", "Robot e veicoli"]
+    anno: 1
+    ciclo: 1
+    periodo: "Primo semestre (21/09/2026 - 12/12/2026)"
+    cfu: 9
+    ore: 72
+    ssd: "IINF-04/A"
+    docente: "Bonci Andrea"
+    tipo: caratterizzante
+    obbligatorio: false
+    ambito: automazione
+    gruppo: anno1_scelta_3_su_7
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    frequenza_obbligatoria: false
+    prerequisiti: ["Calcolo differenziale e algebra lineare", "Basi di teoria dei sistemi dinamici e controllo (spazio di stato)", "Utile: programmazione di base in Matlab, C++, Python"]
+    obiettivo: "Dinamica e controllo di robot antropomorfi, robot mobili e veicoli autonomi, anche del settore automobilistico."
+    programma:
+      - "Cinematica e dinamica dei robot"
+      - "Controllo cinematico e dinamico dei robot"
+      - "Robot collaborativi e software per l'autonomia"
+      - "Dinamica e controllo di veicoli aerei autonomi e di veicoli a due e quattro ruote"
+      - "Esercitazioni in MATLAB/Simulink e su sistemi robotici reali"
+      - "Progetto di laboratorio su modellazione, pianificazione, percezione o controllo"
+    strumenti: ["MATLAB", "Simulink"]
+    didattica: {teoria_ore: 36, esercitazioni_lab_ore: 18, laboratorio_ore: 18}
+    esame:
+      tipo: "progetto + orale"
+      scritto: false
+      orale: true
+      progetto: true
+      progetto_gruppo: false
+      descrizione: "Relazione tecnica sul progetto di laboratorio sviluppato in autonomia e colloquio orale su progetto e contenuti del corso."
+      voto: "Progetto fino a 20 punti, orale (un quesito) fino a 10. Minimo 18."
+    testi:
+      - "Siciliano, Sciavicco, Villani, Oriolo - Robotics: Modelling, Planning and Control (Springer, 2009)"
+      - "Slide ed esercitazioni su learn.univpm.it"
+    tag: [robotica, controllo, automazione, veicoli_autonomi, pratico, laboratorio, progetto]
+
+  intelligenza_artificiale:
+    codice: "51188"
+    nome: "Intelligenza Artificiale"
+    alias: ["IA", "AI", "Intelligenza Artificiale"]
+    anno: 1
+    ciclo: 1
+    periodo: "Primo semestre (21/09/2026 - 12/12/2026)"
+    cfu: 9
+    ore: 72
+    ssd: "IINF-05/A"
+    docente: "Dragoni Aldo Franco"
+    tipo: caratterizzante
+    obbligatorio: false
+    ambito: informatica
+    gruppo: anno1_scelta_3_su_7
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    frequenza_obbligatoria: false
+    prerequisiti: ["Non sono richieste conoscenze preliminari"]
+    obiettivo: "Panoramica ampia dell'IA con enfasi sull'approccio logicista (deduzione, abduzione, induzione), ricerca nello spazio degli stati e ragionamento in condizioni di incertezza. Programmazione logica con Prolog."
+    programma:
+      - "Logica del primo ordine e programmazione logica, Prolog"
+      - "Ricerca nello spazio degli stati, anche informata (A*, euristiche)"
+      - "Ricerca in condizioni realistiche e con avversari (minimax, alpha-beta)"
+      - "Pianificazione, diagnosi basata sulla logica"
+      - "Apprendimento automatico (regole, alberi di decisione)"
+      - "Rappresentazione della conoscenza, logiche descrittive, logica modale"
+      - "Ragionamento non monotono e in condizioni di incertezza (reti bayesiane, Dempster-Shafer)"
+    strumenti: ["Prolog"]
+    didattica:
+      modalita: "Lezioni videoregistrate online, richiami e esercitazioni in aula, approfondimenti di gruppo"
+      nota: "È un corso di programmazione: serve un computer personale."
+    esame:
+      tipo: "prova di programmazione + esercizi di teoria"
+      scritto: true
+      orale: false
+      progetto: false
+      progetto_gruppo: false
+      descrizione: "Due prove: programmazione in Prolog ed esercizi/problemi da risolvere con le tecniche del corso. È possibile un progetto facoltativo concordato col docente."
+      voto: "Trentesimi."
+    testi:
+      - "Russell, Norvig - Artificial Intelligence: A Modern Approach, 4th ed. (Pearson)"
+      - "Bratko - Prolog Programming for Artificial Intelligence (Pearson)"
+      - "Materiale su learn.univpm.it"
+    tag: [ai, logica, prolog, programmazione, teorico, pratico, ragionamento]
+
+  software_security_blockchain:
+    codice: "W002176"
+    nome: "Software Security and Blockchain"
+    alias: ["SSB", "Software Security", "Blockchain"]
+    anno: 1
+    ciclo: 1
+    periodo: "Primo semestre (21/09/2026 - 12/12/2026)"
+    cfu: 9
+    ore: 72
+    ssd: "IINF-05/A"
+    docente: "Spalazzi Luca"
+    tipo: caratterizzante
+    obbligatorio: false
+    ambito: informatica
+    gruppo: anno1_scelta_3_su_7
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    frequenza_obbligatoria: false
+    prerequisiti: ["Progettazione e sviluppo di software, in particolare orientato agli oggetti", "Valutazione dei rischi e analisi rischi-benefici e costi-benefici"]
+    obiettivo: "Progettare e realizzare software sicuro, con attenzione alle applicazioni decentralizzate (DApp) su blockchain e agli smart contract."
+    programma:
+      - "Introduzione alla sicurezza informatica"
+      - "Teoria della sicurezza del software (modellazione formale, tecniche di difesa e intrusione)"
+      - "Ingegneria sicura, programmazione sicura, analisi statica del codice, collaudo"
+      - "Blockchain e smart contract"
+    strumenti: ["Prism", "STRIDE", "Ethereum", "BESU", "Solidity"]
+    didattica: {teoria_ore: 52, esercizi_ore: 20}
+    esame:
+      tipo: "orale + progetto di gruppo"
+      scritto: false
+      orale: true
+      progetto: true
+      progetto_gruppo: true
+      progetto_gruppo_dimensione: "4-5 persone"
+      descrizione: "Orale individuale su due argomenti del corso e progetto di gruppo (sistema concordato col docente, relazione e presentazione)."
+      voto: "Orale fino a 10 punti più progetto fino a 21 punti. Somma 31 = 30 e lode."
+    testi:
+      - "Sommerville - Ingegneria del Software, 10a ed. (Pearson, 2017), cap. 10-14"
+      - "Yuan - Building Blockchain Apps (Pearson, 2020)"
+      - "Materiale su learn.univpm.it"
+    tag: [sicurezza, software, blockchain, smart_contract, pratico, progetto, gruppo]
+
+  filtraggio_controllo_ottimi:
+    codice: "W002267"
+    nome: "Filtraggio e Controllo Ottimi di Sistemi Stocastici"
+    alias: ["FCO", "Filtraggio e Controllo", "Kalman", "Controllo ottimo"]
+    anno: 1
+    ciclo: 2
+    periodo: "Secondo semestre (22/02/2027 - 22/05/2027)"
+    cfu: 9
+    ore: 72
+    ssd: "IINF-04/A"
+    docente: "Orsini Valentina"
+    tipo: caratterizzante
+    obbligatorio: false
+    ambito: automazione
+    gruppo: anno1_scelta_3_su_7
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    frequenza_obbligatoria: false
+    prerequisiti: ["Teoria dei sistemi e controllo classico in controreazione"]
+    obiettivo: "Approfondire le basi dei sistemi di controllo con tecniche di filtraggio e controllo ottimi."
+    programma:
+      - "Processi stocastici, stima ottima a minima varianza, proiezioni ortogonali"
+      - "Filtro di Kalman, predittore e interpolatore ottimi"
+      - "Equazione di Bellman, controllo LQ e LQG"
+    strumenti: ["MATLAB"]
+    didattica: {teoria_ore: 60, esercitazioni_ore: 12}
+    esame:
+      tipo: "orale + tesina facoltativa"
+      scritto: false
+      orale: true
+      progetto: true
+      progetto_gruppo: false
+      descrizione: "Orale in due parti: nozioni teoriche ed eventuale approfondimento con tesina di simulazioni numeriche su un caso pratico."
+      voto: "Senza tesina: 30 sulla teoria. Con tesina: 20 per la discussione di 2 argomenti teorici (minimo 12) e 10 per la tesina (minimo 6). Minimo complessivo 18."
+    testi:
+      - "Dispense su learn.univpm.it"
+      - "Anderson, Moore - Optimal Control, Linear Quadratic Methods"
+      - "Jazwinski - Stochastic Processes and Filtering Theory"
+      - "Kwakernaak, Sivan - Linear Optimal Control Systems"
+    tag: [controllo, automazione, stocastico, teorico, matematica, orale]
+
+  big_data_analytics_ml:
+    codice: "W001248"
+    nome: "Big Data Analytics e Machine Learning"
+    alias: ["BDAML", "Big Data", "Machine Learning", "ML", "Data Mining"]
+    anno: 1
+    ciclo: 2
+    periodo: "Secondo semestre (22/02/2027 - 22/05/2027)"
+    cfu: 9
+    ore: 72
+    ssd: "IINF-05/A"
+    docente: "Potena Domenico"
+    tipo: caratterizzante
+    obbligatorio: false
+    ambito: informatica
+    gruppo: anno1_scelta_3_su_7
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    frequenza_obbligatoria: false
+    prerequisiti: ["Modelli di rappresentazione e linguaggi di interrogazione delle basi di dati"]
+    obiettivo: "Metodologie, modelli e tecniche di gestione, elaborazione e analisi di grandi moli di dati a supporto delle decisioni."
+    programma:
+      - "Introduzione ai Big Data"
+      - "Data Warehouse: modello multidimensionale, architettura, OLAP, progettazione"
+      - "Data Mining e processo KDD, tecniche di Machine Learning, Process Mining"
+      - "Strumenti per il Data Analytics"
+    didattica: {teoria_ore: 48, esercitazioni_ore: 10, laboratorio_ore: 14}
+    esame:
+      tipo: "progetto + orale"
+      scritto: false
+      orale: true
+      progetto: true
+      progetto_gruppo: true
+      progetto_gruppo_dimensione: "massimo 3 persone"
+      descrizione: "Progetto (anche di gruppo, con revisioni periodiche, presentazione e relazione) e prova orale, sostenibili in qualsiasi ordine."
+      voto: "Progetto da 0 a 6, orale da 0 a 24. Servono almeno 15 all'orale e più di 0 al progetto. Minimo 18."
+    testi:
+      - "Golfarelli, Rizzi - Data Warehouse. Teoria e pratica della progettazione, 2a ed. (McGraw-Hill, 2006)"
+      - "Atzeni et al. - Basi di dati (McGraw-Hill, 2007)"
+      - "Tan, Steinbach, Karpatne, Kumar - Introduction to Data Mining (Addison-Wesley)"
+    tag: [dati, machine_learning, data_mining, data_warehouse, ai, pratico, progetto, gruppo]
+
+  programmazione_avanzata:
+    codice: "W001260"
+    nome: "Programmazione Avanzata"
+    alias: ["PA", "Prog Avanzata"]
+    anno: 1
+    ciclo: 2
+    periodo: "Secondo semestre (22/02/2027 - 22/05/2027)"
+    cfu: 9
+    ore: 72
+    ssd: "IINF-05/A"
+    docente: "Mancini Adriano"
+    tipo: caratterizzante
+    obbligatorio: false
+    ambito: informatica
+    gruppo: anno1_scelta_3_su_7
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    frequenza_obbligatoria: false
+    prerequisiti: ["Familiarità con almeno un linguaggio di programmazione, preferibilmente orientato agli oggetti, e con una IDE"]
+    obiettivo: "Tecniche avanzate per sviluppo, testing e deploy di software complesso: front-end e back-end JavaScript, testing automatico, DevOps, microservizi e serverless."
+    programma:
+      - "Paradigmi di programmazione, programmazione funzionale (JavaScript/TypeScript)"
+      - "Design pattern creazionali, strutturali e comportamentali"
+      - "Programmazione asincrona, reactive programming, promise"
+      - "Angular, Node.js, testing, CI/CD, Docker, architetture a microservizi e serverless"
+    strumenti: ["Angular", "Node.js", "TypeScript", "Docker", "Git/GitHub"]
+    didattica: {teoria_ore: 48, esercitazioni_ore: 24}
+    esame:
+      tipo: "progetto di gruppo + orale"
+      scritto: false
+      orale: true
+      progetto: true
+      progetto_gruppo: true
+      descrizione: "Progetto di gruppo e prova orale individuale, da sostenere nello stesso anno accademico."
+      voto: "Media delle due prove, con almeno 18/30 in ciascuna."
+    testi:
+      - "Osmani - Learning JavaScript Design Patterns"
+      - "Abelson, Sussman - Structure and Interpretation of Computer Programs"
+      - "Van Roy, Haridi - Concepts, Techniques and Models of Computer Programming"
+      - "Mitchell - Concepts in Programming Languages"
+    tag: [software, programmazione, web, devops, pratico, progetto, gruppo]
+
+  # ================= PRIMO ANNO - SCELTA LIBERA =================
+
+  meccanica_macchine_automatiche:
+    codice: "51057"
+    nome: "Meccanica delle Macchine Automatiche"
+    alias: ["MMA", "Meccanica Macchine Automatiche"]
+    anno: 1
+    ciclo: 2
+    periodo: "Secondo semestre (22/02/2027 - 22/05/2027)"
+    cfu: 9
+    ore: 72
+    ssd: "IIND-02/A"
+    docente: "Callegari Massimo"
+    tipo: a_scelta
+    obbligatorio: false
+    ambito: meccanica
+    gruppo: anno1_scelta_libera
+    corso_esterno: false
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    frequenza_obbligatoria: false
+    prerequisiti: ["Basi di meccanica, geometria e analisi differenziale"]
+    obiettivo: "Basi della meccanica teorica e applicata, modellazione di sistemi meccanici piani, componenti di macchine automatiche e sistemi meccatronici."
+    programma:
+      - "Cinematica e dinamica dei sistemi di corpi rigidi"
+      - "Meccanismi e organi di trasmissione del moto"
+      - "Macchine e meccatronica: robot industriali, automobili"
+      - "Esercitazioni: pianificazione del moto, simulazione Matlab/Simulink, programmazione robot UR5e (laboratorio MIR)"
+    strumenti: ["MATLAB", "Simulink", "Robot UR5e"]
+    didattica: {teoria_ore: 48, esercitazioni_ore: 24, extra: "Testimonianze aziendali e visite a impianti automatizzati"}
+    esame:
+      tipo: "tre prove di pari peso"
+      scritto: false
+      orale: true
+      progetto: true
+      progetto_gruppo: true
+      progetto_gruppo_dimensione: "2-5 persone"
+      descrizione: "Modellazione e simulazione in Matlab/Simulink, programmazione di un compito industriale con robot UR5e, discussione orale. Le prime due prove si svolgono in gruppo durante le lezioni. Esame in inglese su richiesta."
+      voto: "Trentesimi con eventuale lode. Le tre parti hanno pari peso."
+    testi:
+      - "Callegari, Fanghella, Pellicano - Meccanica Applicata alle Macchine (Città Studi, 2022)"
+      - "Legnani, Fassi - Robotica Industriale (Città Studi, 2019)"
+    tag: [meccanica, robotica, meccatronica, automazione, pratico, laboratorio, gruppo]
+
+  computer_vision_deep_learning:
+    codice: "W001232"
+    nome: "Computer Vision e Deep Learning"
+    alias: ["CVDL", "Computer Vision", "Deep Learning", "Visione artificiale"]
+    anno: 1
+    ciclo: 2
+    periodo: "Secondo semestre (22/02/2027 - 22/05/2027)"
+    cfu: 9
+    ore: 72
+    ssd: "IINF-05/A"
+    docente: "Galdelli Alessandro"
+    tipo: a_scelta
+    obbligatorio: false
+    ambito: informatica
+    gruppo: anno1_scelta_libera
+    corso_esterno: false
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    frequenza_obbligatoria: false
+    prerequisiti: ["Fondamenti di Informatica"]
+    obiettivo: "Basi teoriche e competenze metodologiche in computer vision e deep learning per immagini e video."
+    programma:
+      - "Pixel, feature, camere, filtri, edge detection, SIFT"
+      - "Addestramento di reti neurali, reti convoluzionali"
+      - "Classificazione, segmentazione e detection di oggetti"
+      - "Transformer, autoencoder, generazione di immagini"
+      - "Ethics guidelines for trustworthy AI"
+    strumenti: ["Python", "OpenCV", "Keras", "PyTorch"]
+    didattica: {lezioni_percentuale: 60, esercitazioni_percentuale: 40, nota: "Serve un computer personale."}
+    esame:
+      tipo: "scritto teorico + progetto pratico"
+      scritto: true
+      orale: true
+      progetto: true
+      progetto_gruppo: true
+      progetto_gruppo_dimensione: "2-3 persone"
+      descrizione: "Scritto teorico sul programma e progetto pratico con presentazione e discussione."
+      voto: "Ogni prova da 0 a 30, voto = media arrotondata per eccesso. Serve almeno 18 in entrambe."
+    testi:
+      - "Gonzalez, Woods - Digital Image Processing, 4th ed. (Pearson)"
+      - "Bishop, Bishop - Deep Learning: Foundations and Concepts (Springer, 2024)"
+      - "Materiale su learn.univpm.it"
+    tag: [ai, deep_learning, computer_vision, immagini, pratico, progetto, gruppo, python]
+
+  ethical_hacking:
+    codice: "W002175"
+    nome: "Ethical Hacking"
+    alias: ["EH", "Hacking", "Penetration testing"]
+    anno: 1
+    ciclo: 2
+    periodo: "Secondo semestre (22/02/2027 - 22/05/2027)"
+    cfu: 9
+    ore: 72
+    ssd: "IINF-05/A"
+    docente: "Bonifazi Gianluca"
+    tipo: a_scelta
+    obbligatorio: false
+    ambito: informatica
+    gruppo: anno1_scelta_libera
+    corso_esterno: false
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    frequenza_obbligatoria: false
+    prerequisiti: ["Conoscenza del sistema operativo Linux e solide basi di programmazione/scripting", "Familiarità con i termini di base della sicurezza informatica"]
+    obiettivo: "Pianificazione ed esecuzione di test di penetrazione per valutare la sicurezza di infrastrutture informatiche."
+    programma:
+      - "Fondamenti di cybersecurity ed ethical hacking, aspetti legali ed etici"
+      - "Virtual lab"
+      - "Penetration testing: ricognizione, vulnerability assessment, exploit, post-exploitation, reporting"
+      - "Social engineering e physical security"
+      - "Attacchi ad applicazioni web"
+      - "Intelligenza Artificiale applicata alla cybersecurity"
+    strumenti: ["Kali Linux"]
+    didattica: {teoria_ore: 48, laboratorio_ore: 24}
+    esame:
+      tipo: "progetto di gruppo + orale"
+      scritto: false
+      orale: true
+      progetto: true
+      progetto_gruppo: true
+      progetto_gruppo_dimensione: "3-4 persone"
+      descrizione: "Progetto di gruppo con relazione tecnica ed esposizione, più orale individuale sugli argomenti del corso."
+      voto: "Progetto da 0 a 20 (media), orale da 0 a 10 per argomento (media). Voto = somma, minimo 18."
+    testi:
+      - "Velu - Mastering Kali Linux for Advanced Penetration Testing, 4th ed. (Packt, 2022)"
+      - "CyBOK - The Cyber Security Body of Knowledge (University of Bristol, 2021)"
+      - "OccupyTheWeb - Linux Basics for Hackers (No Starch Press, 2018)"
+    tag: [sicurezza, cybersecurity, hacking, pratico, laboratorio, progetto, gruppo]
+
+  fisica_moderna_ingegneria:
+    codice: "W001249"
+    nome: "Fisica Moderna per l'Ingegneria"
+    alias: ["Fisica Moderna", "FMI"]
+    anno: 1
+    ciclo: 2
+    periodo: "Secondo semestre (22/02/2027 - 22/05/2027)"
+    cfu: 9
+    ore: 72
+    ssd: "PHYS-03/A"
+    docente: "Kumar Arun"
+    tipo: a_scelta
+    obbligatorio: false
+    ambito: fisica
+    gruppo: anno1_scelta_libera
+    corso_esterno: false
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    frequenza_obbligatoria: false
+    prerequisiti: ["Meccanica dei corpi rigidi, termodinamica, elettromagnetismo nella materia, onde elettromagnetiche"]
+    obiettivo: "Relatività ristretta, fisica quantistica e struttura della materia con applicazioni ingegneristiche."
+    programma:
+      - "Relatività ristretta"
+      - "Natura corpuscolare della radiazione, natura ondulatoria della materia"
+      - "Modelli atomici, equazione di Schroedinger, atomo di idrogeno"
+      - "Statistiche quantiche, entanglement"
+      - "Struttura elettronica dei solidi, modello a bande, giunzione p-n"
+    didattica: {lezioni_ore: 72}
+    esame:
+      tipo: "orale"
+      scritto: false
+      orale: true
+      progetto: false
+      progetto_gruppo: false
+      descrizione: "Prova orale sui concetti fondamentali, con esempi svolti a lezione."
+      voto: "Trentesimi con eventuale lode. Minimo 18."
+    testi:
+      - "Eisberg, Resnick - Quantum Physics of Atoms, Molecules, Solids, Nuclei and Particles (Wiley)"
+      - "Halliday, Resnick, Walker - Fondamenti di Fisica: Fisica Moderna"
+      - "Colombo - Elementi di Struttura della Materia (Hoepli)"
+    tag: [fisica, teorico, matematica, orale]
+
+  digital_adaptive_circuits_learning_systems:
+    codice: "W000536"
+    nome: "Digital Adaptive Circuits and Learning Systems"
+    alias: ["DACLS", "Circuiti adattativi", "Learning Systems"]
+    anno: 1
+    ciclo: 2
+    periodo: "Secondo semestre (22/02/2027 - 22/05/2027)"
+    cfu: 9
+    ore: 72
+    ssd: "IIET-01/A"
+    docente: "Squartini Stefano"
+    tipo: a_scelta
+    obbligatorio: false
+    ambito: elettronica
+    gruppo: anno1_scelta_libera
+    corso_esterno: true
+    avviso_orario: "Offerto da un altro corso di laurea: la non sovrapposizione delle lezioni non è garantita."
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    frequenza_obbligatoria: false
+    prerequisiti: ["Algebra lineare", "Teoria dei circuiti", "Elaborazione dei segnali digitali"]
+    obiettivo: "Circuiti e algoritmi adattativi e neurali per l'elaborazione di segnali a tempo discreto, con applicazioni a digital audio e smart grid."
+    programma:
+      - "Digital Signal Processing e teoria della stima"
+      - "Filtri FIR ottimi, predizione lineare, filtri adattativi (LMS, RLS), beamforming"
+      - "Reti neurali artificiali: MLP, RNN, CNN, Transformer, GAN, Diffusion Models"
+      - "Deep learning e applicazioni a Digital Audio e Smart Grid"
+    strumenti: ["MATLAB", "Python"]
+    didattica: {teoria_ore: 56, laboratorio_ore: 16}
+    esame:
+      tipo: "relazione tecnica su progetto + discussione"
+      scritto: false
+      orale: true
+      progetto: true
+      progetto_gruppo: true
+      progetto_gruppo_dimensione: "massimo 2 persone"
+      descrizione: "Relazione tecnica con discussione finale su un progetto concordato col docente, sviluppato con tool HW/SW. Dall'assegnazione ci sono sei mesi per completarlo e discuterlo."
+      voto: "Trentesimi."
+    testi:
+      - "Clarkson - Optimal and Adaptive Signal Processing (CRC Press, 2000)"
+      - "Uncini - Fundamentals of Adaptive Signal Processing (Springer, 2015)"
+      - "Haykin - Neural Networks and Learning Machines, 3rd ed. (Pearson, 2008)"
+      - "Goodfellow et al. - Deep Learning (MIT Press, 2016)"
+    tag: [ai, segnali, deep_learning, elettronica, pratico, progetto, matlab, python]
+
+  cybersecurity_for_networks:
+    codice: "W001239"
+    nome: "Cybersecurity for Networks"
+    alias: ["CfN", "Sicurezza delle reti", "Crittografia"]
+    anno: 1
+    ciclo: 2
+    periodo: "Secondo semestre (22/02/2027 - 22/05/2027)"
+    cfu: 9
+    ore: 72
+    ssd: "IINF-03/A"
+    docente: "Baldi Marco"
+    tipo: a_scelta
+    obbligatorio: false
+    ambito: telecomunicazioni
+    gruppo: anno1_scelta_libera
+    corso_esterno: true
+    avviso_orario: "Offerto da un altro corso di laurea: la non sovrapposizione delle lezioni non è garantita."
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    frequenza_obbligatoria: false
+    prerequisiti: ["Concetti di base di tecnologie dell'informazione e della comunicazione"]
+    obiettivo: "Principi e metodi per la sicurezza delle informazioni e delle reti: confidenzialità, autenticazione, integrità e non ripudiabilità."
+    programma:
+      - "Crittografia simmetrica e asimmetrica, firma digitale, funzioni hash"
+      - "Protocolli di autenticazione e distribuzione delle chiavi"
+      - "Protocolli per la sicurezza delle reti, sistemi di prevenzione e rilevamento di intrusioni"
+      - "Sicurezza a livello fisico, sicurezza quantum"
+    didattica: {lezioni_ore: 72, extra: "Esercitazioni di gruppo con software per tecniche di cybersecurity"}
+    esame:
+      tipo: "orale + progetto o elaborato facoltativo"
+      scritto: false
+      orale: true
+      progetto: true
+      progetto_gruppo: false
+      descrizione: "Orale su concetti di base e tecniche di sicurezza. È proposta un'attività facoltativa di approfondimento (progetto o elaborato)."
+      voto: "Orale con 2 o 3 quesiti da 0 a 10 (3 se non si presenta il progetto). Progetto o elaborato fino a 10 punti. Minimo 18."
+    testi:
+      - "Trappe, Washington - Introduction to Cryptography with Coding Theory"
+      - "Stallings - Cryptography and Network Security"
+      - "Stallings - Sicurezza dei computer e delle reti; Crittografia"
+      - "Materiale su learn.univpm.it"
+    tag: [sicurezza, cybersecurity, reti, crittografia, teorico, orale]
+
+  # ================= SECONDO ANNO (attivo dal 2027/28, non attivato) =================
+
+  manutenzione_preventiva_robotica:
+    codice: "W001559"
+    nome: "Manutenzione Preventiva per la Robotica e l'Automazione Intelligente"
+    alias: ["Manutenzione Preventiva", "MPRAI", "Diagnosi e prognosi guasti"]
+    anno: 2
+    ciclo: 1
+    periodo: "Primo semestre"
+    cfu: 9
+    ore: 72
+    ssd: "IINF-04/A"
+    docente: "Freddi Alessandro"
+    tipo: caratterizzante
+    obbligatorio: true
+    ambito: automazione
+    gruppo: anno2_fissi
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    prerequisiti:
+      - "Fondamenti di algebra lineare, logica e geometria"
+      - "Fondamenti di statistica e calcolo delle probabilità"
+      - "Fondamenti di teoria dei sistemi, controlli automatici e sistemi di automazione"
+      - "Fondamenti di informatica"
+      - "Lingua inglese (per i testi di riferimento)"
+    obiettivo: "Sistemi di diagnosi e prognosi per la supervisione e la manutenzione di sistemi robotici e automatici: teoria della diagnosi, tecniche diagnostiche e prognostiche, tipologie di manutenzione."
+    programma:
+      - "Supervisione e gestione dei guasti, affidabilità, disponibilità e manutenibilità"
+      - "Modellazione di processi, segnali e guasti, rilevamento a soglia"
+      - "Generazione di feature (tempo, frequenza, stima parametrica) e di residui (equazioni di parità, osservatore dello stato)"
+      - "Riduzione della dimensionalità con PCA, diagnosi guasti con tecniche supervisionate"
+      - "Sistemi tolleranti ai guasti, manutenzione preventiva, prognosi guasti e stima della RUL"
+      - "Diagnosi e prognosi nell'automazione intelligente e nella robotica"
+      - "Sensori per l'automazione, condizionamento dei segnali, filtraggio"
+    didattica:
+      teoria_ore: 54
+      esercitazioni_ore: 15
+      laboratorio_ore: 3
+      nota: "Il laboratorio è una visita al laboratorio di Artificially Intelligent Robotics."
+    esame:
+      tipo: "progetto di gruppo + orale"
+      scritto: false
+      orale: true
+      progetto: true
+      progetto_gruppo: true
+      descrizione: "Prova progettuale in gruppo (problema in simulazione o sperimentale, con relazione tecnica da presentare prima dell'orale) e prova orale con due domande sui contenuti del corso."
+      voto: "Progetto e ciascuna delle due domande orali hanno lo stesso peso e valgono 30 punti. Voto finale = media. Serve almeno 18/30 in ogni singola prova."
+    testi:
+      - "Isermann - Fault-Diagnosis Systems (Springer, 2006)"
+      - "Isermann - Fault-Diagnosis Applications (Springer, 2011)"
+      - "Chiang, Braatz, Russell - Fault Detection and Diagnosis in Industrial Systems (Springer, 2000)"
+      - "Vachtsevanos et al. - Intelligent Fault Diagnosis and Prognosis for Engineering Systems (Wiley, 2006)"
+      - "Doebelin - Strumenti e metodi di misura (McGraw-Hill, 2008)"
+      - "Oppenheim, Schafer - Elaborazione numerica dei segnali (Franco Angeli, 2010)"
+      - "Materiale su learn.univpm.it"
+    tag: [robotica, automazione, diagnosi, prognosi, manutenzione, pratico, progetto, gruppo]
+
+  prova_finale:
+    codice: "3I190"
+    nome: "Prova Finale"
+    alias: ["Tesi", "Tesi magistrale", "Laurea", "Dissertazione"]
+    anno: 2
+    ciclo: 2
+    periodo: "Secondo semestre"
+    cfu: 12
+    ore: 300
+    ssd: "PROFIN_S"
+    docente: null
+    tipo: altro
+    obbligatorio: true
+    ambito: tesi
+    gruppo: anno2_fissi
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    prerequisiti:
+      - "Aver superato gli esami e completato le altre attività formative previste dal piano di studi, secondo il Regolamento Didattico del Corso di Studio"
+    obiettivo: "Affrontare in autonomia, eventualmente con un tutor, un tema progettuale o di ricerca teorica e sperimentale, applicando le conoscenze del biennio a problemi dell'ingegneria informatica e dell'automazione."
+    programma:
+      - "Attività che dipendono dall'argomento scelto, con il supporto del relatore"
+      - "Esempi: analisi dello stato dell'arte, definizione della metodologia, derivazione e analisi dei risultati, redazione di un elaborato progettuale"
+    didattica: {tipo: "Prova finale", ore: 300}
+    esame:
+      tipo: "elaborato scritto + dissertazione"
+      scritto: false
+      orale: true
+      progetto: false
+      progetto_gruppo: false
+      tesi: true
+      descrizione: "Valutazione sulla base dell'elaborato presentato e della dissertazione finale. Contano qualità e completezza dell'elaborato, rilevanza dell'argomento e qualità dell'esposizione."
+      voto: "Su 110, minimo 66, con eventuale lode. Si parte dalla media pesata sui CFU dei voti degli esami, espressa in centodecimi. La commissione aggiunge fino a 7 punti in base alla prova finale. La lode è assegnata con maggioranza dei 2/3 dei commissari."
+      lingua_inglese: "La tesi può essere redatta e/o sostenuta in inglese. In quel caso va redatto un sommario esteso in italiano."
+    testi:
+      - "Materiale suggerito dal tutor o individuato dal laureando, attinente all'argomento"
+    tag: [tesi, prova_finale, laurea]
+
+  tirocinio:
+    codice: "3I189"
+    nome: "Tirocinio"
+    alias: ["Stage", "Tirocinio formativo"]
+    anno: 2
+    ciclo: 1
+    periodo: "Primo semestre"
+    cfu: 3
+    ore: 75
+    ssd: "NN"
+    docente: null
+    tipo: altro
+    obbligatorio: true
+    ambito: tirocinio
+    gruppo: anno2_fissi
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    link: "https://tirocini.ing.univpm.it/"
+    prerequisiti:
+      - "Essere iscritti all'anno in cui è prevista l'attività di tirocinio"
+    obiettivo: "Completare la formazione con un'esperienza progettuale in un contesto aziendale pubblico o privato (uffici tecnici, studi professionali, imprese) oppure con un approfondimento teorico, sperimentale o di ricerca in ambito accademico, sempre sotto la supervisione di un tutor accademico."
+    programma:
+      - "Dipende dal progetto formativo: collaborazione in attività progettuali o di ricerca, assistenza a campagne sperimentali, ricerche sullo stato dell'arte di temi specifici"
+    didattica: {tirocinio_ore: 75}
+    esame:
+      tipo: "orale"
+      scritto: false
+      orale: true
+      progetto: false
+      progetto_gruppo: false
+      descrizione: "Orale sulla discussione degli argomenti e delle attività svolte durante il tirocinio. Il tutor del soggetto ospitante compila una scheda di valutazione."
+      voto: "Trentesimi con eventuale lode. Dipende dal livello di apprendimento di conoscenze e abilità e dall'esposizione."
+    testi:
+      - "Materiale suggerito dal tutor o individuato dal tirocinante, attinente all'argomento"
+    tag: [tirocinio, azienda, stage]
+
+  linguaggi_programmazione:
+    codice: "51219"
+    nome: "Linguaggi di Programmazione"
+    alias: ["LdP", "Linguaggi", "Paradigmi di programmazione"]
+    anno: 2
+    ciclo: 1
+    periodo: "Primo semestre"
+    cfu: 9
+    ore: 72
+    ssd: "IINF-05/A"
+    docente: "Cucchiarelli Alessandro"
+    tipo: caratterizzante
+    obbligatorio: false
+    ambito: informatica
+    gruppo: anno2_scelta_1_su_2
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    frequenza_obbligatoria: false
+    frequenza_nota: "La frequenza è fortemente consigliata."
+    prerequisiti:
+      - "Conoscenza dei principi di base della programmazione e di almeno un linguaggio di programmazione"
+    obiettivo: "Conoscenze avanzate sui diversi paradigmi di programmazione e sulle caratteristiche dei linguaggi e delle tecniche associate. Capacità di scegliere paradigma e linguaggio più adatti al contesto applicativo."
+    programma:
+      - "Introduzione e computation model dichiarativo (9 ore)"
+      - "Linguaggi di programmazione: sintassi, semantica, grammatiche context free, EBNF, parser LL e LR, traduttori (10 ore)"
+      - "Un modello astratto di linguaggio: il kernel language e la macchina astratta (7 ore)"
+      - "Astrazione procedurale e programmazione higher-order (8 ore)"
+      - "Tecniche di programmazione dichiarativa (8 ore)"
+      - "Concorrenza nel modello dichiarativo (7 ore)"
+      - "Programmazione basata su stati (6 ore)"
+      - "Programmazione object oriented (9 ore)"
+      - "Programmazione relazionale (4 ore)"
+      - "Programmazione vincolata (4 ore)"
+    didattica: {lezioni_ore: 72}
+    esame:
+      tipo: "orale con codifica"
+      scritto: false
+      orale: true
+      progetto: false
+      progetto_gruppo: false
+      descrizione: "Orale con almeno tre quesiti. Uno richiede di codificare una semplice funzione nel linguaggio usato nel corso: una codifica corretta è condizione necessaria per proseguire l'esame."
+      voto: "Massimo 30, calcolato sulle valutazioni delle singole risposte. Lode per chi dimostra conoscenza approfondita."
+    testi:
+      - "Van Roy, Haridi - Concepts, Techniques, and Models of Computer Programming (MIT Press)"
+      - "Slide ed esempi del corso su learn.univpm.it"
+    tag: [software, programmazione, linguaggi, paradigmi, teorico, orale]
+
+  sistemi_operativi_dedicati:
+    codice: "W001244"
+    nome: "Sistemi Operativi Dedicati"
+    alias: ["SOD", "Sistemi Operativi", "Real-time", "RTOS"]
+    anno: 2
+    ciclo: 2
+    periodo: "Secondo semestre"
+    cfu: 9
+    ore: 72
+    ssd: "IINF-05/A"
+    docente: "Dragoni Aldo Franco"
+    tipo: caratterizzante
+    obbligatorio: false
+    ambito: informatica
+    gruppo: anno2_scelta_1_su_2
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    prerequisiti:
+      - "Concetti fondamentali della programmazione"
+      - "Conoscenze di base di Sistemi Operativi"
+    obiettivo: "Schedulazione dei processi in contesti real-time ed elaborazione concorrente in contesti distribuiti, con programmazione a livello kernel di Linux."
+    programma:
+      - "Sistemi distribuiti: programmazione concorrente, PThreads, sezione critica, algoritmi di Ricart-Agrawala, agent-oriented programming e JADE, IoT e MQTT"
+      - "Schedulazione in tempo reale: task periodici e aperiodici, EDF, Rate Monotonic, server aperiodici, protocolli per risorse condivise, panoramica degli RTOS (VxWorks, QNX, RTAI, Xenomai, ERIKA)"
+      - "Linux kernel: compilazione e configurazione, scrittura di moduli, debugging, scheduling, implementazione di un semplice driver"
+    strumenti: ["Linux", "PThreads", "JADE", "MQTT", "STM32"]
+    didattica:
+      modalita: "Lezioni ed esercitazioni in aula, con materiale videoregistrato dal docente su Moodle"
+      nota: "Gli esercizi si svolgono sui propri dispositivi, con scrittura, compilazione ed esecuzione di programmi."
+    esame:
+      tipo: "scritto + progetto"
+      scritto: true
+      orale: false
+      progetto: true
+      progetto_gruppo: null
+      descrizione: "Prova scritta e realizzazione di un progetto a scelta del candidato."
+      voto: "Trentesimi. Tipicamente 24 punti per lo scritto e 8 per il progetto."
+    testi:
+      - "Silberschatz, Galvin, Gagne - Sistemi Operativi, 6a ed. (Addison-Wesley, 2002)"
+      - "Buttazzo - Sistemi in Tempo Reale (Pitagora, 2008)"
+      - "Noviello - Mastering STM32"
+      - "Materiale su learn.univpm.it"
+    tag: [sistemi_operativi, tempo_reale, embedded, linux, distribuiti, pratico, scritto, progetto]
+
+  controllo_avanzato_ottimizzazione:
+    codice: "W002268"
+    nome: "Controllo Avanzato, Ottimizzazione e Analisi di Processi"
+    alias: ["CAOAP", "Controllo Avanzato", "MPC", "Reti di Petri"]
+    anno: 2
+    ciclo: 1
+    periodo: "Primo semestre"
+    cfu: 9
+    ore: 72
+    ssd: "IINF-04/A"
+    docente: "Zanoli Silvia Maria"
+    tipo: caratterizzante
+    obbligatorio: false
+    ambito: automazione
+    gruppo: anno2_scelta_3_su_7
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    prerequisiti:
+      - "Parte A: fondamenti di automatica, controlli automatici e controllo digitale"
+      - "Parte B: basi di sistemi ad eventi discreti"
+    obiettivo: "Tecniche avanzate di modellazione e controllo: controllo time-driven avanzato (MPC, PID industriali) e sistemi ad eventi discreti temporizzati stocastici (catene di Markov, reti di Petri)."
+    programma:
+      - "Parte A: architetture di controllo avanzato basate su PID industriali"
+      - "Parte A: controllo predittivo MPC, formulazioni e proprietà, applicazioni industriali"
+      - "Parte B: indici di prestazione di sistemi di produzione, reti di Petri e temporizzazione"
+      - "Parte B: catene di Markov a tempo continuo e discreto, reti di Petri stocastiche (SPN) e generalizzate (GSPN)"
+      - "Software di analisi e simulazione"
+    strumenti: ["MATLAB", "MPC Toolbox"]
+    didattica:
+      teoria_ore: 50
+      esercizi_ore: 22
+      extra: "Quando possibile, visita aziendale a sistemi di produzione automatizzati e industrie di processo."
+    esame:
+      tipo: "orale + prova pratica con relazione"
+      scritto: false
+      orale: true
+      progetto: true
+      progetto_gruppo: null
+      descrizione: "Prova orale sulle competenze teoriche e prova pratica su controllo avanzato (anche con MPC toolbox di MATLAB) e su modellazione e analisi di sistemi ad eventi discreti, documentata da una relazione scritta. Chi non dimostra competenze sufficienti nella prova pratica o è poco preciso nella relazione deve sostenere anche una prova scritta."
+      voto: "Trentesimi con eventuale lode. Minimo 18."
+    testi:
+      - "Dispense del docente su learn.univpm.it"
+      - "Ajmone Marsan et al. - Modelling with Generalised Stochastic Petri Nets (Wiley, 1994)"
+      - "Per approfondimenti: Magnani, Åström e Hägglund (PID Controllers), Maciejowski, Magni e Scattolini, Bolzern et al., Carlucci e Menga, Cassandras e Lafortune"
+    tag: [controllo, automazione, mpc, ottimizzazione, eventi_discreti, pratico, matlab, progetto]
+
+  laboratorio_meccatronica_cps:
+    codice: "W002270"
+    nome: "Laboratorio di Meccatronica e Sistemi Cyber-Physical"
+    alias: ["Lab Meccatronica", "Cyber-Physical", "CPS"]
+    anno: 2
+    ciclo: 1
+    periodo: "Primo semestre (anno offerta fonte: 2025/2026)"
+    cfu: 9
+    ore: 72
+    ssd: "IINF-04/A"
+    docente: "Scaradozzi David"
+    tipo: caratterizzante
+    obbligatorio: false
+    ambito: automazione
+    gruppo: anno2_scelta_3_su_7
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    prerequisiti: ["Fondamenti di controlli automatici, informatica ed elettronica"]
+    obiettivo: "Progettare, ottimizzare e realizzare dispositivi e sistemi meccatronici e cyber-fisici; applicare i principi di controllo avanzato e valutare le soluzioni tramite validazione e sperimentazione."
+    programma:
+      - "Richiami di progettazione dei sistemi di controllo e di implementazione real-time"
+      - "Aspetti base e metodologie di progettazione e sviluppo di sistemi meccatronici complessi"
+      - "Validazione di progetti meccatronici complessi"
+      - "Progettazione di sistemi cyber-fisici, sistemi x-in-the-loop e digital twin"
+      - "Richiami di filtraggio ottimo; filtro di Kalman esteso, filtri non lineari e UKF"
+      - "Implementazione di sistemi di controllo LQR e LQG su sistemi reali"
+    strumenti: ["Sistemi x-in-the-loop", "Digital Twin"]
+    didattica: {teoria_ore: 21, esercitazioni_laboratorio_ore: 51, modalita: "Lavoro di progetto in gruppo di 3-4 persone"}
+    esame:
+      tipo: "progetto di gruppo + orale"
+      scritto: false
+      orale: true
+      progetto: true
+      progetto_gruppo: true
+      progetto_gruppo_dimensione: "3-4 persone"
+      descrizione: "Progettazione e realizzazione di dispositivi/componenti meccatronici secondo specifiche; report periodici in inglese, relazione finale in inglese e discussione orale con eventuale dimostrazione."
+      voto: "Sei criteri valutati fino a 6 punti ciascuno; la somma determina il voto in trentesimi. Lode possibile con 30 e piena padronanza."
+    testi:
+      - "Dispense e materiale fornito dal docente"
+      - "Bishop - The Mechatronics Handbook"
+      - "Rajput - Mechatronics"
+    link: "https://learn.univpm.it/course/view.php?id=7841"
+    fonte_syllabus: "Testo syllabus fornito dall'utente, anno offerta 2025/2026"
+    tag: [meccatronica, automazione, laboratorio, cyber_physical]
+
+  nlp_generative_ai:
+    codice: "W004574"
+    nome: "Natural Language Processing e Generative AI"
+    alias: ["NLP", "Generative AI", "GenAI", "Data Science"]
+    anno: 2
+    ciclo: null
+    periodo: null
+    cfu: 9
+    ore: 72
+    ssd: "IINF-05/A"
+    docente: "Ursino Domenico"
+    tipo: caratterizzante
+    obbligatorio: false
+    ambito: informatica
+    gruppo: anno2_scelta_3_su_7
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    prerequisiti:
+      - "Non è richiesta una conoscenza preliminare di statistica, machine learning o deep learning: gli approcci necessari vengono ripresi durante il corso."
+    obiettivo: "Applicare metodi statistici, di machine learning e deep learning a serie temporali, Social Network Analysis, Natural Language Processing e Generative AI, con un taglio pratico basato sull'ecosistema Python."
+    programma:
+      - "Serie temporali: dati sezionali e panel, pattern, stazionarietà, valori mancanti, autocorrelazione, smoothing e previsione con ARMA/ARIMA, SARIMA, VAR, metodi esponenziali, Prophet, NeuralProphet e LSTM."
+      - "Social Network Analysis: teoria dei grafi, rappresentazioni, attraversamenti e distanze; centralità, componenti, clustering, small world, omofilia, diffusione dell'informazione e reti multimodali."
+      - "NLP: acquisizione e preprocessing dei testi, feature engineering, vettorizzazione, TF-IDF ed embedding; classificazione con metodi classici, deep learning e LLM preaddestrati."
+      - "Information extraction: keyphrase extraction, Named Entity Recognition e Linking, estrazione di relazioni, eventi e informazioni temporali."
+      - "Altri task NLP: chatbot e sistemi di dialogo, Rasa NLU, ricerca e information retrieval, topic modeling, riassunto, traduzione, question answering e recommender system testuali."
+      - "Generative AI: autoencoder e VAE, GAN, transformer, modelli di diffusione e NeRF; modelli multimodali e uso responsabile."
+      - "LLM: componenti e applicazioni, limiti e allucinazioni, fine-tuning, PEFT, instruction tuning, RLHF e Retrieval-Augmented Generation (RAG)."
+      - "Framework e tecniche GenAI: LangChain, LangGraph, LangSmith, LlamaIndex, Hugging Face, Haystack, prompt engineering e protocollo MCP, inclusi benefici e sicurezza."
+      - "Esercitazioni pratiche: ecosistema Python per Data Science, NetworkX, Rasa, librerie NLP e realizzazione di un'applicazione di Generative AI."
+    strumenti: ["Python", "Pandas", "Scikit-Learn", "Statsmodels", "NetworkX", "Rasa", "Prophet", "NeuralProphet", "LSTM", "LangChain", "LangGraph", "LangSmith", "LlamaIndex", "Hugging Face", "Haystack"]
+    didattica:
+      modalita: "Lezioni teoriche ed esercitazioni pratiche e applicative in Python"
+      seminari: "Possibili seminari con aziende che applicano analisi dei dati e Intelligenza Artificiale"
+    esame:
+      tipo: "tesine di gruppo + orale"
+      scritto: false
+      orale: true
+      progetto: true
+      progetto_gruppo: true
+      descrizione: "Realizzazione di alcune tesine in gruppo utilizzando Python e le sue librerie per Data Science, Social Network Analysis, NLP e Generative AI; prova orale di discussione delle tesine e approfondimento degli aspetti teorici correlati."
+    testi:
+      - "Tsvetovat, Kouznetsov - Social Network Analysis for Startups (O'Reilly, 2011)"
+      - "Vajjala, Majumder, Gupta, Surana - Practical Natural Language Processing (O'Reilly, 2020)"
+      - "Generative AI for Everyone (e-book gratuito, 2025)"
+      - "Dispense fornite dal docente per il Natural Language Processing"
+    fonte_syllabus: "Syllabus Data Science A.A. 2026/2027 fornito dall'utente; docente indicato: Domenico Ursino"
+    tag: [ai, dati, data_science, serie_temporali, social_network_analysis, nlp, generative_ai, python, pratico, progetto, gruppo]
+
+  sistemi_azionamento_automazione_robotica:
+    codice: "W002269"
+    nome: "Sistemi di Azionamento per l'Automazione e la Robotica"
+    alias: ["Sistemi di Azionamento", "Azionamenti"]
+    anno: 2
+    ciclo: 2
+    periodo: "Secondo semestre (anno offerta fonte: 2025/2026)"
+    cfu: 9
+    ore: 72
+    ssd: "IINF-04/A"
+    docente: "Ippoliti Gianluca"
+    tipo: caratterizzante
+    obbligatorio: false
+    ambito: automazione
+    gruppo: anno2_scelta_3_su_7
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    prerequisiti:
+      - "Elementi di modellistica e controllo di sistemi dinamici e motori in corrente continua"
+      - "Elementi di elettronica, elettrotecnica, fisica e informatica"
+    obiettivo: "Acquisire conoscenze su funzionamento e caratteristiche elettriche e meccaniche degli azionamenti elettrici, per progettarne il controllo e scegliere e dimensionare sistemi di attuazione per applicazioni industriali."
+    programma:
+      - "Struttura generale di un azionamento elettrico e campo magnetico rotante"
+      - "Trasformata di Park"
+      - "Caratteristiche statiche e dinamiche di macchine asincrone e sincrone"
+      - "Controllo di azionamenti con motori asincroni e sincroni a magneti permanenti"
+      - "Convertitori elettrici di potenza"
+      - "Sintesi del controllo con MATLAB e Simulink"
+    strumenti: ["MATLAB", "Simulink"]
+    didattica: {teoria_ore: 64, esercitazioni_computer_ore: 8}
+    esame:
+      tipo: "orale + progetto facoltativo"
+      scritto: false
+      orale: true
+      progetto: true
+      progetto_gruppo: false
+      descrizione: "Prova orale sulle conoscenze degli azionamenti elettrici; è possibile presentare un progetto facoltativo di approfondimento."
+      voto: "Orale con 2-3 quesiti da 0 a 10 punti ciascuno; eventuale progetto fino a 10 punti. Minimo 18/30, lode possibile."
+    testi:
+      - "Bellini - Elettronica Industriale 2: Azionamenti con Motore in Corrente Alternata (Aracne, 2006)"
+      - "Fitzgerald, Kingsley, Kusko - Macchine elettriche (Franco Angeli, 2006)"
+      - "Erickson, Maksimovic - Fundamentals of Power Electronics (Springer, 2001)"
+      - "Ciampolini - Elettrotecnica Generale (Pitagora, 1990)"
+    link: "https://learn.univpm.it"
+    fonte_syllabus: "Testo syllabus fornito dall'utente, anno offerta 2025/2026"
+    tag: [automazione, robotica, azionamenti]
+
+  advanced_cybersecurity_for_it:
+    codice: "W001255"
+    nome: "Advanced Cybersecurity for IT"
+    alias: ["ACIT", "Advanced Cybersecurity"]
+    anno: 2
+    ciclo: 2
+    periodo: "Secondo semestre (anno offerta fonte: 2025/2026)"
+    cfu: 9
+    ore: 72
+    ssd: "IINF-05/A"
+    docente: "Spalazzi Luca"
+    tipo: caratterizzante
+    obbligatorio: false
+    ambito: informatica
+    gruppo: anno2_scelta_3_su_7
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    prerequisiti: ["Nozioni di base sul funzionamento dei sistemi operativi e delle reti di calcolatori"]
+    obiettivo: "Acquisire competenze sulla sicurezza dei sistemi IT e sulla gestione del rischio cibernetico, inclusi requisiti, minacce, difese e valutazione del rischio."
+    programma:
+      - "Sicurezza dei sistemi e quadro nazionale sulla sicurezza cibernetica"
+      - "Identificazione: valutazione e gestione del rischio"
+      - "Protezione: filtri di pacchetto, firewall e difesa perimetrale"
+      - "Rilevamento intrusioni basato su abusi e anomalie"
+      - "Risposta e recupero dagli incidenti"
+      - "Esercitazioni: simulazione Monte Carlo del rischio, iptables e strumenti SIEM"
+    strumenti: ["iptables", "SIEM", "simulazione Monte Carlo"]
+    didattica: {teoria_ore: 52, esercitazioni_ore: 20}
+    esame:
+      tipo: "orale + progetto di gruppo"
+      scritto: false
+      orale: true
+      progetto: true
+      progetto_gruppo: true
+      progetto_gruppo_dimensione: "4-5 persone"
+      descrizione: "Orale individuale su due argomenti e progetto di gruppo su un sistema concordato col docente, con relazione e presentazione."
+      voto: "Orale fino a 10 punti; progetto fino a 21 punti. La parte orale è la media dei punteggi sui due argomenti. 31 punti corrispondono a 30 e lode."
+    testi:
+      - "Bishop - Computer Security, 2nd ed. (Pearson, 2019)"
+      - "Materiale didattico e letture su Moodle"
+    fonte_syllabus: "Testo syllabus fornito dall'utente, anno offerta 2025/2026"
+    tag: [sicurezza, cybersecurity]
+
+  computer_graphics_multimedia:
+    codice: "W000799"
+    nome: "Computer Graphics e Multimedia"
+    alias: ["CGM", "Computer Graphics", "Multimedia"]
+    anno: 2
+    ciclo: 2
+    periodo: "Secondo semestre (anno offerta fonte: 2025/2026)"
+    cfu: 9
+    ore: 72
+    ssd: "IINF-05/A"
+    docente: "Zingaretti Primo"
+    tipo: caratterizzante
+    obbligatorio: false
+    ambito: informatica
+    gruppo: anno2_scelta_3_su_7
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    prerequisiti: ["Conoscenza di un linguaggio di programmazione a oggetti, preferibilmente C++"]
+    obiettivo: "Acquisire basi teoriche, metodologiche, tecnologiche e pratiche di Computer Graphics e multimedia, incluse rendering, realtà aumentata e virtuale e programmazione di giochi."
+    programma:
+      - "Grafica 3D: paradigmi, hardware, software e rapporto con la Computer Vision"
+      - "Rappresentazione di colori, testi, immagini raster e vettoriali, oggetti, animazioni e video"
+      - "Primitive grafiche, trasformazioni geometriche, vista e superfici visibili"
+      - "Modellazione di curve, superfici e solidi; illuminazione, shading, materiali e texture"
+      - "Pipeline e software per il rendering"
+      - "Introduzione alla programmazione di giochi"
+      - "Realtà aumentata e realtà virtuale"
+      - "Dispositivi I/O, interfacce grafiche e interazione uomo-macchina"
+      - "Valutazione di sistemi multimediali: funzionalità, accessibilità e usabilità"
+    didattica: {teoria_ore: 60, esercitazioni_laboratorio_ore: 12}
+    esame:
+      tipo: "progetto di gruppo + orale"
+      scritto: false
+      orale: true
+      progetto: true
+      progetto_gruppo: true
+      progetto_gruppo_dimensione: "3-4 persone"
+      descrizione: "Progetto su argomento concordato con il docente e prova orale, durante la quale si discute il progetto e si verificano conoscenze e competenze del corso."
+      voto: "Voto in trentesimi con eventuale lode, basato sulla prova orale e sulla padronanza del progetto."
+    testi:
+      - "Hughes et al. - Computer Graphics: Principles and Practice, 3rd ed. (Addison-Wesley, 2013)"
+      - "Zingaretti - Fondamenti di Computer Graphics (Pitagora, 2004)"
+      - "Aukstakalnis - Practical Augmented Reality (Addison-Wesley, 2016)"
+      - "Polillo - Plasmare il WEB (Apogeo, 2006)"
+    link: "https://learn.univpm.it"
+    fonte_syllabus: "Testo syllabus fornito dall'utente, anno offerta 2025/2026"
+    tag: [grafica, multimedia]
+
+  new_generation_databases:
+    codice: "W001257"
+    nome: "New Generation Databases"
+    alias: ["NGD", "Database", "NoSQL"]
+    anno: 2
+    ciclo: 2
+    periodo: "Secondo semestre (anno offerta fonte: 2025/2026)"
+    cfu: 9
+    ore: 72
+    ssd: "IINF-05/A"
+    docente: "Diamantini Claudia"
+    tipo: caratterizzante
+    obbligatorio: false
+    ambito: informatica
+    gruppo: anno2_scelta_3_su_7
+    attivo: true
+    dati_completi: true
+    lingua: italiano
+    prerequisiti: ["Modelli e linguaggi per basi di dati relazionali, elementi di logica matematica e algebra booleana"]
+    obiettivo: "Acquisire conoscenze avanzate sulla gestione di grandi moli di dati in ambienti centralizzati e distribuiti, e competenze per configurare sistemi relazionali e di nuova generazione e progettare la distribuzione dei dati."
+    programma:
+      - "Memorizzazione su memoria secondaria, architettura DBMS, interrogazioni e transazioni"
+      - "DBMS distribuiti: architettura, frammentazione, allocazione, trasparenza, query, transazioni e replicazione"
+      - "Sistemi NoSQL: motivazioni, CAP theorem, consistenza, modelli e progettazione"
+      - "Sistemi NewSQL"
+      - "DBMS federati, integrazione di basi di dati e Linked Data"
+      - "Laboratorio: indici e transazioni, sistemi NoSQL, integrazione dati"
+    didattica: {teoria_ore: 60, laboratorio_ore: 12}
+    esame:
+      tipo: "progetto o tesina + orale"
+      scritto: false
+      orale: true
+      progetto: true
+      progetto_gruppo: true
+      progetto_gruppo_dimensione: "massimo 3 persone"
+      descrizione: "Progetto o tesina di approfondimento con revisioni, presentazione e relazione, più prova orale; le due prove possono essere sostenute in qualsiasi ordine."
+      voto: "Orale fino a 24 punti (servono almeno 15); progetto sperimentale fino a 6 o tesina compilativa fino a 4. Minimo complessivo 18/30; lode possibile."
+    testi:
+      - "Atzeni et al. - Basi di dati, 6a ed. (McGraw-Hill Italia)"
+      - "Özsu, Valduriez - Principles of Distributed Database Systems, 4th ed. (Prentice-Hall)"
+      - "Materiale del corso su learn.univpm.it"
+    link: "https://learn.univpm.it"
+    fonte_syllabus: "Testo syllabus fornito dall'utente, anno offerta 2025/2026"
+    tag: [dati, database]

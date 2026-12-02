@@ -1,0 +1,217 @@
+version: "3.1"
+
+# ---------------------------------------------------------------
+# INTENT: cosa può voler dire l'utente (gli esempi stanno in nlu.yml)
+# ---------------------------------------------------------------
+intents:
+  - start                       # comando /start di Telegram
+  - saluto
+  - addio
+  - ringraziamento
+  - aiuto
+  - torna_menu
+  - annulla
+  - inform                      # risposte ai pulsanti del form di consulenza
+  - chiedi_piano_anno
+  - chiedi_info_esame
+  - chiedi_docente
+  - chiedi_modalita_esame
+  - chiedi_prerequisiti
+  - chiedi_programma
+  - chiedi_periodo
+  - chiedi_testi
+  - chiedi_scelte_obbligate
+  - chiedi_esami_scelta_libera
+  - chiedi_tirocinio_tesi
+  - chiedi_filtro_esami
+  - chiedi_confronto
+  - chiedi_consiglio
+  - out_of_scope
+
+# ---------------------------------------------------------------
+# ENTITÀ: informazioni da estrarre dalle frasi
+# ---------------------------------------------------------------
+entities:
+  - esame            # normalizzata sulla chiave del YAML, es. big_data_analytics_ml
+  - anno             # 1 oppure 2
+  - ciclo            # primo oppure secondo (semestre)
+  - ambito           # ai_dati, controllo_robotica, sicurezza, software
+  - stile            # teorico, pratico, indifferente
+  - caratteristica   # progetto, scritto, orale, gruppo, laboratorio
+
+# ---------------------------------------------------------------
+# SLOT: la memoria del bot durante la conversazione
+# ---------------------------------------------------------------
+slots:
+  esame:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: esame
+
+  anno:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: anno
+
+  ambito_interesse:
+    type: categorical
+    values: [ai_dati, controllo_robotica, sicurezza, software]
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: ambito
+        conditions:
+          - active_loop: form_consulenza
+
+  stile_preferito:
+    type: categorical
+    values: [teorico, pratico, indifferente]
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: stile
+        conditions:
+          - active_loop: form_consulenza
+
+  semestre_preferito:
+    type: categorical
+    values: [primo, secondo, indifferente]
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: ciclo
+        conditions:
+          - active_loop: form_consulenza
+
+# ---------------------------------------------------------------
+# FORM: dialogo guidato per il consiglio sugli esami
+# ---------------------------------------------------------------
+forms:
+  form_consulenza:
+    required_slots:
+      - ambito_interesse
+      - stile_preferito
+      - semestre_preferito
+
+# ---------------------------------------------------------------
+# AZIONI CUSTOM: codice Python in actions/actions.py
+# ---------------------------------------------------------------
+actions:
+  - action_piano_anno
+  - action_info_esame             # sceglie il campo in base all'intent (docente, modalità, ecc.)
+  - action_scelte_obbligate
+  - action_esami_scelta_libera
+  - action_tirocinio_tesi
+  - action_filtra_esami
+  - action_confronta_esami
+  - action_consiglia_esami
+
+# ---------------------------------------------------------------
+# RISPOSTE: testi fissi e pulsanti
+# ---------------------------------------------------------------
+responses:
+  utter_saluto:
+    - text: "Ciao! Sono l'assistente per il piano di studi di Ingegneria Informatica e dell'Automazione (LM-32, UNIVPM Ancona). Posso aiutarti a scegliere gli esami. Cosa ti serve?"
+      buttons:
+        - title: "Piano primo anno"
+          payload: '/chiedi_piano_anno{{"anno":"1"}}'
+        - title: "Piano secondo anno"
+          payload: '/chiedi_piano_anno{{"anno":"2"}}'
+        - title: "Quali esami devo scegliere?"
+          payload: "/chiedi_scelte_obbligate"
+        - title: "Consigliami gli esami"
+          payload: "/chiedi_consiglio"
+      button_type: vertical
+
+  utter_menu:
+    - text: "Ecco cosa posso fare per te:"
+      buttons:
+        - title: "Piano primo anno"
+          payload: '/chiedi_piano_anno{{"anno":"1"}}'
+        - title: "Piano secondo anno"
+          payload: '/chiedi_piano_anno{{"anno":"2"}}'
+        - title: "Esami a scelta"
+          payload: "/chiedi_scelte_obbligate"
+        - title: "Info su un esame"
+          payload: "/chiedi_info_esame"
+        - title: "Consigliami gli esami"
+          payload: "/chiedi_consiglio"
+      button_type: vertical
+
+  utter_aiuto:
+    - text: "Posso dirti come è fatto il piano di studi, darti i dettagli di un esame (docente, programma, modalità d'esame, prerequisiti, semestre), confrontare due esami e consigliarti quelli più adatti ai tuoi interessi. Prova a scrivere, ad esempio: \"Come funziona l'esame di Intelligenza Artificiale?\" oppure \"Quali esami hanno il progetto di gruppo?\"."
+
+  utter_ask_esame:
+    - text: "Di quale esame vuoi sapere? Scrivi il nome, ad esempio \"Intelligenza Artificiale\" o \"Programmazione Avanzata\"."
+
+  utter_ask_ambito_interesse:
+    - text: "Cosa ti interessa di più?"
+      buttons:
+        - title: "🧠 AI e dati"
+          payload: '/inform{{"ambito":"ai_dati"}}'
+        - title: "🤖 Controllo e robotica"
+          payload: '/inform{{"ambito":"controllo_robotica"}}'
+        - title: "🔐 Sicurezza informatica / Cybersecurity"
+          payload: '/inform{{"ambito":"sicurezza"}}'
+        - title: "💻 Software e programmazione"
+          payload: '/inform{{"ambito":"software"}}'
+      button_type: vertical
+
+  utter_ask_stile_preferito:
+    - text: "Preferisci esami più teorici o più pratici (laboratorio e progetti)?"
+      buttons:
+        - title: "Più teorici"
+          payload: '/inform{{"stile":"teorico"}}'
+        - title: "Più pratici"
+          payload: '/inform{{"stile":"pratico"}}'
+        - title: "Indifferente"
+          payload: '/inform{{"stile":"indifferente"}}'
+      button_type: vertical
+
+  utter_ask_semestre_preferito:
+    - text: "Hai preferenze sul semestre?"
+      buttons:
+        - title: "Primo semestre"
+          payload: '/inform{{"ciclo":"primo"}}'
+        - title: "Secondo semestre"
+          payload: '/inform{{"ciclo":"secondo"}}'
+        - title: "Piano completo"
+          payload: '/inform{{"ciclo":"indifferente"}}'
+      button_type: vertical
+
+  utter_consulenza_annullata:
+    - text: "Va bene, lasciamo perdere il consiglio. Se vuoi riprovare scrivi \"consigliami gli esami\"."
+
+  utter_disclaimer:
+    - text: "Nota: i dati si riferiscono all'A.A. 2026/2027 e sono a scopo orientativo. Fa fede il sito ufficiale dell'ateneo."
+
+  utter_addio:
+    - text: "A presto! Buono studio."
+
+  utter_prego:
+    - text: "Prego! Se ti serve altro, scrivimi."
+
+  utter_fuori_ambito:
+    - text: "Su questo non posso aiutarti: mi occupo solo del piano di studi di Ingegneria Informatica e dell'Automazione. Per tasse, orari o segreteria controlla il sito dell'ateneo (univpm.it). Vuoi tornare al menu?"
+      buttons:
+        - title: "Menu"
+          payload: "/torna_menu"
+      button_type: vertical
+
+  utter_default:
+    - text: "Non ho capito bene. Puoi riformulare la domanda? Oppure apri il menu."
+      buttons:
+        - title: "Menu"
+          payload: "/torna_menu"
+      button_type: vertical
+
+# ---------------------------------------------------------------
+# SESSIONE
+# ---------------------------------------------------------------
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

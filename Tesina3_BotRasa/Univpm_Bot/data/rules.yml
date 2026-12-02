@@ -1,0 +1,138 @@
+version: "3.1"
+
+rules:
+
+  # ---------- conversazione di base ----------
+  - rule: Comando /start
+    steps:
+      - intent: start
+      - action: utter_saluto
+
+  - rule: Saluto
+    steps:
+      - intent: saluto
+      - action: utter_saluto
+
+  - rule: Addio
+    steps:
+      - intent: addio
+      - action: utter_addio
+
+  - rule: Ringraziamento
+    steps:
+      - intent: ringraziamento
+      - action: utter_prego
+
+  - rule: Aiuto
+    steps:
+      - intent: aiuto
+      - action: utter_aiuto
+
+  - rule: Menu
+    steps:
+      - intent: torna_menu
+      - action: utter_menu
+
+  - rule: Fuori ambito
+    steps:
+      - intent: out_of_scope
+      - action: utter_fuori_ambito
+
+  - rule: Fallback NLU
+    steps:
+      - intent: nlu_fallback
+      - action: utter_default
+
+  # ---------- consultazione del piano ----------
+  - rule: Piano di un anno
+    steps:
+      - intent: chiedi_piano_anno
+      - action: action_piano_anno
+
+  - rule: Info esame
+    steps:
+      - intent: chiedi_info_esame
+      - action: action_info_esame
+
+  - rule: Docente
+    steps:
+      - intent: chiedi_docente
+      - action: action_info_esame
+
+  - rule: Modalità d'esame
+    steps:
+      - intent: chiedi_modalita_esame
+      - action: action_info_esame
+
+  - rule: Prerequisiti
+    steps:
+      - intent: chiedi_prerequisiti
+      - action: action_info_esame
+
+  - rule: Programma
+    steps:
+      - intent: chiedi_programma
+      - action: action_info_esame
+
+  - rule: Periodo
+    steps:
+      - intent: chiedi_periodo
+      - action: action_info_esame
+
+  - rule: Testi
+    steps:
+      - intent: chiedi_testi
+      - action: action_info_esame
+
+  - rule: Scelte obbligate
+    steps:
+      - intent: chiedi_scelte_obbligate
+      - action: action_scelte_obbligate
+
+  - rule: Esami a scelta libera
+    steps:
+      - intent: chiedi_esami_scelta_libera
+      - action: action_esami_scelta_libera
+
+  - rule: Tirocinio e tesi
+    steps:
+      - intent: chiedi_tirocinio_tesi
+      - action: action_tirocinio_tesi
+
+  - rule: Filtro esami
+    steps:
+      - intent: chiedi_filtro_esami
+      - action: action_filtra_esami
+
+  - rule: Confronto tra esami
+    steps:
+      - intent: chiedi_confronto
+      - action: action_confronta_esami
+
+  # ---------- consulenza guidata (form) ----------
+  - rule: Attiva il form di consulenza
+    steps:
+      - intent: chiedi_consiglio
+      - action: form_consulenza
+      - active_loop: form_consulenza
+
+  - rule: Fine del form di consulenza
+    condition:
+      - active_loop: form_consulenza
+    steps:
+      - action: form_consulenza
+      - active_loop: null
+      - slot_was_set:
+          - requested_slot: null
+      - action: action_consiglia_esami
+
+  - rule: Annulla il form di consulenza
+    condition:
+      - active_loop: form_consulenza
+    steps:
+      - intent: annulla
+      - action: action_deactivate_loop
+      - active_loop: null
+      - slot_was_set:
+          - requested_slot: null
+      - action: utter_consulenza_annullata

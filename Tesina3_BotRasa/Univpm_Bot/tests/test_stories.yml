@@ -1,0 +1,95 @@
+version: "3.1"
+
+stories:
+
+- story: Avvio del bot con start
+  steps:
+  - user: |
+      /start
+    intent: start
+  - action: utter_saluto
+
+- story: Saluto e aiuto
+  steps:
+  - user: |
+      Ciao
+    intent: saluto
+  - action: utter_saluto
+  - user: |
+      Che cosa puoi fare?
+    intent: aiuto
+  - action: utter_aiuto
+
+- story: Consultazione del piano del primo anno
+  steps:
+  - user: |
+      Mostrami il piano del primo anno
+    intent: chiedi_piano_anno
+    entities:
+    - anno: "1"
+  - action: action_piano_anno
+
+- story: Richiesta del docente di Intelligenza Artificiale
+  steps:
+  - user: |
+      Chi tiene il corso di Intelligenza Artificiale?
+    intent: chiedi_docente
+    entities:
+    - esame: intelligenza_artificiale
+  - action: action_info_esame
+
+- story: Richiesta della modalità d'esame
+  steps:
+  - user: |
+      Come funziona l'esame di Programmazione Avanzata?
+    intent: chiedi_modalita_esame
+    entities:
+    - esame: programmazione_avanzata
+  - action: action_info_esame
+
+- story: Ricerca degli esami con progetto nel secondo semestre
+  steps:
+  - user: |
+      Quali esami hanno un progetto nel secondo semestre?
+    intent: chiedi_filtro_esami
+    entities:
+    - caratteristica: progetto
+    - ciclo: secondo
+  - action: action_filtra_esami
+
+- story: Confronto tra cybersecurity e NLP
+  steps:
+  - user: |
+      Confronta Advanced Cybersecurity for IT e Natural Language Processing e Generative AI per esame e semestre
+    intent: chiedi_confronto
+    entities:
+    - esame: advanced_cybersecurity_for_it
+    - esame: nlp_generative_ai
+  - action: action_confronta_esami
+
+- story: Richiesta dei libri consigliati
+  steps:
+  - user: |
+      Quali libri servono per Natural Language Processing e Generative AI?
+    intent: chiedi_testi
+    entities:
+    - esame: nlp_generative_ai
+  - action: action_info_esame
+
+- story: Domanda fuori ambito
+  steps:
+  - user: |
+      Quanto costa la mensa universitaria?
+    intent: out_of_scope
+  - action: utter_fuori_ambito
+
+- story: Ringraziamento e saluto finale
+  steps:
+  - user: |
+      Grazie mille
+    intent: ringraziamento
+  - action: utter_prego
+  - user: |
+      A presto
+    intent: addio
+  - action: utter_addio
