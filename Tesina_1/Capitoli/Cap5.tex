@@ -1,6 +1,409 @@
-\chapter{Forecasting} %\label{5cap:forecasting}
+\chapter{Clustering} %\label{5cap:clustering}
 
 \begin{preamble}
-{\em Preambolo}
+{\em Dopo aver approfondito classificazione e regressione, passiamo ad applicare il clustering. Essendo una tecnica di apprendimento non supervisionato, si dicosta dagli approcci precedenti sia nelle metodologie utilizzate sia nei risultati raggiunti.}
 \end{preamble}
 
+\section{Cos'è il clustering}
+
+Il clustering è una tecnica di \textit{unsupervised learning} che raggruppa oggetti simili tra loro (e dissimili da quelli di altri gruppi) senza disporre di etichette di classe note a priori.
+
+I principali campi di applicazione comprendono: segmentazione dei clienti, costruzione di tassonomie, individuazione di geni con funzioni simili, individuazione di outlier (ad esempio, frodi su carte di credito).
+
+\subsection{Famiglie principali di algoritmi}
+Esistono diverse famiglie di algoritmi di clustering, ognuno con le proprie caratteristiche e applicazioni:
+\begin{itemize}
+    \item \textbf{Partizionamento} (\textit{k-means}, \textit{k-medoids}, \textit{k-modes}): organizzano $n$ oggetti in $k$ partizioni ottimizzando una funzione di similarità.
+    \item \textbf{Gerarchici}: possono essere agglomerativi o divisivi, rappresentati tramite un dendrogramma. Risultano poco scalabili e non permettono di annullare decisioni già prese.
+    \item \textbf{Basati sulla densità} (es.\ \textit{DBSCAN}): analizzando le zone ad alta densità e separandole da quelle a bassa densità riescono a individuare cluster di forma arbitraria.
+    \item \textbf{Basati sulla griglia} (es.\ \textit{STING}, \textit{WaveCluster}): utilizzano strutture multi-risoluzione, garantendo tempi di elaborazione ridotti.
+    \item \textbf{Basati sul modello} (approccio statistico o reti neurali): cercano la corrispondenza ottimale tra i dati e un modello matematico predefinito.
+    \item \textbf{Basati sui vincoli}: incorporano le preferenze dell'utente su oggetti, parametri, funzioni di distanza o proprietà desiderate dei cluster.
+\end{itemize}
+
+\section{Obiettivo del clustering}
+Nel caso in esame, l'obiettivo del clustering è raggruppare le zone di mercato europee presenti nel dataset \textit{ENTSO-E}, sulla base del mix di fonti impiegate nella generazione energetica annuale. L'analisi consente di mettere in evidenza le differenze tra le varie zone in base alle fonti che prediligono e di individuare il grado di impiego di fonti rinnivabili nei gruppi individuati.
+
+Tali operazioni sono approfondite nella sezione che segue.
+
+\section{ETL per il clustering}
+Per eseguire correttamente le attività di clustering è stato necessario svolgere una fase dedicata di ETL, in parte già vista nella sezione \ref{sec:etl_iniziale}. Tale esigenza nasce a causa di due fattori:
+\begin{itemize}
+    \item Per avere un \textbf{riferimento annuale completo e uniforme} sulle zone, si devono scartare i dati relativi al 2025 che coprono solo i primi 6 mesi dell'anno;
+    \item Per costruire le \textbf{feature} sulle quali basare il clustering è necessario creare macro-categorie con le fonti presenti nel dataset, calclocare i totali annui (in TWh) e ricavare le relative quote sul totale generato.
+\end{itemize}
+
+\subsection{Rimozione del 2025 e della zona \texttt{IE\_SEM}}
+
+Come anticipato, sono state rimosse tutte le misurazioni relative al 2025 al fine di considerare la generazione nell'arco di un solo anno completo. Inoltre, da una prima ispezione di \texttt{df} è emerso che la zona \texttt{IE\_SEM} (relativa a Irlanda e Irlanda del Nord) presenta dati incompleti per il 2024 ed è stata quindi rimossa, lasciando in analisi esattamente 22 zone di mercato, come mostrato nel listato~\ref{lst:2024}.
+
+\begin{lstlisting}[language=Python, caption={Filtro sull'anno 2024 ed esclusione della zona \texttt{IE\_SEM}.}, label={lst:2024}]
+df = df[
+    (df["datetime"].dt.year == 2024) &
+    (df["country"] != "IE_SEM")
+].copy()
+\end{lstlisting}
+
+\subsection{Gestione delle fonti per la Svizzera e la Polonia}
+A differenza di quanto avvenuto all'inizio, non è stato necessario svolgere alcun tipo ti operazione per i dati della Svizzera (\texttt{CH}) poiché i valori mancanti riguardano solo la generazione nel 2025. 
+
+Al contrario, le problematiche riscontrate per la Polonia rimangono aperte e, seguendo quanto già è stato fatto nel listato \ref{lst:etl}, sono state ricostruite le fonti di interesse. 
+
+\subsection{Aggregazione delle fonti in macro-categorie}
+
+Una volta isolato il perimetro temporale e geografico del 2024, le singole fonti sono state aggregate in \textbf{7 macro-categorie} mediante il dizionario Python mostrato nel listato~\ref{lst:categorie}:
+\begin{itemize}
+    \item \textbf{Fonti rinnovabili}: \texttt{solar} (fotovoltaico), \texttt{wind} (eolico onshore e offshore), \texttt{hydro} (idroelettrico ad acqua fluente e a bacino, escludendo il pompaggio) e \texttt{other\_ren} (biomasse, geotermia, marino e altre rinnovabili);
+    \item \textbf{Fonti non rinnovabili}: \texttt{nuclear} (nucleare), \texttt{fossil} (gas naturale, carbone, lignite, olio combustibile e derivati) e \texttt{resid} (rifiuti e generazione residua non classificata \texttt{other}).
+\end{itemize}
+
+\begin{lstlisting}[language=Python, caption={Definizione del dizionario delle 7 macro-categorie.}, label={lst:categorie}]
+categorie = {
+    "solar": ["solar"],
+    "wind": ["wind_onshore", "wind_offshore"],
+    "hydro": ["hydro_total"],
+    "other_ren": ["biomass", "geothermal", "other_renewable", "marine"],
+    "nuclear": ["nuclear"],
+    "fossil": [
+        "fossil_gas", "fossil_hard_coal", "fossil_brown_coal_lignite",
+        "fossil_oil", "fossil_coal_derived_gas", "fossil_oil_shale", "fossil_peat"
+    ],
+    "resid": ["waste", "other"]
+}
+\end{lstlisting} 
+
+\subsection{Aggregazione annuale per zona e calcolo dei TWh per categoria}
+
+I dati orari sono stati aggregati su base annuale per ciascuna delle 22 zone di mercato e convertiti in TWh dividendo per $10^6$; successivamnte, vengono calcolati i totali per ogni zona. I passaggi sono riportati nel listato~\ref{lst:aggregazione}. 
+
+\begin{lstlisting}[language=Python, caption={Aggregazione annuale per zona di mercato e calcolo dell'energia totale (in TWh) per ciascuna delle 7 macro-categorie}, label={lst:aggregazione}] 
+# Aggregazione per zona
+    df_zone = df.groupby("country")[colonne_df].sum() / 1e6
+
+# Raggruppamento nelle 7 macro-categorie (tot_cat)
+tot_cat = pd.DataFrame(index=df_zone.index)
+for cat, cols in categorie.items():
+    tot_cat[cat] = df_zone[cols].sum(axis=1)
+\end{lstlisting}
+
+
+\subsection{Calcolo delle quote percentuali e costruzione delle feature}
+A partire dai totali annui per macro-categoria contenuti in \texttt{tot\_cat}, ogni valore è stato normalizzato rispetto alla produzione elettrica complessiva della rispettiva zona di mercato.
+ Nel denominatore viene mantenuta anche la categoria \texttt{resid} (\texttt{waste} e \texttt{other}).
+
+Il listato~\ref{lst:feature} mostra il codice impiegato per il calcolo delle quote, l'estrazione della matrice di ingresso $X$ per il clustering e la costruzione del DataFrame riepilogativo \texttt{totale} che conserva anche la quota percentuale di fonti rinnovabili per ciascuna zona.
+
+\begin{lstlisting}[language=Python, caption={Calcolo delle quote sul totale annuo, estrazione delle 6 feature per il clustering e calcolo di \texttt{quota\_ren}.}, label={lst:feature}]
+# Calcolo delle percentuali sul totale annuo di ciascuna zona 
+totale_zona = tot_cat.sum(axis=1)
+quote = tot_cat.div(totale_zona, axis=0)
+
+# Estrazione delle 6 feature per il clustering 
+features = ["solar", "wind", "hydro", "other_ren", "nuclear", "fossil"]
+X = quote[features].copy()
+
+# Calcolo della quota rinnovabile complessiva
+quota_ren = quote[["solar", "wind", "hydro", "other_ren"]].sum(axis=1)
+
+# Costruzione della tabella riepilogativa completa
+totale = X.copy()
+totale["resid"] = quote["resid"]
+totale["quota_ren"] = quota_ren
+\end{lstlisting}
+
+Di seguito viene mostrata nella Figura~\ref{fig:feature_X} la tabella $X$ che conserva le sei feature ricavate per eseguire il clustering (\texttt{solar}, \texttt{wind}, \texttt{hydro}, \texttt{other\_ren}, \texttt{nuclear} e \texttt{fossil}).
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/analisi/clustering/X.png}
+    \caption{Matrice delle feature $X$ (22 x 6): quote annuali di generazione sul totale annuo.}
+    \label{fig:feature_X}
+\end{figure}
+
+Poiché le sei feature di $X$ sono già espresse nella stessa unità adimensionale nell'intervallo $[0, 1]$, è stato scelto di non applicare lo scaling, preservando il peso naturale delle fonti dominanti nel bilancio energetico.
+
+\section{Esplorazione dell'estratto e correlazioni tra le features}
+
+Per svolgere le attività di clustering in modo corretto, in questa sezione vengono proposte alcune analisi che permettono di comprendere la struttura dell'estratto ottenuto nei passaggi precedenti e di comprendere le relazioni tra le feature impiegate.
+
+\subsection{Analisi della composizione per zona di mercato}
+
+La Figura~\ref{fig:mix_generazione} illustra la composizione relativa del mix di generazione elettrica delle 22 zone di mercato nel 2024, ordinate in senso crescente rispetto alla quota rinnovabile (\texttt{quota\_ren}). Sul lato sinistro si trovano i paesi ancora fortemente dipendenti dai combustubili fossili, come la Polonia (PL), o dal nucleare, come la Francia (FR).  
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.9\textwidth]{images/analisi/clustering/mix_generazione.png}
+    \caption{Mix di generazione elettrica per le 22 zone}
+    \label{fig:mix_generazione}
+\end{figure}
+
+\subsection{Analisi della distribuzione delle quote per categoria}
+
+Per studiare la variabilità e la simmetria delle singole tecnologie di generazione tra le 22 zone di mercato nel 2024, viene impiegato il \textit{boxplot} mostrato in Figura~\ref{fig:boxplot}. Questo mostra le quote annuali sul totale generato per ciascuna delle sette macro-categorie energetiche. 
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.75\textwidth]{images/analisi/clustering/box_plot.png}
+    \caption{Distribuzione delle quote annuali di generazione per ciascuna delle sette macro-categorie energetiche nelle 22 zone di mercato (anno 2024).}
+    \label{fig:boxplot}
+\end{figure}
+
+Dall'ispezione del \textit{boxplot} emergono tre evidenze principali per la successiva fase di clustering:
+\begin{itemize}
+    \item \textbf{Forte asimmetria del nucleare (\texttt{nuclear})}: la mediana risulta schiacciata sullo zero poiché in 14 zone su 22 la produzione nucleare è assente, mentre il baffo superiore si estende fino a quasi il 70\% in corrispondenza della Francia (FR).
+    \item \textbf{Ampia dispersione di idroelettrico (\texttt{hydro}) e fossile (\texttt{fossil})}: le due categorie presentano lo scarto interquartile e l'escursione complessiva più estesi, riflettendo la forte eterogeneità europea tra mercati quasi interamente idroelettrici (NO\_3) e sistemi fortemente termoelettrici (PL).
+    \item \textbf{Presenza di outlier isolati}: vanno anche notati i valori estremi nell'eolico (\texttt{wind}, relativamente elevati per DK\_1 e SE\_4) e nella categoria residua (\texttt{resid}), dove la quasi totalità delle zone ha una quota molto bassa ad eccezione dei Paesi Bassi (NL), che raggiungono soglie più elevate.
+\end{itemize}
+
+\subsection{Analisi delle correlazioni tra le feature}
+
+Per indagare le dipendenze tra le sei variabili selezionate per il clustering (\texttt{solar}, \texttt{wind}, \texttt{hydro}, \texttt{other\_ren}, \texttt{nuclear} e \texttt{fossil}), la Figura~\ref{fig:mat_corr} riporta la matrice di correlazione di Pearson calcolata sulle 22 zone di mercato nel 2024.
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/analisi/clustering/mat_corr.png}
+    \caption{Matrice di correlazione di Pearson tra le sei feature del mix di generazione (anno 2024).}
+    \label{fig:mat_corr}
+\end{figure}
+
+Dall'esame delle colorazioni emergono quattro relazioni strutturali significative tra le tecnologie:
+\begin{itemize}
+    \item \textbf{Competizione tra eolico e nucleare (r = -0,56)}: rappresenta la correlazione negativa più marcata dell'intero dataset. I mercati a forte trazione nucleare (come Francia, Slovacchia, Svizzera e Repubblica Ceca) presentano quote eoliche molto ridotte, mentre i sistemi leader nell'eolico (Danimarca occidentale, Svezia meridionale, Lituania e Portogallo) sono completamente privi di generazione nucleare.
+    \item \textbf{Alternanza geografica tra solare e idroelettrico (r = -0,46)}: riflette la diversa conformazione fisica e climatica dei sistemi elettrici europei. Le zone settentrionali e alpine a prevalenza idroelettrica (come la regione norvegese, l'Austria e la Lettonia) mostrano un contributo fotovoltaico minore rispetto ai mercati con maggiore sviluppo solare (come Estonia, Lituania, Spagna e Ungheria).
+    \item \textbf{Sostituzione tra idroelettrico e fossile (r = -0,37)}: evidenzia come una maggiore disponibilità idroelettrica riduca sensibilmente il ricorso alla generazione termoelettrica da combustibili fossili.
+    \item \textbf{Correlazioni positive moderate tra rinnovabili non programmabili}: si rileva una leggera co-presenza positiva tra solare e altre rinnovabili (r = 0,30) e tra solare ed eolico (r = 0,29), tipica dei mercati che stanno diversificando il proprio parco di generazione verde.
+\end{itemize}
+
+In ottica di clustering, l'assenza di coefficienti prossimi a $\pm 1$ conferma che nessuna delle sei variabili risulta ridondante, mentre le forti correlazioni negative permettono di prevedere una netta separazione geometrica dei gruppi nello spazio delle feature.
+
+\subsection{Pairplot}
+Un \textit{pairplot} mostra le relazioni a coppie tra le sei feature selezionate (\texttt{solar}, \texttt{wind}, \texttt{hydro}, \texttt{other\_ren}, \texttt{nuclear} e \texttt{fossil}) tramite grafici a dispersione, riportando lungo la diagonale gli istogrammi delle rispettive distribuzioni (Figura~\ref{fig:pairplot}).
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.85\textwidth]{images/analisi/clustering/pairplot.png}
+    \caption{Matrice di correlazione di Pearson tra le sei feature del mix di generazione (anno 2024).}
+    \label{fig:pairplot}
+\end{figure}
+
+Dall'osservazione del grafico emerge un informazione importante per la successiva fase di clustering: nei riquadri \texttt{nuclear} vs \texttt{wind} e \texttt{nuclear} vs \texttt{fossil} i punti risultano schiacciati lungo gli assi ortogonali, evidenziando che i mercati a trazione nucleare (\texttt{FR}, \texttt{SK}, \texttt{CH}, \texttt{CZ}) hanno quote eoliche o fossili minime, e viceversa.
+
+\subsection{Scelta delle features}
+Tutte e sei le feature (\texttt{solar}, \texttt{wind}, \texttt{hydro}, \texttt{other\_ren}, \texttt{nuclear} e \texttt{fossil}) vengono conservate senza ridurne il numero né applicare una riduzione dimensionale. Da un lato, infatti, la matrice di correlazione mostra legami lineari solo moderati (al massimo -0,56 tra \texttt{wind} e \texttt{nuclear}); dall'altro, il \textit{pairplot} evidenzia relazioni non lineari e di esclusione reciproca. Naturalmente \texttt{resid} e \texttt{quota\_ren} non sono state considerate perché non contengono alcun tipo di informazione utile per il raggiungimento dell'obiettivo di clustering.
+
+\section{Analisi della Varianza e Proiezione tramite PCA}
+
+A differenza di approcci su dataset ad alta dimensionalità in cui la \textit{Principal Component Analysis} (PCA) viene applicata prima del clustering per comprimere le variabili, nel nostro caso si è scelto di eseguire l'addestramento direttamente nello spazio originale delle sei quote (\texttt{solar}, \texttt{wind}, \texttt{hydro}, \texttt{other\_ren}, \texttt{nuclear} e \texttt{fossil}) senza riduzione dimensionale preventiva. La PCA viene invece impiegata per analizzare la varianza spiegata dalle componenti principali e per proiettare e visualizzare i cluster trovati in uno spazio a 2 o 3 dimensioni.
+
+\subsection{Trattamento delle scale delle variabili}
+
+Poiché le sei feature selezionate sono già espresse nella medesima unità adimensionale nell'intervallo $[0, 1]$ (proprio per come le abbiamo costruite),  non viene applicata alcuna standardizzazione (\texttt{StandardScaler}).
+
+\subsection{Analisi della varianza spiegata}
+
+Per valutare quanta informazione delle sei feature originali viene preservata nelle rappresentazioni, la PCA è stata calcolata sull'intera matrice $X (22 \times 6)$. La Figura~\ref{fig:varianza_pca} mostra l'andamento della varianza spiegata cumulativa in funzione del numero di componenti principali.
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/analisi/clustering/pca.png}
+    \caption{Confronto tra varianza spiegata cumulativa e numero di componenti principali sulle sei feature del mix di generazione (anno 2024).}
+    \label{fig:varianza_pca}
+\end{figure}
+
+Il grafico evidenzia il riferimento orizzontale all'80,0\% di varianza spiegata e i valori raggiunti con due e tre componenti. In particolare, le prime due componenti principali catturano il 75,3\% della varianza totale, collocandosi appena al di sotto della soglia di riferimento. L'introduzione della terza componente principale permette invece di superare ampiamente l'80,0\% fino a trattenere il 97,2\% dell'informazione complessiva, consentendo nello spazio tridimensionale di separare nettamente mercati differenti.
+
+\subsection{Varianza spiegata dalle componenti}
+
+La varianza spiegata da ciascuna delle sei componenti principali, insieme alla rispettiva quota cumulativa, è riportata nella Tabella~\ref{tab:varianza_pca}.
+
+\begin{table}[htbp]
+    \centering\small
+    \begin{tabular}{|l|r|r|}\hline
+    \rowcolor[gray]{0.9} Componente Principale & Varianza Spiegata (\%) & Varianza Cumulativa (\%) \\
+    \hline
+    PC1 & 42,8 & 42,8 \\
+    \hline
+    PC2 & 32,5 & 75,3 \\
+    \hline
+    PC3 & 21,9 & 97,2 \\
+    \hline
+    PC4 & 1,8  & 99,0 \\
+    \hline
+    PC5 & 0,6  & 99,6 \\
+    \hline
+    PC6 & 0,4  & 100,0 \\
+    \hline\end{tabular}
+    \caption{Varianza spiegata singola e cumulativa delle sei componenti principali sulle feature del mix di generazione (anno 2024).}
+    \label{tab:varianza_pca}
+\end{table}
+
+\section{Clustering con K-Means}
+
+Il clustering tramite l'algoritmo \textit{K-Means} è stato applicato direttamente sulla matrice delle sei quote del mix energetico ($X (22 \times 6)$, senza standardizzazione) per raggruppare le 22 zone di mercato elettrico europee. Questa sezione mostra i criteri adottati per la selezione del numero ottimale di cluster $k$, le metriche di valutazione calcolate e le rappresentazioni grafiche impiegate per interpretare i gruppi individuati.
+
+\subsection{Calcolo del WCSS e del Silhouette Score}
+
+Per individuare il numero ottimale di cluster $k$, sono state adottate due metriche fondamentali: il \textbf{WCSS} (\textit{Within-Cluster Sum of Squares}), che misura la compattezza interna dei gruppi (analizzata tramite il \textit{metodo del gomito} per individuare il punto in cui il calo d'inerzia si attenua), e il \textbf{Silhouette Score}, che valuta congiuntamente coesione interna e separazione tra cluster diversi nell'intervallo $[-1, +1]$. Un valore più basso di WCSS indica cluster più compatti; invece, valori più altri di Silhouette Score indicano cluster separati meglio.
+
+La Figura~\ref{fig:elb_shil} mostra l'andamento del metodo del gomito per il WCSS e del \textit{Silhouette Score} al variare del numero di cluster $k$ da 2 a 9.
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.85\textwidth]{images/analisi/clustering/elbow_shil.png}
+    \caption{Grafici del WCSS (a sinistra) e del Silhouette Score (a destra) in funzione di k.}
+    \label{fig:elb_shil}
+\end{figure}
+
+
+I risultati ottenuti sono approfonditi più dettagliatamente nella figura \ref{fig:analisi}
+\subsection{Analisi del metodo del gomito e del silhouette score}
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.85\textwidth]{images/analisi/clustering/analisi_es.png}
+    \caption{Analisi del metodo del gomito e del silhouette score.}
+    \label{fig:analisi}
+\end{figure}
+
+
+Dai grafici è possibile osservare che:
+\begin{itemize}
+    \item \textbf{Metodo del gomito e riduzione del WCSS}: suggerisce $k = 4$ come punto ottimale, poiché si osservano cali molto marcati dell'inerzia passando da $k = 2$ a $k = 3$ e da $k = 3$ a $k = 4$, seguiti da una diminuzione più contenuta per valori superiori.
+    \item \textbf{Silhouette Score}: raggiunge il valore massimo per K-Means a $k = 5$ , ma a $k = 4$ si ottiene il miglior compromesso tra coesione interna e separazione dei gruppi.
+\end{itemize}
+
+\subsection{Visualizzazione e analisi dei risultati}
+
+\paragraph{Cluster}
+Le Figure \ref{fig:2d} e \ref{fig:3d} mostrano rispettivamnte lo scatter plot bidimensionale e tridimensionale dei cluster ottenuti.
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.85\textwidth]{images/analisi/clustering/2d.png}
+    \caption{Distribuzione dei cluster nello spazio PCA bidimensionale.}
+    \label{fig:2d}
+\end{figure}
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.85\textwidth]{images/analisi/clustering/3d.png}
+    \caption{Distribuzione dei cluster nello spazio PCA tridimensionale.}
+    \label{fig:3d}
+\end{figure}
+\newpage
+
+\paragraph{Distribuzione delle 22 zone}
+La Figura \ref{fig:cluster} descrive la distribuzione dei 22 campioni nei 4 cluster individuati. 
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/analisi/clustering/cluster.png}
+    \caption{Distribuzione delle zone nei cluster.}
+    \label{fig:cluster}
+\end{figure}
+
+\paragraph{Heatmap}
+In Figura \ref{fig:car_cluster} si può vedere la heatmap che mostra il profilo medio (in percentuale) dei quattro cluster, associando a ciascuna cella una scala cromatica normalizzata min-max per singola fonte energetica così da evidenziarne i picchi relativi. Dal grafico emerge una netta specializzazione tecnologica per ciascun gruppo: il Cluster 0 è fortemente trainato dal nucleare (50,3\%), il Cluster 1 presenta la quota fossile più elevata (40,6\%) affiancata da un mix diversificato, il Cluster 2 è dominato dall'eolico (52,5\%) e registra anche il massimo relativo nel solare (12,7\%), mentre il Cluster 3 è caratterizzato dalla netta prevalenza dell'idroelettrico (57,7\%).
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.85\textwidth]{images/analisi/clustering/crat_clust.png}
+    \caption{Caratteristiche dei cluster - Heatmap.}
+    \label{fig:car_cluster}
+\end{figure}
+
+\paragraph{Radar}
+Il grafico a radar in Figura \ref{fig:radar} mostra i profili medi normalizzati dei quattro cluster, evidenziando visivamente la specializzazione tecnologica di ciascun gruppo lungo sei assi radiali.
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/analisi/clustering/radar.png}
+    \caption{Caratteristiche dei cluster - Radar.}
+    \label{fig:radar}
+\end{figure}
+
+\subsection{Distribuzione dei silhouette score per cluster}
+La Figura~\ref{fig:sil} mostra la distribuzione del \textit{Silhouette Score} nei quattro cluster rispetto alla media complessiva ($0{,}3460$). Tutti i gruppi ottengono punteggi medi positivi (dal $0{,}213$ del Cluster 1 al $0{,}468$ del Cluster 3) con i rispettivi nuclei strutturali ben sopra la soglia media, mentre gli unici valori prossimi allo zero o negativi riguardano mercati ibridi di transizione (\texttt{IT\_NORD} a $-0{,}023$, \texttt{ES} e \texttt{RO}) posti sul confine tra regimi diversi.
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.9\textwidth]{images/analisi/clustering/sil.png}
+    \caption{Distribuzione dei silhouette per cluster.}
+    \label{fig:sil}
+\end{figure}
+
+\section{Clustering Gerarchico Agglomerativo}
+Il \textbf{clustering gerarchico} è una tecnica di apprendimento non supervisionato che organizza i dati in una struttura ad albero annidata, rappresentabile graficamente tramite un \textit{dendrogramma}, senza richiedere di fissare a priori il numero di cluster $k$. A differenza dei metodi partizionali come il \textit{K-Means}, può operare secondo due strategie opposte: un approccio \textit{agglomerativo} (\textit{bottom-up}), in cui ogni osservazione costituisce inizialmente un cluster singolo e le coppie più simili vengono fuse ripetutamente fino a formare un unico gruppo, oppure un approccio \textit{divisivo} (\textit{top-down}), che parte dall'intero dataset e lo suddivide progressivamente. Il criterio di fusione tra gruppi è regolato da una funzione di collegamento (\textit{linkage}), quale il metodo di \textit{Ward} che minimizza l'incremento della varianza interna a ogni aggregazione; tagliando infine il dendrogramma a un'opportuna soglia di distanza si ottiene la partizione finale dei dati.
+
+\subsection{Dendrogramma}
+La Figura~\ref{fig:dend} mostra il dendrogramma ottenuto tramite clustering gerarchico agglomerativo con metodo \textit{Ward} su distanza euclidea senza scaling. Tracciando la linea di taglio alla soglia di circa $0{,}8$ ($k = 4$), l'albero si suddivide in quattro rami principali: a sinistra la prima scissione ad alta distanza (attorno a $1{,}6$) isola il ramo arancione composto da nove zone (\texttt{CH}, \texttt{FR}, \texttt{SK}, \texttt{RO}, \texttt{SI}, \texttt{CZ}, \texttt{HU}, \texttt{BE}, \texttt{ES}); procedendo verso destra, una seconda ramificazione (intorno a distanza $1{,}3$) separa il ramo verde formato da cinque zone (\texttt{AT}, \texttt{NO\_3}, \texttt{IT\_NORD}, \texttt{HR}, \texttt{LV}), mentre l'ultima suddivisione (a distanza circa $1$) distingue infine il ramo rosso di quattro zone (\texttt{PL}, \texttt{NL}, \texttt{DE\_LU}, \texttt{EE}) dal ramo viola anch'esso composto da quattro zone (\texttt{PT}, \texttt{SE\_4}, \texttt{DK\_1}, \texttt{LT}).
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.9\textwidth]{images/analisi/clustering/dend.png}
+    \caption{Dendrogramma con taglia su $k = 4$.}
+    \label{fig:dend}
+\end{figure}
+
+\subsection{Visualizzazione e analisi dei risultati}
+\paragraph{Cluster}
+Le Figure \ref{fig:2d_a} e \ref{fig:3d_a} mostrano rispettivamnte lo scatter plot bidimensionale e tridimensionale dei cluster ottenuti.
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.85\textwidth]{images/analisi/clustering/2d_a.png}
+    \caption{Distribuzione dei cluster nello spazio PCA bidimensionale.}
+    \label{fig:2d_a}
+\end{figure}
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.85\textwidth]{images/analisi/clustering/3d_a.png}
+    \caption{Distribuzione dei cluster nello spazio PCA tridimensionale.}
+    \label{fig:3d_a}
+\end{figure}
+
+\newpage
+\paragraph{Distribuzione}
+La Figura \ref{fig:cluster_a} descrive la distribuzione dei 22 campioni nei 4 cluster individuati. 
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/analisi/clustering/cluster_a.png}
+    \caption{Distribuzione delle zone nei cluster.}
+    \label{fig:cluster_a}
+\end{figure}
+
+Rispetto al \textit{K-Means} (7, 7, 4 e 4 zone), il clustering gerarchico \textit{Ward} ($k = 4$) ridistribuisce i campioni in gruppi da 9, 4, 5 e 4 unità: i poli nucleare/misto e idroelettrico salgono rispettivamente a 9 e 5 zone, il cluster fossile scende a 4 e quello eolico resta invariato a 4.
+
+\paragraph{Radar}
+Il grafico a radar in Figura \ref{fig:radar} mostra i profili medi normalizzati dei quattro cluster ottenuti con il metodo gerarchico, evidenziando visivamente la specializzazione tecnologica di ciascun gruppo lungo sei assi radiali.
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/analisi/clustering/radar_a.png}
+    \caption{Caratteristiche dei cluster - Radar.}
+    \label{fig:radar_a}
+\end{figure}
+
+Il diagramma radar dei profili normalizzati ottenuto con il metodo \textit{Ward} ($k = 4$) conferma le quattro fonti energetiche già emerse con il \textit{K-Means}, mantenendo ciascun gruppo polarizzato sulla propria fonte dominante (\texttt{nuclear} nel Cluster 0, \texttt{wind} e \texttt{solar} nel Cluster 1, \texttt{hydro} nel Cluster 2 e \texttt{fossil} nel Cluster 3). Il cambiamento nelle tre zone di confine si riflette direttamente nella forma dei poligoni: l'ingresso di \texttt{ES} e \texttt{RO} abbassa leggermente il picco nucleare del Cluster 0, l'inclusione di \texttt{IT\_NORD} introduce una componente fossile e solare nel gruppo idroelettrico del Cluster 2, mentre il profilo termoelettrico del Cluster 3 risulta più puro.
+
+\subsection{Distribuzione dei silhouette score per cluster}
+La Figura~\ref{fig:sil_a} mostra la distribuzione del \textit{Silhouette Score} nei quattro cluster ottenuti con il metodo \textit{Ward} rispetto alla media complessiva ($0{,}3705$). Tutti i gruppi raggiungono punteggi medi positivi (dal $0{,}295$ del Cluster 0 fino al $0{,}489$ del Cluster 3) con i rispettivi nuclei nettamente al di sopra della soglia media, mentre gli unici valori negativi o prossimi allo zero riguardano i mercati ibridi di transizione (\texttt{ES}, \texttt{RO} e \texttt{IT\_NORD}) collocati sul confine tra regimi energetici diversi.
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.9\textwidth]{images/analisi/clustering/sil_a.png}
+    \caption{Distribuzione dei silhouette per cluster.}
+    \label{fig:sil_a}
+\end{figure}
+
+
+\subsection{Confronto tra K-Means e Clustering Gerarchico}
+
+\begin{itemize}
+    \item \textbf{Solidità della ripartizione energetica}: entrambi gli algoritmi identificano spontaneamente gli stessi quattro regimi strutturali (\textit{Nucleare}, \textit{Fossile/misto}, \textit{Eolico} e \textit{Idro}), mantenendo invariati i nuclei principali di ciascun gruppo;
+    \item \textbf{Gestione delle zone di confine}: le differenze si concentrano esclusivamente su tre mercati di transizione (\texttt{ES}, \texttt{RO} e \texttt{IT\_NORD}), che \textit{Ward} colloca in base alla seconda fonte caratterizzante (\texttt{ES} e \texttt{RO} nel polo nucleare/misto; \texttt{IT\_NORD} in quello idroelettrico);
+    \item \textbf{Punti di forza}: il \textit{K-Means} massimizza la compattezza attorno ai centroidi garantendo profili medi bilanciati, mentre il metodo \textit{Ward} raggiunge una qualità geometrica superiore ($\text{Silhouette Score}$ pari a $0{,}371$ contro $0{,}346$) ;
+\end{itemize}
+
+Tra i due metodi non ce n'è uno migliore dell'altro in assoluto. Possono essere impiegati congiuntamente per individuare la struttura di fondo del mercato elettrico europeo e per distinguere le zone con un mix di produzione energetica consolidato da quelle in fase di transizione.
