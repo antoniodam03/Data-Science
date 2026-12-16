@@ -79,3 +79,10 @@ htmlcov/
 # *.csv
 # *.pkl
 # *.h5
+
+Analisi_Descrittiva/
+Classificazione/
+Clustering/
+Forecasting/
+Regressione/
+Tesina_1/
