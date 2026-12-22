@@ -1,0 +1,491 @@
+id,fight,nodo,tipo_nodo,lato,subSaga,include,info,anime
+1,Piccolo vs. Raditz,Piccolo,individuale,good,Raditz Saga,y,,
+1,Piccolo vs. Raditz,Raditz,individuale,bad,Raditz Saga,y,,
+2,Krillin vs. Raditz,Krillin,individuale,good,Raditz Saga,y,,
+2,Krillin vs. Raditz,Raditz,individuale,bad,Raditz Saga,y,,
+3,Goku vs. Raditz,Goku,individuale,good,Raditz Saga,y,,
+3,Goku vs. Raditz,Raditz,individuale,bad,Raditz Saga,y,,
+4,"Goku, Piccolo and Gohan (Enraged) vs. Raditz",Goku,individuale,good,Raditz Saga,y,,
+4,"Goku, Piccolo and Gohan (Enraged) vs. Raditz",Piccolo,individuale,good,Raditz Saga,y,,
+4,"Goku, Piccolo and Gohan (Enraged) vs. Raditz",Gohan,individuale,good,Raditz Saga,y,,
+4,"Goku, Piccolo and Gohan (Enraged) vs. Raditz",Raditz,individuale,bad,Raditz Saga,y,,
+5,Launch (blonde) vs. Bora (anime only),Launch,individuale,good,Vegeta Saga,n,,anime only
+5,Launch (blonde) vs. Bora (anime only),Bora,individuale,bad,Vegeta Saga,n,,anime only
+6,Tien vs. Yamcha (training),Tien Shinhan,individuale,good,Vegeta Saga,y,training,
+6,Tien vs. Yamcha (training),Yamcha,individuale,bad,Vegeta Saga,y,training,
+7,Krillin vs. Yajirobe (training),Krillin,individuale,good,Vegeta Saga,y,training,
+7,Krillin vs. Yajirobe (training),Yajirobe,individuale,bad,Vegeta Saga,y,training,
+8,"Tien Shinhan, Yamcha, Krillin, and Chiaotzu vs. Shorty and Scarface (anime only)",Tien Shinhan,individuale,good,Vegeta Saga,y,,anime only
+8,"Tien Shinhan, Yamcha, Krillin, and Chiaotzu vs. Shorty and Scarface (anime only)",Yamcha,individuale,good,Vegeta Saga,y,,anime only
+8,"Tien Shinhan, Yamcha, Krillin, and Chiaotzu vs. Shorty and Scarface (anime only)",Krillin,individuale,good,Vegeta Saga,y,,anime only
+8,"Tien Shinhan, Yamcha, Krillin, and Chiaotzu vs. Shorty and Scarface (anime only)",Chiaotzu,individuale,good,Vegeta Saga,y,,anime only
+8,"Tien Shinhan, Yamcha, Krillin, and Chiaotzu vs. Shorty and Scarface (anime only)",Shorty,individuale,bad,Vegeta Saga,y,,anime only
+8,"Tien Shinhan, Yamcha, Krillin, and Chiaotzu vs. Shorty and Scarface (anime only)",Scarface,individuale,bad,Vegeta Saga,y,,anime only
+9,Piccolo vs. Clone Piccolo (anime only),Piccolo,individuale,good,Vegeta Saga,y,,anime only
+9,Piccolo vs. Clone Piccolo (anime only),Clone Piccolo,individuale,bad,Vegeta Saga,y,,anime only
+10,Piccolo vs. Gohan (Great Ape),Piccolo,individuale,good,Vegeta Saga,y,,
+10,Piccolo vs. Gohan (Great Ape),Gohan,individuale,bad,Vegeta Saga,y,,
+11,Piccolo vs. Gohan,Piccolo,individuale,good,Vegeta Saga,y,training,
+11,Piccolo vs. Gohan,Gohan,individuale,bad,Vegeta Saga,y,training,
+12,Tien vs. 1 Saibaman,Tien Shinhan,individuale,good,Vegeta Saga,y,,
+12,Tien vs. 1 Saibaman,Saibaman,gruppo,bad,Vegeta Saga,y,,
+13,Yamcha vs. 1 Saibaman,Yamcha,individuale,good,Vegeta Saga,y,,
+13,Yamcha vs. 1 Saibaman,Saibaman,gruppo,bad,Vegeta Saga,y,,
+14,Krillin vs. 4 Saibamen,Krillin,individuale,good,Vegeta Saga,y,,
+14,Krillin vs. 4 Saibamen,Saibaman,gruppo,bad,Vegeta Saga,y,,
+15,Piccolo vs. 1 Saibaman,Piccolo,individuale,good,Vegeta Saga,y,,
+15,Piccolo vs. 1 Saibaman,Saibaman,gruppo,bad,Vegeta Saga,y,,
+16,Tien Shinhan vs. Nappa,Tien Shinhan,individuale,good,Vegeta Saga,y,,
+16,Tien Shinhan vs. Nappa,Nappa,individuale,bad,Vegeta Saga,y,,
+17,Chiaotzu vs. Nappa,Chiaotzu,individuale,good,Vegeta Saga,y,,
+17,Chiaotzu vs. Nappa,Nappa,individuale,bad,Vegeta Saga,y,,
+18,"Piccolo, Krillin, and Gohan vs. Nappa",Piccolo,individuale,good,Vegeta Saga,y,,
+18,"Piccolo, Krillin, and Gohan vs. Nappa",Krillin,individuale,good,Vegeta Saga,y,,
+18,"Piccolo, Krillin, and Gohan vs. Nappa",Gohan,individuale,good,Vegeta Saga,y,,
+18,"Piccolo, Krillin, and Gohan vs. Nappa",Nappa,individuale,bad,Vegeta Saga,y,,
+19,Goku vs. Nappa,Goku,individuale,good,Vegeta Saga,y,,
+19,Goku vs. Nappa,Nappa,individuale,bad,Vegeta Saga,y,,
+20,Goku vs. Vegeta,Goku,individuale,good,Vegeta Saga,y,,
+20,Goku vs. Vegeta,Vegeta,individuale,bad,Vegeta Saga,y,,
+21,Goku vs. Vegeta (Great Ape),Goku,individuale,good,Vegeta Saga,y,,
+21,Goku vs. Vegeta (Great Ape),Vegeta,individuale,bad,Vegeta Saga,y,,
+22,"Gohan, Krillin, and Yajirobe vs. Vegeta (Great Ape)",Gohan,individuale,good,Vegeta Saga,y,,
+22,"Gohan, Krillin, and Yajirobe vs. Vegeta (Great Ape)",Krillin,individuale,good,Vegeta Saga,y,,
+22,"Gohan, Krillin, and Yajirobe vs. Vegeta (Great Ape)",Yajirobe,individuale,good,Vegeta Saga,y,,
+22,"Gohan, Krillin, and Yajirobe vs. Vegeta (Great Ape)",Vegeta,individuale,bad,Vegeta Saga,y,,
+23,Gohan vs. Vegeta,Gohan,individuale,good,Vegeta Saga,y,,
+23,Gohan vs. Vegeta,Vegeta,individuale,bad,Vegeta Saga,y,,
+24,"Goku, Krillin, and Gohan (Spirit Bomb) vs. Vegeta",Goku,individuale,good,Vegeta Saga,y,,
+24,"Goku, Krillin, and Gohan (Spirit Bomb) vs. Vegeta",Krillin,individuale,good,Vegeta Saga,y,,
+24,"Goku, Krillin, and Gohan (Spirit Bomb) vs. Vegeta",Gohan,individuale,good,Vegeta Saga,y,,
+24,"Goku, Krillin, and Gohan (Spirit Bomb) vs. Vegeta",Vegeta,individuale,bad,Vegeta Saga,y,,
+25,Yajirobe vs. Vegeta,Yajirobe,individuale,good,Vegeta Saga,y,,
+25,Yajirobe vs. Vegeta,Vegeta,individuale,bad,Vegeta Saga,y,,
+26,Gohan (Great Ape) vs. Vegeta,Gohan,individuale,good,Vegeta Saga,y,,
+26,Gohan (Great Ape) vs. Vegeta,Vegeta,individuale,bad,Vegeta Saga,y,,
+27,Krillin and Gohan vs. Banan and Sui,Krillin,individuale,good,Namek Saga,y,,
+27,Krillin and Gohan vs. Banan and Sui,Gohan,individuale,good,Namek Saga,y,,
+27,Krillin and Gohan vs. Banan and Sui,Banan,individuale,bad,Namek Saga,y,,
+27,Krillin and Gohan vs. Banan and Sui,Sui,individuale,bad,Namek Saga,y,,
+28,Vegeta vs. Cui,Vegeta,individuale,good,Namek Saga,y,,
+28,Vegeta vs. Cui,Cui,individuale,bad,Namek Saga,y,,
+29,Zarbon and Dodoria vs. Namekians,Namekian,anonimo,good,Namek Saga,y,,
+29,Zarbon and Dodoria vs. Namekians,Zarbon,individuale,bad,Namek Saga,y,,
+29,Zarbon and Dodoria vs. Namekians,Dodoria,individuale,bad,Namek Saga,y,,
+30,Krillin and Gohan vs. Dodoria,Krillin,individuale,good,Namek Saga,y,,
+30,Krillin and Gohan vs. Dodoria,Gohan,individuale,good,Namek Saga,y,,
+30,Krillin and Gohan vs. Dodoria,Dodoria,individuale,bad,Namek Saga,y,,
+31,Vegeta vs. Dodoria,Vegeta,individuale,good,Namek Saga,y,,
+31,Vegeta vs. Dodoria,Dodoria,individuale,bad,Namek Saga,y,,
+32,"Vegeta vs. Zarbon (base, transformed)",Vegeta,individuale,good,Namek Saga,y,,
+32,"Vegeta vs. Zarbon (base, transformed)",Zarbon,individuale,bad,Namek Saga,y,,
+33,"Yamcha, Tien Shinhan, and Chiaotzu vs. Piccolo",Yamcha,individuale,good,Namek Saga,y,,
+33,"Yamcha, Tien Shinhan, and Chiaotzu vs. Piccolo",Tien Shinhan,individuale,good,Namek Saga,y,,
+33,"Yamcha, Tien Shinhan, and Chiaotzu vs. Piccolo",Chiaotzu,individuale,good,Namek Saga,y,,
+33,"Yamcha, Tien Shinhan, and Chiaotzu vs. Piccolo",Piccolo,individuale,bad,Namek Saga,y,,
+34,"Vegeta vs. Zarbon (base, transformed) (rematch)",Vegeta,individuale,good,Namek Saga,y,rematch,
+34,"Vegeta vs. Zarbon (base, transformed) (rematch)",Zarbon,individuale,bad,Namek Saga,y,rematch,
+35,Gohan and Krillin vs. Guldo,Gohan,individuale,good,Namek Saga,y,,
+35,Gohan and Krillin vs. Guldo,Krillin,individuale,good,Namek Saga,y,,
+35,Gohan and Krillin vs. Guldo,Guldo,individuale,bad,Namek Saga,y,,
+36,"Vegeta, Gohan, and Krillin vs. Recoome",Vegeta,individuale,good,Namek Saga,y,,
+36,"Vegeta, Gohan, and Krillin vs. Recoome",Gohan,individuale,good,Namek Saga,y,,
+36,"Vegeta, Gohan, and Krillin vs. Recoome",Krillin,individuale,good,Namek Saga,y,,
+36,"Vegeta, Gohan, and Krillin vs. Recoome",Recoome,individuale,bad,Namek Saga,y,,
+37,Goku vs. Recoome,Goku,individuale,good,Namek Saga,y,,
+37,Goku vs. Recoome,Recoome,individuale,bad,Namek Saga,y,,
+38,Goku vs. Burter and Jeice,Goku,individuale,good,Namek Saga,y,,
+38,Goku vs. Burter and Jeice,Burter,individuale,bad,Namek Saga,y,,
+38,Goku vs. Burter and Jeice,Jeice,individuale,bad,Namek Saga,y,,
+39,Goku vs. Burter and Jeice,Goku,individuale,good,Captain Ginyu Saga,y,,
+39,Goku vs. Burter and Jeice,Burter,individuale,bad,Captain Ginyu Saga,y,,
+39,Goku vs. Burter and Jeice,Jeice,individuale,bad,Captain Ginyu Saga,y,,
+40,Goku vs. Captain Ginyu,Goku,individuale,good,Captain Ginyu Saga,y,,
+40,Goku vs. Captain Ginyu,Captain Ginyu,individuale,bad,Captain Ginyu Saga,y,,
+41,Frieza (First Form) vs. 3 Namekians (anime only),Namekian,anonimo,good,Captain Ginyu Saga,y,,anime only
+41,Frieza (First Form) vs. 3 Namekians (anime only),Frieza,individuale,bad,Captain Ginyu Saga,y,,anime only
+42,Nail vs. Frieza (First Form),Nail,individuale,good,Captain Ginyu Saga,y,,
+42,Nail vs. Frieza (First Form),Frieza,individuale,bad,Captain Ginyu Saga,y,,
+43,Gohan and Krillin vs. Captain Ginyu (Goku's body),Gohan,individuale,good,Captain Ginyu Saga,y,,
+43,Gohan and Krillin vs. Captain Ginyu (Goku's body),Krillin,individuale,good,Captain Ginyu Saga,y,,
+43,Gohan and Krillin vs. Captain Ginyu (Goku's body),Captain Ginyu,individuale,bad,Captain Ginyu Saga,y,,
+44,Vegeta vs. Jeice,Vegeta,individuale,good,Captain Ginyu Saga,y,,
+44,Vegeta vs. Jeice,Jeice,individuale,bad,Captain Ginyu Saga,y,,
+45,Vegeta vs. Captain Ginyu (Goku's Body),Vegeta,individuale,good,Captain Ginyu Saga,y,,
+45,Vegeta vs. Captain Ginyu (Goku's Body),Captain Ginyu,individuale,bad,Captain Ginyu Saga,y,,
+46,Nail vs. Frieza (1st Form),Nail,individuale,good,Frieza Saga,y,,
+46,Nail vs. Frieza (1st Form),Frieza,individuale,bad,Frieza Saga,y,,
+47,"Vegeta, Gohan and Krillin vs. Frieza (1st form)",Vegeta,individuale,good,Frieza Saga,y,,
+47,"Vegeta, Gohan and Krillin vs. Frieza (1st form)",Gohan,individuale,good,Frieza Saga,y,,
+47,"Vegeta, Gohan and Krillin vs. Frieza (1st form)",Krillin,individuale,good,Frieza Saga,y,,
+47,"Vegeta, Gohan and Krillin vs. Frieza (1st form)",Frieza,individuale,bad,Frieza Saga,y,,
+48,Vegeta vs. Frieza (1st Form),Vegeta,individuale,good,Frieza Saga,y,,
+48,Vegeta vs. Frieza (1st Form),Frieza,individuale,bad,Frieza Saga,y,,
+49,Gohan vs. Frieza (2nd Form),Gohan,individuale,good,Frieza Saga,y,,
+49,Gohan vs. Frieza (2nd Form),Frieza,individuale,bad,Frieza Saga,y,,
+50,Krillin vs. Frieza (2nd Form),Krillin,individuale,good,Frieza Saga,y,,
+50,Krillin vs. Frieza (2nd Form),Frieza,individuale,bad,Frieza Saga,y,,
+51,Piccolo vs. Frieza (2nd Form),Piccolo,individuale,good,Frieza Saga,y,,
+51,Piccolo vs. Frieza (2nd Form),Frieza,individuale,bad,Frieza Saga,y,,
+52,Piccolo vs. Frieza (3rd Form),Piccolo,individuale,good,Frieza Saga,y,,
+52,Piccolo vs. Frieza (3rd Form),Frieza,individuale,bad,Frieza Saga,y,,
+53,Gohan vs. Frieza (3rd Form),Gohan,individuale,good,Frieza Saga,y,,
+53,Gohan vs. Frieza (3rd Form),Frieza,individuale,bad,Frieza Saga,y,,
+54,"Gohan, Krillin, & Piccolo vs. Frieza (Final Form)",Gohan,individuale,good,Frieza Saga,y,,
+54,"Gohan, Krillin, & Piccolo vs. Frieza (Final Form)",Krillin,individuale,good,Frieza Saga,y,,
+54,"Gohan, Krillin, & Piccolo vs. Frieza (Final Form)",Piccolo,individuale,good,Frieza Saga,y,,
+54,"Gohan, Krillin, & Piccolo vs. Frieza (Final Form)",Frieza,individuale,bad,Frieza Saga,y,,
+55,Vegeta vs. Frieza (Final Form),Vegeta,individuale,good,Frieza Saga,y,,
+55,Vegeta vs. Frieza (Final Form),Frieza,individuale,bad,Frieza Saga,y,,
+56,Goku vs. Frieza (Final Form),Goku,individuale,good,Frieza Saga,y,,
+56,Goku vs. Frieza (Final Form),Frieza,individuale,bad,Frieza Saga,y,,
+57,Goku vs. Frieza (Final Form-50%),Goku,individuale,good,Frieza Saga,y,,
+57,Goku vs. Frieza (Final Form-50%),Frieza,individuale,bad,Frieza Saga,y,,
+58,Tien vs. Jeice & Burter (anime only),Tien Shinhan,individuale,good,Frieza Saga,y,,anime only
+58,Tien vs. Jeice & Burter (anime only),Jeice,individuale,bad,Frieza Saga,y,,anime only
+58,Tien vs. Jeice & Burter (anime only),Burter,individuale,bad,Frieza Saga,y,,anime only
+59,Yamcha vs. Recoome (anime only),Yamcha,individuale,good,Frieza Saga,y,,anime only
+59,Yamcha vs. Recoome (anime only),Recoome,individuale,bad,Frieza Saga,y,,anime only
+60,Chiaotzu vs. Guldo (anime only),Chiaotzu,individuale,good,Frieza Saga,y,,anime only
+60,Chiaotzu vs. Guldo (anime only),Guldo,individuale,bad,Frieza Saga,y,,anime only
+61,Goku (Super Saiyan) vs. Frieza (Final Form-50%),Goku,individuale,good,Frieza Saga,y,,
+61,Goku (Super Saiyan) vs. Frieza (Final Form-50%),Frieza,individuale,bad,Frieza Saga,y,,
+62,Goku (Super Saiyan) vs. Frieza (Final Form-70%),Goku,individuale,good,Frieza Saga,y,,
+62,Goku (Super Saiyan) vs. Frieza (Final Form-70%),Frieza,individuale,bad,Frieza Saga,y,,
+63,Goku (Super Saiyan) vs. Frieza (Final Form-100%),Goku,individuale,good,Frieza Saga,y,,
+63,Goku (Super Saiyan) vs. Frieza (Final Form-100%),Frieza,individuale,bad,Frieza Saga,y,,
+64,Gohan vs. Frieza (Final Form-50%) (anime only),Gohan,individuale,good,Frieza Saga,y,,anime only
+64,Gohan vs. Frieza (Final Form-50%) (anime only),Frieza,individuale,bad,Frieza Saga,y,,anime only
+65,Goku (Super Saiyan) vs. Frieza (Final Form-100% Depleted),Goku,individuale,good,Frieza Saga,y,,
+65,Goku (Super Saiyan) vs. Frieza (Final Form-100% Depleted),Frieza,individuale,bad,Frieza Saga,y,,
+66,Gohan vs. Vegeta (anime only),Gohan,individuale,good,Frieza Saga,y,,anime only
+66,Gohan vs. Vegeta (anime only),Vegeta,individuale,bad,Frieza Saga,y,,anime only
+67,Kami and Mr Popo vs. The Spice Boys and Garlic Jr.,Kami,individuale,good,Garlic Jr. Saga,n,,anime only
+67,Kami and Mr Popo vs. The Spice Boys and Garlic Jr.,Mr Popo,individuale,good,Garlic Jr. Saga,n,,anime only
+67,Kami and Mr Popo vs. The Spice Boys and Garlic Jr.,Spice,individuale,bad,Garlic Jr. Saga,n,,anime only
+67,Kami and Mr Popo vs. The Spice Boys and Garlic Jr.,Salt,individuale,bad,Garlic Jr. Saga,n,,anime only
+67,Kami and Mr Popo vs. The Spice Boys and Garlic Jr.,Mustard,individuale,bad,Garlic Jr. Saga,n,,anime only
+67,Kami and Mr Popo vs. The Spice Boys and Garlic Jr.,Vinegar,individuale,bad,Garlic Jr. Saga,n,,anime only
+67,Kami and Mr Popo vs. The Spice Boys and Garlic Jr.,Garlic Jr.,individuale,bad,Garlic Jr. Saga,n,,anime only
+68,Gohan vs. Chi-Chi (Infected,Gohan,individuale,good,Garlic Jr. Saga,n,,anime only
+68,Gohan vs. Chi-Chi (Infected,Chi-Chi,individuale,bad,Garlic Jr. Saga,n,,anime only
+69,Krillin vs. Master Roshi (Infected),Krillin,individuale,good,Garlic Jr. Saga,n,,anime only
+69,Krillin vs. Master Roshi (Infected),Master Roshi,individuale,bad,Garlic Jr. Saga,n,,anime only
+70,Gohan vs. The Spice Boys,Gohan,individuale,good,Garlic Jr. Saga,n,,anime only
+70,Gohan vs. The Spice Boys,Spice,individuale,bad,Garlic Jr. Saga,n,,anime only
+70,Gohan vs. The Spice Boys,Salt,individuale,bad,Garlic Jr. Saga,n,,anime only
+70,Gohan vs. The Spice Boys,Mustard,individuale,bad,Garlic Jr. Saga,n,,anime only
+70,Gohan vs. The Spice Boys,Vinegar,individuale,bad,Garlic Jr. Saga,n,,anime only
+71,Piccolo vs. Yamcha (Infected),Piccolo,individuale,good,Garlic Jr. Saga,n,,anime only
+71,Piccolo vs. Yamcha (Infected),Yamcha,individuale,bad,Garlic Jr. Saga,n,,anime only
+72,"Piccolo vs. The Spice Boys, Roshi (Infected), Chi-Chi (Infected), Yamcha (Infected)",Piccolo,individuale,good,Garlic Jr. Saga,n,,anime only
+72,"Piccolo vs. The Spice Boys, Roshi (Infected), Chi-Chi (Infected), Yamcha (Infected)",Spice,individuale,bad,Garlic Jr. Saga,n,,anime only
+72,"Piccolo vs. The Spice Boys, Roshi (Infected), Chi-Chi (Infected), Yamcha (Infected)",Salt,individuale,bad,Garlic Jr. Saga,n,,anime only
+72,"Piccolo vs. The Spice Boys, Roshi (Infected), Chi-Chi (Infected), Yamcha (Infected)",Mustard,individuale,bad,Garlic Jr. Saga,n,,anime only
+72,"Piccolo vs. The Spice Boys, Roshi (Infected), Chi-Chi (Infected), Yamcha (Infected)",Vinegar,individuale,bad,Garlic Jr. Saga,n,,anime only
+72,"Piccolo vs. The Spice Boys, Roshi (Infected), Chi-Chi (Infected), Yamcha (Infected)",Master Roshi,individuale,bad,Garlic Jr. Saga,n,,anime only
+72,"Piccolo vs. The Spice Boys, Roshi (Infected), Chi-Chi (Infected), Yamcha (Infected)",Chi-Chi,individuale,bad,Garlic Jr. Saga,n,,anime only
+72,"Piccolo vs. The Spice Boys, Roshi (Infected), Chi-Chi (Infected), Yamcha (Infected)",Yamcha,individuale,bad,Garlic Jr. Saga,n,,anime only
+73,Gohan vs. Salt,Gohan,individuale,good,Garlic Jr. Saga,n,,anime only
+73,Gohan vs. Salt,Salt,individuale,bad,Garlic Jr. Saga,n,,anime only
+74,Krillin vs. Mustard,Krillin,individuale,good,Garlic Jr. Saga,n,,anime only
+74,Krillin vs. Mustard,Mustard,individuale,bad,Garlic Jr. Saga,n,,anime only
+75,Gohan vs. Salt and Mustard,Gohan,individuale,good,Garlic Jr. Saga,n,,anime only
+75,Gohan vs. Salt and Mustard,Salt,individuale,bad,Garlic Jr. Saga,n,,anime only
+75,Gohan vs. Salt and Mustard,Mustard,individuale,bad,Garlic Jr. Saga,n,,anime only
+76,Gohan vs. Piccolo,Gohan,individuale,good,Garlic Jr. Saga,n,,anime only
+76,Gohan vs. Piccolo,Piccolo,individuale,bad,Garlic Jr. Saga,n,,anime only
+77,Gohan vs. Spice,Gohan,individuale,good,Garlic Jr. Saga,n,,anime only
+77,Gohan vs. Spice,Spice,individuale,bad,Garlic Jr. Saga,n,,anime only
+78,Krillin vs. Vinegar,Krillin,individuale,good,Garlic Jr. Saga,n,,anime only
+78,Krillin vs. Vinegar,Vinegar,individuale,bad,Garlic Jr. Saga,n,,anime only
+79,Gohan vs. Spice (transformed) and Vinegar (transformed),Gohan,individuale,good,Garlic Jr. Saga,n,,anime only
+79,Gohan vs. Spice (transformed) and Vinegar (transformed),Spice,individuale,bad,Garlic Jr. Saga,n,,anime only
+79,Gohan vs. Spice (transformed) and Vinegar (transformed),Vinegar,individuale,bad,Garlic Jr. Saga,n,,anime only
+80,"Gohan, Piccolo, and Krillin vs. Garlic Jr.",Gohan,individuale,good,Garlic Jr. Saga,n,,anime only
+80,"Gohan, Piccolo, and Krillin vs. Garlic Jr.",Piccolo,individuale,good,Garlic Jr. Saga,n,,anime only
+80,"Gohan, Piccolo, and Krillin vs. Garlic Jr.",Krillin,individuale,good,Garlic Jr. Saga,n,,anime only
+80,"Gohan, Piccolo, and Krillin vs. Garlic Jr.",Garlic Jr.,individuale,bad,Garlic Jr. Saga,n,,anime only
+81,"Gohan, Piccolo, and Krillin vs. Garlic Jr. (transformed)",Gohan,individuale,good,Garlic Jr. Saga,n,,anime only
+81,"Gohan, Piccolo, and Krillin vs. Garlic Jr. (transformed)",Piccolo,individuale,good,Garlic Jr. Saga,n,,anime only
+81,"Gohan, Piccolo, and Krillin vs. Garlic Jr. (transformed)",Krillin,individuale,good,Garlic Jr. Saga,n,,anime only
+81,"Gohan, Piccolo, and Krillin vs. Garlic Jr. (transformed)",Garlic Jr.,individuale,bad,Garlic Jr. Saga,n,,anime only
+82,Future Trunks vs. King Cold's soldiers,Future Trunks,individuale,good,Trunks Saga,y,,
+82,Future Trunks vs. King Cold's soldiers,King Cold's soldier,anonimo,bad,Trunks Saga,y,,
+83,Future Trunks (Super Saiyan) vs. Mecha Frieza,Future Trunks,individuale,good,Trunks Saga,y,,
+83,Future Trunks (Super Saiyan) vs. Mecha Frieza,Frieza,individuale,bad,Trunks Saga,y,,
+84,Future Trunks (Super Saiyan) vs. King Cold,Future Trunks,individuale,good,Trunks Saga,y,,
+84,Future Trunks (Super Saiyan) vs. King Cold,King Cold,individuale,bad,Trunks Saga,y,,
+85,Future Trunks (Super Saiyan) vs. Goku (Super Saiyan) (sparring),Future Trunks,individuale,good,Trunks Saga,y,sparring,
+85,Future Trunks (Super Saiyan) vs. Goku (Super Saiyan) (sparring),Goku,individuale,bad,Trunks Saga,y,sparring,
+86,Tien vs. Chiaotzu (training) (anime only),Tien Shinhan,individuale,good,Trunks Saga,y,training,anime only
+86,Tien vs. Chiaotzu (training) (anime only),Chiaotzu,individuale,bad,Trunks Saga,y,training,anime only
+87,Goku vs. Piccolo (training) (anime only),Goku,individuale,good,Trunks Saga,y,training,anime only
+87,Goku vs. Piccolo (training) (anime only),Piccolo,individuale,bad,Trunks Saga,y,training,anime only
+88,Goku and Piccolo vs. Gohan (training) (anime only),Goku,individuale,good,Trunks Saga,y,training,anime only
+88,Goku and Piccolo vs. Gohan (training) (anime only),Piccolo,individuale,good,Trunks Saga,y,training,anime only
+88,Goku and Piccolo vs. Gohan (training) (anime only),Gohan,individuale,bad,Trunks Saga,y,training,anime only
+89,Yamcha vs. Android 20,Yamcha,individuale,good,Androids Saga,y,,
+89,Yamcha vs. Android 20,Android 20,individuale,bad,Androids Saga,y,,
+90,Goku (Super Saiyan) vs. Android 19,Goku,individuale,good,Androids Saga,y,,
+90,Goku (Super Saiyan) vs. Android 19,Android 19,individuale,bad,Androids Saga,y,,
+91,Vegeta (Super Saiyan) vs. Android 19,Vegeta,individuale,good,Androids Saga,y,,
+91,Vegeta (Super Saiyan) vs. Android 19,Android 19,individuale,bad,Androids Saga,y,,
+92,Piccolo vs. Android 20,Piccolo,individuale,good,Androids Saga,y,,
+92,Piccolo vs. Android 20,Android 20,individuale,bad,Androids Saga,y,,
+93,Goku (Super Saiyan) vs. Android 20 (in Goku's nightmare) (anime only),Goku,individuale,good,Androids Saga,n,,anime only
+93,Goku (Super Saiyan) vs. Android 20 (in Goku's nightmare) (anime only),Android 20,individuale,bad,Androids Saga,n,,anime only
+94,Krillin vs. Android 20 (anime only),Krillin,individuale,good,Androids Saga,y,,anime only
+94,Krillin vs. Android 20 (anime only),Android 20,individuale,bad,Androids Saga,y,,anime only
+95,Vegeta (Super Saiyan) vs. Android 18,Vegeta,individuale,good,Androids Saga,y,,
+95,Vegeta (Super Saiyan) vs. Android 18,Android 18,individuale,bad,Androids Saga,y,,
+96,Future Trunks (Super Saiyan) vs. Android 18,Future Trunks,individuale,good,Androids Saga,y,,
+96,Future Trunks (Super Saiyan) vs. Android 18,Android 18,individuale,bad,Androids Saga,y,,
+97,Piccolo and Tien Shinhan vs. Android 17,Piccolo,individuale,good,Androids Saga,y,,
+97,Piccolo and Tien Shinhan vs. Android 17,Tien Shinhan,individuale,good,Androids Saga,y,,
+97,Piccolo and Tien Shinhan vs. Android 17,Android 17,individuale,bad,Androids Saga,y,,
+98,Piccolo vs. Cell (Imperfect Form),Piccolo,individuale,good,Imperfect Cell Saga,y,,
+98,Piccolo vs. Cell (Imperfect Form),Cell,individuale,bad,Imperfect Cell Saga,y,,
+99,Krillin vs. Cell (Imperfect Form) (anime only),Krillin,individuale,good,Imperfect Cell Saga,y,,anime only
+99,Krillin vs. Cell (Imperfect Form) (anime only),Cell,individuale,bad,Imperfect Cell Saga,y,,anime only
+100,Piccolo vs. Android 17,Piccolo,individuale,good,Imperfect Cell Saga,y,,
+100,Piccolo vs. Android 17,Android 17,individuale,bad,Imperfect Cell Saga,y,,
+101,Piccolo and Android 17 vs. Cell (Imperfect Form),Piccolo,individuale,good,Imperfect Cell Saga,y,,
+101,Piccolo and Android 17 vs. Cell (Imperfect Form),Android 17,individuale,good,Imperfect Cell Saga,y,,
+101,Piccolo and Android 17 vs. Cell (Imperfect Form),Cell,individuale,bad,Imperfect Cell Saga,y,,
+102,Android 16 vs. Cell (Imperfect Form),Android 16,individuale,good,Imperfect Cell Saga,y,,
+102,Android 16 vs. Cell (Imperfect Form),Cell,individuale,bad,Imperfect Cell Saga,y,,
+103,Android 16 vs. Cell (Semi-Perfect Form),Android 16,individuale,good,Imperfect Cell Saga,y,,
+103,Android 16 vs. Cell (Semi-Perfect Form),Cell,individuale,bad,Imperfect Cell Saga,y,,
+104,Tien Shinhan vs. Cell (Semi-Perfect Form),Tien Shinhan,individuale,good,Imperfect Cell Saga,y,,
+104,Tien Shinhan vs. Cell (Semi-Perfect Form),Cell,individuale,bad,Imperfect Cell Saga,y,,
+105,Tien vs. Cell (Semi-Perfect Form),Tien Shinhan,individuale,good,Perfect Cell Saga,y,,
+105,Tien vs. Cell (Semi-Perfect Form),Cell,individuale,bad,Perfect Cell Saga,y,,
+106,Vegeta (2nd Grade Super Saiyan) vs. Cell (Semi-Perfect Form),Vegeta,individuale,good,Perfect Cell Saga,y,,
+106,Vegeta (2nd Grade Super Saiyan) vs. Cell (Semi-Perfect Form),Cell,individuale,bad,Perfect Cell Saga,y,,
+107,Future Trunks (Super Saiyan) vs. Cell (Semi-Perfect Form),Future Trunks,individuale,good,Perfect Cell Saga,y,,
+107,Future Trunks (Super Saiyan) vs. Cell (Semi-Perfect Form),Cell,individuale,bad,Perfect Cell Saga,y,,
+108,Future Trunks (2nd Grade Super Saiyan) vs. Vegeta (2nd Grade Super Saiyan),Future Trunks,individuale,good,Perfect Cell Saga,y,,
+108,Future Trunks (2nd Grade Super Saiyan) vs. Vegeta (2nd Grade Super Saiyan),Vegeta,individuale,bad,Perfect Cell Saga,y,,
+109,"Krillin, Android 16, Android 18, and Future Trunks (2nd Grade Super Saiyan) vs. Cell (Semi-Perfect Form)",Krillin,individuale,good,Perfect Cell Saga,y,,
+109,"Krillin, Android 16, Android 18, and Future Trunks (2nd Grade Super Saiyan) vs. Cell (Semi-Perfect Form)",Android 16,individuale,good,Perfect Cell Saga,y,,
+109,"Krillin, Android 16, Android 18, and Future Trunks (2nd Grade Super Saiyan) vs. Cell (Semi-Perfect Form)",Android 18,individuale,good,Perfect Cell Saga,y,,
+109,"Krillin, Android 16, Android 18, and Future Trunks (2nd Grade Super Saiyan) vs. Cell (Semi-Perfect Form)",Future Trunks,individuale,good,Perfect Cell Saga,y,,
+109,"Krillin, Android 16, Android 18, and Future Trunks (2nd Grade Super Saiyan) vs. Cell (Semi-Perfect Form)",Cell,individuale,bad,Perfect Cell Saga,y,,
+110,Goku (Super Saiyan) vs. Gohan,Goku,individuale,good,Perfect Cell Saga,y,training,
+110,Goku (Super Saiyan) vs. Gohan,Gohan,individuale,bad,Perfect Cell Saga,y,training,
+111,Goku (Super Saiyan) vs. Gohan (Super Saiyan),Goku,individuale,good,Perfect Cell Saga,y,training,
+111,Goku (Super Saiyan) vs. Gohan (Super Saiyan),Gohan,individuale,bad,Perfect Cell Saga,y,training,
+112,Krillin and Future Trunks (2nd Grade Super Saiyan) vs. Cell (Perfect Form),Krillin,individuale,good,Perfect Cell Saga,y,,
+112,Krillin and Future Trunks (2nd Grade Super Saiyan) vs. Cell (Perfect Form),Future Trunks,individuale,good,Perfect Cell Saga,y,,
+112,Krillin and Future Trunks (2nd Grade Super Saiyan) vs. Cell (Perfect Form),Cell,individuale,bad,Perfect Cell Saga,y,,
+113,Vegeta (2nd Grade Super Saiyan) vs. Cell (Perfect Form),Vegeta,individuale,good,Perfect Cell Saga,y,,
+113,Vegeta (2nd Grade Super Saiyan) vs. Cell (Perfect Form),Cell,individuale,bad,Perfect Cell Saga,y,,
+114,Future Trunks (2nd Grade Super Saiyan) vs. Cell (Perfect Form),Future Trunks,individuale,good,Perfect Cell Saga,y,,
+114,Future Trunks (2nd Grade Super Saiyan) vs. Cell (Perfect Form),Cell,individuale,bad,Perfect Cell Saga,y,,
+115,Future Trunks (3rd Grade Super Saiyan) vs. Cell (Perfect Form),Future Trunks,individuale,good,Perfect Cell Saga,y,,
+115,Future Trunks (3rd Grade Super Saiyan) vs. Cell (Perfect Form),Cell,individuale,bad,Perfect Cell Saga,y,,
+116,Caroni vs. Cell (Perfect Form) (anime only),Caroni,individuale,good,Cell Games Saga,n,,anime only
+116,Caroni vs. Cell (Perfect Form) (anime only),Cell,individuale,bad,Cell Games Saga,n,,anime only
+117,Pirozhki vs. Cell (Perfect Form) (anime only),Pirozhki,individuale,good,Cell Games Saga,n,,anime only
+117,Pirozhki vs. Cell (Perfect Form) (anime only),Cell,individuale,bad,Cell Games Saga,n,,anime only
+118,Mr. Satan vs. Cell (Perfect Form),Mr. Satan,individuale,good,Cell Games Saga,y,,
+118,Mr. Satan vs. Cell (Perfect Form),Cell,individuale,bad,Cell Games Saga,y,,
+119,Goku (Full-Power Super Saiyan) vs. Cell (Perfect Form),Goku,individuale,good,Cell Games Saga,y,,
+119,Goku (Full-Power Super Saiyan) vs. Cell (Perfect Form),Cell,individuale,bad,Cell Games Saga,y,,
+120,Gohan (Full-Power Super Saiyan) vs. Cell (Perfect Form),Gohan,individuale,good,Cell Games Saga,y,,
+120,Gohan (Full-Power Super Saiyan) vs. Cell (Perfect Form),Cell,individuale,bad,Cell Games Saga,y,,
+121,Android 16 vs. Cell (Perfect Form),Android 16,individuale,good,Cell Games Saga,y,,
+121,Android 16 vs. Cell (Perfect Form),Cell,individuale,bad,Cell Games Saga,y,,
+122,"Goku (Full-Power Super Saiyan), Vegeta (2nd Grade Super Saiyan), Future Trunks (3rd Grade Super Saiyan), Piccolo, Krillin, Tien Shinhan, and Yamcha vs. 7 Cell Jr.s",Goku,individuale,good,Cell Games Saga,y,,
+122,"Goku (Full-Power Super Saiyan), Vegeta (2nd Grade Super Saiyan), Future Trunks (3rd Grade Super Saiyan), Piccolo, Krillin, Tien Shinhan, and Yamcha vs. 7 Cell Jr.s",Vegeta,individuale,good,Cell Games Saga,y,,
+122,"Goku (Full-Power Super Saiyan), Vegeta (2nd Grade Super Saiyan), Future Trunks (3rd Grade Super Saiyan), Piccolo, Krillin, Tien Shinhan, and Yamcha vs. 7 Cell Jr.s",Future Trunks,individuale,good,Cell Games Saga,y,,
+122,"Goku (Full-Power Super Saiyan), Vegeta (2nd Grade Super Saiyan), Future Trunks (3rd Grade Super Saiyan), Piccolo, Krillin, Tien Shinhan, and Yamcha vs. 7 Cell Jr.s",Piccolo,individuale,good,Cell Games Saga,y,,
+122,"Goku (Full-Power Super Saiyan), Vegeta (2nd Grade Super Saiyan), Future Trunks (3rd Grade Super Saiyan), Piccolo, Krillin, Tien Shinhan, and Yamcha vs. 7 Cell Jr.s",Krillin,individuale,good,Cell Games Saga,y,,
+122,"Goku (Full-Power Super Saiyan), Vegeta (2nd Grade Super Saiyan), Future Trunks (3rd Grade Super Saiyan), Piccolo, Krillin, Tien Shinhan, and Yamcha vs. 7 Cell Jr.s",Tien Shinhan,individuale,good,Cell Games Saga,y,,
+122,"Goku (Full-Power Super Saiyan), Vegeta (2nd Grade Super Saiyan), Future Trunks (3rd Grade Super Saiyan), Piccolo, Krillin, Tien Shinhan, and Yamcha vs. 7 Cell Jr.s",Yamcha,individuale,good,Cell Games Saga,y,,
+122,"Goku (Full-Power Super Saiyan), Vegeta (2nd Grade Super Saiyan), Future Trunks (3rd Grade Super Saiyan), Piccolo, Krillin, Tien Shinhan, and Yamcha vs. 7 Cell Jr.s",Cell Jr.,gruppo,bad,Cell Games Saga,y,,
+123,Gohan (Super Saiyan 2) vs. 7 Cell Jr.s,Gohan,individuale,good,Cell Games Saga,y,,
+123,Gohan (Super Saiyan 2) vs. 7 Cell Jr.s,Cell Jr.,gruppo,bad,Cell Games Saga,y,,
+124,Gohan (Super Saiyan 2) vs. Cell (Perfect and Power-Weighted Forms),Gohan,individuale,good,Cell Games Saga,y,,
+124,Gohan (Super Saiyan 2) vs. Cell (Perfect and Power-Weighted Forms),Cell,individuale,bad,Cell Games Saga,y,,
+125,Gohan (Super Saiyan 2) vs. Cell (Semi-Perfect Form),Gohan,individuale,good,Cell Games Saga,y,,
+125,Gohan (Super Saiyan 2) vs. Cell (Semi-Perfect Form),Cell,individuale,bad,Cell Games Saga,y,,
+126,Vegeta (2nd Grade Super Saiyan) vs. Cell (Super Perfect Form),Vegeta,individuale,good,Cell Games Saga,y,,
+126,Vegeta (2nd Grade Super Saiyan) vs. Cell (Super Perfect Form),Cell,individuale,bad,Cell Games Saga,y,,
+127,"Gohan (Super Saiyan 2), Piccolo, Krillin, Tien Shinhan, Yamcha, and Vegeta (2nd Grade Super Saiyan) vs. Cell (Super Perfect Form)",Gohan,individuale,good,Cell Games Saga,y,,
+127,"Gohan (Super Saiyan 2), Piccolo, Krillin, Tien Shinhan, Yamcha, and Vegeta (2nd Grade Super Saiyan) vs. Cell (Super Perfect Form)",Piccolo,individuale,good,Cell Games Saga,y,,
+127,"Gohan (Super Saiyan 2), Piccolo, Krillin, Tien Shinhan, Yamcha, and Vegeta (2nd Grade Super Saiyan) vs. Cell (Super Perfect Form)",Krillin,individuale,good,Cell Games Saga,y,,
+127,"Gohan (Super Saiyan 2), Piccolo, Krillin, Tien Shinhan, Yamcha, and Vegeta (2nd Grade Super Saiyan) vs. Cell (Super Perfect Form)",Tien Shinhan,individuale,good,Cell Games Saga,y,,
+127,"Gohan (Super Saiyan 2), Piccolo, Krillin, Tien Shinhan, Yamcha, and Vegeta (2nd Grade Super Saiyan) vs. Cell (Super Perfect Form)",Yamcha,individuale,good,Cell Games Saga,y,,
+127,"Gohan (Super Saiyan 2), Piccolo, Krillin, Tien Shinhan, Yamcha, and Vegeta (2nd Grade Super Saiyan) vs. Cell (Super Perfect Form)",Vegeta,individuale,good,Cell Games Saga,y,,
+127,"Gohan (Super Saiyan 2), Piccolo, Krillin, Tien Shinhan, Yamcha, and Vegeta (2nd Grade Super Saiyan) vs. Cell (Super Perfect Form)",Cell,individuale,bad,Cell Games Saga,y,,
+128,Future Trunks (Super Saiyan) vs. Future Android 17 and Android 18,Future Trunks,individuale,good,Cell Games Saga,y,,
+128,Future Trunks (Super Saiyan) vs. Future Android 17 and Android 18,Android 17,individuale,bad,Cell Games Saga,y,,
+128,Future Trunks (Super Saiyan) vs. Future Android 17 and Android 18,Android 18,individuale,bad,Cell Games Saga,y,,
+129,Future Trunks (Super Saiyan) vs. Cell (Imperfect Form: alternate timeline),Future Trunks,individuale,good,Cell Games Saga,y,,
+129,Future Trunks (Super Saiyan) vs. Cell (Imperfect Form: alternate timeline),Cell,individuale,bad,Cell Games Saga,y,,
+130,"Goku vs. Jeice, Burter, Recoome, and Guldo (anime only)",Goku,individuale,good,Other World Saga,n,,anime only
+130,"Goku vs. Jeice, Burter, Recoome, and Guldo (anime only)",Jeice,individuale,bad,Other World Saga,n,,anime only
+130,"Goku vs. Jeice, Burter, Recoome, and Guldo (anime only)",Burter,individuale,bad,Other World Saga,n,,anime only
+130,"Goku vs. Jeice, Burter, Recoome, and Guldo (anime only)",Recoome,individuale,bad,Other World Saga,n,,anime only
+130,"Goku vs. Jeice, Burter, Recoome, and Guldo (anime only)",Guldo,individuale,bad,Other World Saga,n,,anime only
+131,"Pikkon vs. Cell, Frieza, and King Cold (anime only)",Pikkon,individuale,good,Other World Saga,n,,anime only
+131,"Pikkon vs. Cell, Frieza, and King Cold (anime only)",Cell,individuale,bad,Other World Saga,n,,anime only
+131,"Pikkon vs. Cell, Frieza, and King Cold (anime only)",Frieza,individuale,bad,Other World Saga,n,,anime only
+131,"Pikkon vs. Cell, Frieza, and King Cold (anime only)",King Cold,individuale,bad,Other World Saga,n,,anime only
+132,Caterpy vs. Goku (anime only),Caterpy,individuale,good,Other World Saga,n,,anime only
+132,Caterpy vs. Goku (anime only),Goku,individuale,bad,Other World Saga,n,,anime only
+133,Olibu vs. Chapuchai (anime only),Olibu,individuale,good,Other World Saga,n,,anime only
+133,Olibu vs. Chapuchai (anime only),Chapuchai,individuale,bad,Other World Saga,n,,anime only
+134,Tapkar vs. Torbie (anime only),Tapkar,individuale,good,Other World Saga,n,,anime only
+134,Tapkar vs. Torbie (anime only),Torbie,individuale,bad,Other World Saga,n,,anime only
+135,Arqua vs. Goku (anime only),Arqua,individuale,good,Other World Saga,n,,anime only
+135,Arqua vs. Goku (anime only),Goku,individuale,bad,Other World Saga,n,,anime only
+136,Maraikoh vs. Froug (anime only),Maraikoh,individuale,good,Other World Saga,n,,anime only
+136,Maraikoh vs. Froug (anime only),Froug,individuale,bad,Other World Saga,n,,anime only
+137,Torbie vs. Pikkon (anime only),Torbie,individuale,good,Other World Saga,n,,anime only
+137,Torbie vs. Pikkon (anime only),Pikkon,individuale,bad,Other World Saga,n,,anime only
+138,Goku vs. Maraikoh (anime only),Goku,individuale,good,Other World Saga,n,,anime only
+138,Goku vs. Maraikoh (anime only),Maraikoh,individuale,bad,Other World Saga,n,,anime only
+139,Pikkon vs. Olibu (anime only),Pikkon,individuale,good,Other World Saga,n,,anime only
+139,Pikkon vs. Olibu (anime only),Olibu,individuale,bad,Other World Saga,n,,anime only
+140,Goku (Base/Super Saiyan) vs. Pikkon (anime only),Goku,individuale,good,Other World Saga,n,,anime only
+140,Goku (Base/Super Saiyan) vs. Pikkon (anime only),Pikkon,individuale,bad,Other World Saga,n,,anime only
+141,Gohan (Super Saiyan) vs. Robbers,Gohan,individuale,good,Great Saiyaman Saga,y,,
+141,Gohan (Super Saiyan) vs. Robbers,Robbers,anonimo,bad,Great Saiyaman Saga,y,,
+142,Gohan (Great Saiyaman) vs. Videl,Gohan,individuale,good,Great Saiyaman Saga,y,,
+142,Gohan (Great Saiyaman) vs. Videl,Videl,individuale,bad,Great Saiyaman Saga,y,,
+143,Chi-Chi vs. Videl,Chi-Chi,individuale,good,Great Saiyaman Saga,y,,
+143,Chi-Chi vs. Videl,Videl,individuale,bad,Great Saiyaman Saga,y,,
+144,Trunks vs. Goten,Trunks,individuale,good,World Tournament Saga,y,,
+144,Trunks vs. Goten,Goten,individuale,bad,World Tournament Saga,y,,
+145,Trunks vs. Mr Satan,Trunks,individuale,good,World Tournament Saga,y,,
+145,Trunks vs. Mr Satan,Mr. Satan,individuale,bad,World Tournament Saga,y,,
+146,Krillin vs. Pintar,Krillin,individuale,good,World Tournament Saga,y,,
+146,Krillin vs. Pintar,Pintar,individuale,bad,World Tournament Saga,y,,
+147,Piccolo vs. Supreme Kai,Piccolo,individuale,good,World Tournament Saga,y,,
+147,Piccolo vs. Supreme Kai,Supreme Kai,individuale,bad,World Tournament Saga,y,,
+148,Videl vs. Spopovich,Videl,individuale,good,World Tournament Saga,y,,
+148,Videl vs. Spopovich,Spopovich,individuale,bad,World Tournament Saga,y,,
+149,"Dabura vs. Kibito, Krillin, Piccolo, Goku, and Vegeta",Krillin,individuale,good,Babidi Saga,y,,
+149,"Dabura vs. Kibito, Krillin, Piccolo, Goku, and Vegeta",Piccolo,individuale,good,Babidi Saga,y,,
+149,"Dabura vs. Kibito, Krillin, Piccolo, Goku, and Vegeta",Goku,individuale,good,Babidi Saga,y,,
+149,"Dabura vs. Kibito, Krillin, Piccolo, Goku, and Vegeta",Vegeta,individuale,good,Babidi Saga,y,,
+149,"Dabura vs. Kibito, Krillin, Piccolo, Goku, and Vegeta",Kibito,individuale,good,Babidi Saga,y,,
+149,"Dabura vs. Kibito, Krillin, Piccolo, Goku, and Vegeta",Dabura,individuale,bad,Babidi Saga,y,,
+150,Vegeta vs. Pui Pui,Vegeta,individuale,good,Babidi Saga,y,,
+150,Vegeta vs. Pui Pui,Pui Pui,individuale,bad,Babidi Saga,y,,
+151,Goku vs. Yakon,Goku,individuale,good,Babidi Saga,y,,
+151,Goku vs. Yakon,Yakon,individuale,bad,Babidi Saga,y,,
+152,Goku (Super Saiyan 2) vs. Yakon,Goku,individuale,good,Babidi Saga,y,,
+152,Goku (Super Saiyan 2) vs. Yakon,Yakon,individuale,bad,Babidi Saga,y,,
+153,Mighty Mask (Goten and Trunks) vs. Killa,Goten,individuale,good,Babidi Saga,y,,
+153,Mighty Mask (Goten and Trunks) vs. Killa,Trunks,individuale,good,Babidi Saga,y,,
+153,Mighty Mask (Goten and Trunks) vs. Killa,Killa,individuale,bad,Babidi Saga,y,,
+154,Android 18 vs. Jewel,Android 18,individuale,good,Babidi Saga,y,,
+154,Android 18 vs. Jewel,Jewel,individuale,bad,Babidi Saga,y,,
+155,Android 18 vs. Mighty Mask (Goten and Trunks),Android 18,individuale,good,Babidi Saga,y,,
+155,Android 18 vs. Mighty Mask (Goten and Trunks),Goten,individuale,bad,Babidi Saga,y,,
+155,Android 18 vs. Mighty Mask (Goten and Trunks),Trunks,individuale,bad,Babidi Saga,y,,
+156,Android 18 vs. Mr. Satan,Android 18,individuale,good,Babidi Saga,y,,
+156,Android 18 vs. Mr. Satan,Mr. Satan,individuale,bad,Babidi Saga,y,,
+157,Gohan (Super Saiyan 2) vs. Dabura,Gohan,individuale,good,Babidi Saga,y,,
+157,Gohan (Super Saiyan 2) vs. Dabura,Dabura,individuale,bad,Babidi Saga,y,,
+158,Goku (Super Saiyan 2) vs. Majin Vegeta (Super Saiyan 2),Goku,individuale,good,Babidi Saga,y,,
+158,Goku (Super Saiyan 2) vs. Majin Vegeta (Super Saiyan 2),Vegeta,individuale,bad,Babidi Saga,y,,
+159,Goku (Super Saiyan 2) vs. Majin Vegeta (Super Saiyan 2),Goku,individuale,good,Majin Buu Saga,y,,
+159,Goku (Super Saiyan 2) vs. Majin Vegeta (Super Saiyan 2),Vegeta,individuale,bad,Majin Buu Saga,y,,
+160,Dabura vs. Majin Buu,Dabura,individuale,good,Majin Buu Saga,y,,
+160,Dabura vs. Majin Buu,Buu,individuale,bad,Majin Buu Saga,y,,
+161,Gohan (Super Saiyan 2) vs. Majin Buu,Gohan,individuale,good,Majin Buu Saga,y,,
+161,Gohan (Super Saiyan 2) vs. Majin Buu,Buu,individuale,bad,Majin Buu Saga,y,,
+162,Supreme Kai vs. Majin Buu,Supreme Kai,individuale,good,Majin Buu Saga,y,,
+162,Supreme Kai vs. Majin Buu,Buu,individuale,bad,Majin Buu Saga,y,,
+163,Dabura vs. Majin Buu,Dabura,individuale,good,Majin Buu Saga,y,,
+163,Dabura vs. Majin Buu,Buu,individuale,bad,Majin Buu Saga,y,,
+164,Majin Vegeta (Super Saiyan 2) vs. Majin Buu,Vegeta,individuale,good,Majin Buu Saga,y,,
+164,Majin Vegeta (Super Saiyan 2) vs. Majin Buu,Buu,individuale,bad,Majin Buu Saga,y,,
+165,Piccolo vs. Babidi,Piccolo,individuale,good,Majin Buu Saga,y,,
+165,Piccolo vs. Babidi,Babidi,individuale,bad,Majin Buu Saga,y,,
+166,Goku (Super Saiyan 3) vs. Majin Buu,Goku,individuale,good,Majin Buu Saga,y,,
+166,Goku (Super Saiyan 3) vs. Majin Buu,Buu,individuale,bad,Majin Buu Saga,y,,
+167,Goten vs. Krillin (Training) (anime only),Goten,individuale,good,Majin Buu Saga,y,training,anime only
+167,Goten vs. Krillin (Training) (anime only),Krillin,individuale,bad,Majin Buu Saga,y,training,anime only
+168,Gotenks vs. Majin Buu,Gotenks,individuale,good,Majin Buu Saga,y,,
+168,Gotenks vs. Majin Buu,Buu,individuale,bad,Majin Buu Saga,y,,
+169,Majin Buu vs. Evil Buu,Good Buu,individuale,good,Fusion Saga,y,,
+169,Majin Buu vs. Evil Buu,Buu,individuale,bad,Fusion Saga,y,,
+170,Gotenks (Base/Super Saiyan) vs. Super Buu,Gotenks,individuale,good,Fusion Saga,y,,
+170,Gotenks (Base/Super Saiyan) vs. Super Buu,Buu,individuale,bad,Fusion Saga,y,,
+171,Krillin vs. Super Buu,Krillin,individuale,good,Fusion Saga,y,,
+171,Krillin vs. Super Buu,Buu,individuale,bad,Fusion Saga,y,,
+172,Gotenks (Super Saiyan 3) vs. Super Buu,Gotenks,individuale,good,Fusion Saga,y,,
+172,Gotenks (Super Saiyan 3) vs. Super Buu,Buu,individuale,bad,Fusion Saga,y,,
+173,Gohan vs. Super Buu,Gohan,individuale,good,Fusion Saga,y,,
+173,Gohan vs. Super Buu,Buu,individuale,bad,Fusion Saga,y,,
+174,"Gohan vs. Super Buu (Goten, Trunks, and Piccolo absorbed)",Gohan,individuale,good,Fusion Saga,y,,
+174,"Gohan vs. Super Buu (Goten, Trunks, and Piccolo absorbed)",Buu,individuale,bad,Fusion Saga,y,,
+175,"Goku (Super Saiyan 3) vs. Super Buu (Goten, Trunks, and Piccolo absorbed) (anime only)",Goku,individuale,good,Fusion Saga,y,,anime only
+175,"Goku (Super Saiyan 3) vs. Super Buu (Goten, Trunks, and Piccolo absorbed) (anime only)",Buu,individuale,bad,Fusion Saga,y,,anime only
+176,"Goku (Super Saiyan 2) and Vegeta (Super Saiyan 2) vs. Super Buu (Goten, Trunks, Piccolo, and Gohan absorbed) (anime only)",Goku,individuale,good,Fusion Saga,y,,anime only
+176,"Goku (Super Saiyan 2) and Vegeta (Super Saiyan 2) vs. Super Buu (Goten, Trunks, Piccolo, and Gohan absorbed) (anime only)",Vegeta,individuale,good,Fusion Saga,y,,anime only
+176,"Goku (Super Saiyan 2) and Vegeta (Super Saiyan 2) vs. Super Buu (Goten, Trunks, Piccolo, and Gohan absorbed) (anime only)",Buu,individuale,bad,Fusion Saga,y,,anime only
+177,"Vegito (Base/Super Saiyan) vs. Super Buu (Goten, Trunk, Piccolo, and Gohan absorbed)",Vegito,individuale,good,Fusion Saga,y,,
+177,"Vegito (Base/Super Saiyan) vs. Super Buu (Goten, Trunk, Piccolo, and Gohan absorbed)",Buu,individuale,bad,Fusion Saga,y,,
+178,Yamcha vs. Olibu and Other World Warrior (anime only),Yamcha,individuale,good,Fusion Saga,y,,anime only
+178,Yamcha vs. Olibu and Other World Warrior (anime only),Olibu,individuale,bad,Fusion Saga,y,,anime only
+178,Yamcha vs. Olibu and Other World Warrior (anime only),Other World Warrior,anonimo,bad,Fusion Saga,y,,anime only
+179,"Candy Vegito vs. Super Buu (Goten, Trunks, Piccolo, and Gohan absorbed)",Vegito,individuale,good,Fusion Saga,y,,
+179,"Candy Vegito vs. Super Buu (Goten, Trunks, Piccolo, and Gohan absorbed)",Buu,individuale,bad,Fusion Saga,y,,
+180,Goku (Super Saiyan) vs. Gohan (image) (anime only),Goku,individuale,good,Fusion Saga,y,,anime only
+180,Goku (Super Saiyan) vs. Gohan (image) (anime only),Gohan,individuale,bad,Fusion Saga,y,,anime only
+181,Vegeta (Super Saiyan) vs. Gotenks (Super Saiyan 3-image) and Piccolo (image) (anime only),Vegeta,individuale,good,Fusion Saga,y,,anime only
+181,Vegeta (Super Saiyan) vs. Gotenks (Super Saiyan 3-image) and Piccolo (image) (anime only),Gotenks,individuale,bad,Fusion Saga,y,,anime only
+181,Vegeta (Super Saiyan) vs. Gotenks (Super Saiyan 3-image) and Piccolo (image) (anime only),Piccolo,individuale,bad,Fusion Saga,y,,anime only
+182,Goku (Super Saiyan) and Vegeta (Super Saiyan) vs. Super Buu (anime only),Goku,individuale,good,Fusion Saga,y,,anime only
+182,Goku (Super Saiyan) and Vegeta (Super Saiyan) vs. Super Buu (anime only),Vegeta,individuale,good,Fusion Saga,y,,anime only
+182,Goku (Super Saiyan) and Vegeta (Super Saiyan) vs. Super Buu (anime only),Buu,individuale,bad,Fusion Saga,y,,anime only
+183,Kid Buu vs. Western Supreme Kai (flashback) (anime only),Buu,individuale,good,Kid Buu Saga,n,flashback,anime only
+183,Kid Buu vs. Western Supreme Kai (flashback) (anime only),Western Supreme Kai,individuale,bad,Kid Buu Saga,n,flashback,anime only
+184,Kid Buu vs. Northern Supreme Kai (flashback) (anime only),Buu,individuale,good,Kid Buu Saga,n,flashback,anime only
+184,Kid Buu vs. Northern Supreme Kai (flashback) (anime only),Northern Supreme Kai,individuale,bad,Kid Buu Saga,n,flashback,anime only
+185,Kid Buu vs. Southern Supreme Kai (flashback) (anime only),Buu,individuale,good,Kid Buu Saga,n,flashback,anime only
+185,Kid Buu vs. Southern Supreme Kai (flashback) (anime only),Southern Supreme Kai,individuale,bad,Kid Buu Saga,n,flashback,anime only
+186,Majin Buu (Southern Supreme Kai absorbed) vs. Eastern Supreme Kai and Grand Supreme Kai (flashback) (anime only),Buu,individuale,good,Kid Buu Saga,n,flashback,anime only
+186,Majin Buu (Southern Supreme Kai absorbed) vs. Eastern Supreme Kai and Grand Supreme Kai (flashback) (anime only),Eastern Supreme Kai,individuale,bad,Kid Buu Saga,n,flashback,anime only
+186,Majin Buu (Southern Supreme Kai absorbed) vs. Eastern Supreme Kai and Grand Supreme Kai (flashback) (anime only),Grand Supreme Kai,individuale,bad,Kid Buu Saga,n,flashback,anime only
+187,Kid Buu vs. Goku (Super Saiyan) and Vegeta (Super Saiyan),Goku,individuale,good,Kid Buu Saga,y,,
+187,Kid Buu vs. Goku (Super Saiyan) and Vegeta (Super Saiyan),Vegeta,individuale,good,Kid Buu Saga,y,,
+187,Kid Buu vs. Goku (Super Saiyan) and Vegeta (Super Saiyan),Buu,individuale,bad,Kid Buu Saga,y,,
+188,Krillin vs. Yamcha (training) (anime only),Krillin,individuale,good,Kid Buu Saga,y,training,anime only
+188,Krillin vs. Yamcha (training) (anime only),Yamcha,individuale,bad,Kid Buu Saga,y,training,anime only
+189,"Krillin, Yamcha, Pikkon and Olibu vs. Kid Buu (anime only)",Krillin,individuale,good,Kid Buu Saga,y,,anime only
+189,"Krillin, Yamcha, Pikkon and Olibu vs. Kid Buu (anime only)",Yamcha,individuale,good,Kid Buu Saga,y,,anime only
+189,"Krillin, Yamcha, Pikkon and Olibu vs. Kid Buu (anime only)",Pikkon,individuale,good,Kid Buu Saga,y,,anime only
+189,"Krillin, Yamcha, Pikkon and Olibu vs. Kid Buu (anime only)",Olibu,individuale,good,Kid Buu Saga,y,,anime only
+189,"Krillin, Yamcha, Pikkon and Olibu vs. Kid Buu (anime only)",Buu,individuale,bad,Kid Buu Saga,y,,anime only
+190,Goku (Super Saiyan 2/3) vs. Kid Buu,Goku,individuale,good,Kid Buu Saga,y,,
+190,Goku (Super Saiyan 2/3) vs. Kid Buu,Buu,individuale,bad,Kid Buu Saga,y,,
+191,Vegeta vs. Kid Buu,Vegeta,individuale,good,Kid Buu Saga,y,,
+191,Vegeta vs. Kid Buu,Buu,individuale,bad,Kid Buu Saga,y,,
+192,Goku (Super Saiyan 3) vs. Kid Buu,Goku,individuale,good,Kid Buu Saga,y,,
+192,Goku (Super Saiyan 3) vs. Kid Buu,Buu,individuale,bad,Kid Buu Saga,y,,
+193,Vegeta (Super Saiyan 2) vs. Kid Buu,Vegeta,individuale,good,Kid Buu Saga,y,,
+193,Vegeta (Super Saiyan 2) vs. Kid Buu,Buu,individuale,bad,Kid Buu Saga,y,,
+194,Mr. Satan vs. Kid Buu,Mr. Satan,individuale,good,Kid Buu Saga,y,,
+194,Mr. Satan vs. Kid Buu,Buu,individuale,bad,Kid Buu Saga,y,,
+195,Majin Buu vs. Kid Buu,Good Buu,individuale,good,Kid Buu Saga,y,,
+195,Majin Buu vs. Kid Buu,Buu,individuale,bad,Kid Buu Saga,y,,
+196,Vegeta vs. Kid Buu,Vegeta,individuale,good,Kid Buu Saga,y,,
+196,Vegeta vs. Kid Buu,Buu,individuale,bad,Kid Buu Saga,y,,
+197,Goku (Super Saiyan 2) vs. Kid Buu,Goku,individuale,good,Kid Buu Saga,y,,
+197,Goku (Super Saiyan 2) vs. Kid Buu,Buu,individuale,bad,Kid Buu Saga,y,,
+198,Goku vs. Goten (training),Goku,individuale,good,Peaceful World Saga,y,training,
+198,Goku vs. Goten (training),Goten,individuale,bad,Peaceful World Saga,y,training,
+199,Pan vs. Wild Tiger,Pan,individuale,good,Peaceful World Saga,y,,
+199,Pan vs. Wild Tiger,Wild Tiger,individuale,bad,Peaceful World Saga,y,,
+200,Goku vs. Uub,Goku,individuale,good,Peaceful World Saga,y,,
+200,Goku vs. Uub,Uub,individuale,bad,Peaceful World Saga,y,,
+201,Pan vs. Goten (anime only),Pan,individuale,good,Peaceful World Saga,y,,anime only
+201,Pan vs. Goten (anime only),Goten,individuale,bad,Peaceful World Saga,y,,anime only
