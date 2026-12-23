@@ -1,0 +1,2 @@
+Cartella dove inserire manuali macchina tipo berlina.
+Cancellare al prossimo push
