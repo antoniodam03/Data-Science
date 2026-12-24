@@ -1,0 +1,69 @@
+{
+  "doc_id": "a4",
+  "doc_title": "Audi A4",
+  "brand": "Audi",
+  "category": "Berlina",
+  "edition": "b962902274b5c43a",
+  "page": 15,
+  "text": "Accesso rapido\n\nSpie rosse\n\nActive lane assist\nð \npag. 186\n\n\n\nSpia centrale\nð \npag. 12,\nquadro strumenti\nð \npag. 18\n\nPre sense\nð \npag. 190,\nð \npag. 190\n\n\n\n\n\nSistema di raffreddamento\nð \npag. 21,\nð \npag. 294,\nð \npag. 294,\nð \npag. 296\n\nAdBlue\nð \npag. 282\n\n\n\n\n\nAdBlue\nð \npag. 282\n\n\n\nCofano del vano motore\nð \npag. 290\n\n\n\nCintura di sicurezza\nð \npag. 83\n\n\n\nPressione dell'olio motore\nð \npag. 292\n\n\n\nCambio\nð \npag. 121,\nfrizione\nð \npag. 121\n\n\n\nLivello dell'olio motore (MIN)\nð \npag. 292\n\n\n\nRete di bordo\nð \npag. 299\n\n\n\nSistema di trazione\nð \npag. 124,\nrete di bordo\nð \npag. 299\n\n\n\nSpie gialle\n\nSpia centrale\nð \npag. 12\n\n\n\nFreno di stazionamento elettromeccanico\nð \npag. 128\n\n\n\nLimitazione del regime motore\nð \npag. 21\n\n\n\nFreno di stazionamento elettromeccanico\nð \npag. 130,\nimpianto freni\nð \npag. 298\n\nLimitazione del numero di giri\nð \npag. 21,\nsistema di trazione\nð \npag. 124\n\n\n\n\n\nChiusura centralizzata\nð \npag. 44\n\nSterzo\nð \npag. 142\n\n\n\n\n\nBatteria della chiave con telecomando\nð \npag. 49\n\nBloccasterzo\nð \npag. 142\n\n\n\n\n\nAdaptive cruise control\nð \npag. 175,\nrichiesta di intervento frenante\nð \npag. 177,\ncontrollo alla partenza\nð \npag. 182\n\nControllo lampade\nð \npag. 67\n\n\n\n\n\nAdaptive light\nð \npag. 67\n\n\n\nRegolazione della profondità dei\nfari\nð \npag. 67\n\n\n\nSistema di assistenza in coda\nð \npag. 184\n\n\n\nRichiesta di intervento sullo sterzo (sistema di assistenza in coda)\nð \npag. 184\n\nSensore luminosità e pioggia\nð \npag. 67,\nð \npag. 74\n\n\n\n\n\n8W1012750AN\n\nAvvertimento distanza\nð \npag. 185\n\nImpianto tergicristalli\nð \npag. 74\n\n\n\n\n\n\n13",
+  "figures": [
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 15,
+      "fig_id": "a4-p0015-f000",
+      "type": "figure",
+      "bbox": [
+        32.01573944091797,
+        45.265716552734375,
+        210.34674072265625,
+        566.269775390625
+      ],
+      "caption": "Spia centrale\nð \npag. 12,\nquadro strumenti\nð \npag. 18\n\nSistema di raffreddamento\nð \npag. 21,\nð \npag. 294,\nð \npag. 294,\nð \npag. 296",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0015-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 15,
+      "fig_id": "a4-p0015-f001",
+      "type": "figure",
+      "bbox": [
+        220.51974487304688,
+        261.5968017578125,
+        398.8507385253906,
+        567.9387817382812
+      ],
+      "caption": "Spia centrale\nð \npag. 12\n\nLimitazione del regime motore\nð \npag. 21",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0015-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 15,
+      "fig_id": "a4-p0015-f002",
+      "type": "figure",
+      "bbox": [
+        220.51974487304688,
+        32.015777587890625,
+        398.8507385253906,
+        247.34677124023438
+      ],
+      "caption": "Active lane assist\nð \npag. 186\n\nPre sense\nð \npag. 190,\nð \npag. 190",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0015-f002.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

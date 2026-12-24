@@ -1,0 +1,145 @@
+{
+  "doc_id": "classec",
+  "doc_title": "Mercedes Classe C",
+  "brand": "Mercedes",
+  "category": "Berlina",
+  "edition": "8ce708bdbbb0d222",
+  "page": 55,
+  "text": "Classe C Berlina - Istruzioni d'uso\n\nAvviamento rapido e suggerimenti\nPreparazione della vacanza\n\nSMALTIRE IL GIUBBOTTO AD ALTA VISIBILITÀ CONFORMEMENTE ALLE \nNORME DI TUTELA AMBIENTALE:\n\n%\nIn caso di giubbotto ad alta visibilità nuovo eliminare la pellicola\ndella confezione prima di inserirlo nell'apposito vano. In caso\ncontrario questa potrebbe causare lo scivolamento indesiderato\no rendere difficoltoso il prelievo.\nAttenersi alle disposizioni di legge in vigore nei singoli Paesi.\n\nR\nA tal fine rivolgersi alla ditta di smaltimento preposta.\n\nEstrazione del triangolo di emergenza\n\n1 Numero massimo di lavaggi\n2 Temperatura massima di lavaggio\n3 Non candeggiare\n4 Non stirare\n5 Non utilizzare l'asciugabiancheria\n6 Non lavare a secco\n7 Giubbotto ad alta visibilità, categoria 2\n\n#\nSpingere il supporto del triangolo di emergenza 1 sui due lati nella\ndirezione indicata dalla freccia e aprirlo.\n\n#\nEstrarre il triangolo di emergenza 2.\n\nSolo se il giubbotto ad alta visibilità è della taglia adatta ed è completamente\nchiuso, i requisiti definiti nelle norme di legge risultano soddisfatti.\n\nIl triangolo di emergenza si trova nel cofano del bagagliaio.\n\nPanoramica della borsa di pronto soccorso\n\nSOSTITUIRE IL GIUBBOTTO AD ALTA VISIBILITÀ NEI SEGUENTI CASI:\n\nR\nLe fasce catarifrangenti sono danneggiate o sporche.\n\nR\nÈ stato superato il numero massimo di lavaggi ammesso.\n\nR\nLe caratteristiche di catarifrangenza hanno subito un deterioramento,\nadesempio a causa dell'esposizione permanente ai raggi solari.\n\nF206 0176 06",
+  "figures": [
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 55,
+      "fig_id": "classec-p0055-f000",
+      "type": "figure",
+      "bbox": [
+        0.0,
+        0.0,
+        621.2269897460938,
+        66.84612274169922
+      ],
+      "caption": "Classe C Berlina - Istruzioni d'uso\nAvviamento rapido e suggerimenti\nPreparazione della vacanza\nSMALTIRE IL GIUBBOTTO AD ALTA VISIBILITÀ CONFORMEMENTE ALLE \nNORME DI TUTELA AMBIENTALE:",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0055-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 55,
+      "fig_id": "classec-p0055-f001",
+      "type": "figure",
+      "bbox": [
+        43.0,
+        88.0,
+        400.4448547363281,
+        179.20126342773438
+      ],
+      "caption": "%\nIn caso di giubbotto ad alta visibilità nuovo eliminare la pellicola\ndella confezione prima di inserirlo nell'apposito vano. In caso\ncontrario questa potrebbe causare lo scivolamento indesiderato\no rendere difficoltoso il prelievo.\nAttenersi alle disposizioni di legge in vigore nei singoli Paesi.\nR\nA tal fine rivolgersi alla ditta di smaltimento preposta.\nSMALTIRE IL GIUBBOTTO AD ALTA VISIBILITÀ CONFORMEMENTE ALLE \nNORME DI TUTELA AMBIENTALE:",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0055-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 55,
+      "fig_id": "classec-p0055-f002",
+      "type": "figure",
+      "bbox": [
+        426.4461669921875,
+        189.79254150390625,
+        606.3411865234375,
+        337.29254150390625
+      ],
+      "caption": "#\nSpingere il supporto del triangolo di emergenza 1 sui due lati nella\ndirezione indicata dalla freccia e aprirlo.\nEstrazione del triangolo di emergenza\n#\nEstrarre il triangolo di emergenza 2.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0055-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 55,
+      "fig_id": "classec-p0055-f003",
+      "type": "figure",
+      "bbox": [
+        43.00965118408203,
+        186.69189453125,
+        222.89065551757812,
+        280.19189453125
+      ],
+      "caption": "1 Numero massimo di lavaggi\n2 Temperatura massima di lavaggio\n3 Non candeggiare\n4 Non stirare\n5 Non utilizzare l'asciugabiancheria\n6 Non lavare a secco\n7 Giubbotto ad alta visibilità, categoria 2\n%\nIn caso di giubbotto ad alta visibilità nuovo eliminare la pellicola\ndella confezione prima di inserirlo nell'apposito vano. In caso\ncontrario questa potrebbe causare lo scivolamento indesiderato\no rendere difficoltoso il prelievo.\nAttenersi alle disposizioni di legge in vigore nei singoli Paesi.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0055-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 55,
+      "fig_id": "classec-p0055-f004",
+      "type": "figure",
+      "bbox": [
+        782.0,
+        18.0,
+        820.0,
+        56.0
+      ],
+      "caption": "SMALTIRE IL GIUBBOTTO AD ALTA VISIBILITÀ CONFORMEMENTE ALLE \nNORME DI TUTELA AMBIENTALE:",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0055-f004.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 55,
+      "fig_id": "classec-p0055-f005",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        512.740478515625,
+        824.94580078125,
+        538.672119140625
+      ],
+      "caption": "Panoramica della borsa di pronto soccorso",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0055-f005.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 55,
+      "fig_id": "classec-p0055-f006",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        552.7401733398438,
+        824.94580078125,
+        578.6718139648438
+      ],
+      "caption": "",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0055-f006.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

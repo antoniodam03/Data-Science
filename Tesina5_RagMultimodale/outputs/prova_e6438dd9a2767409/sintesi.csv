@@ -1,0 +1,5 @@
+,filter_ok,filter_ok,hit@1,hit@1,hit@3,hit@3,hit@5,hit@5,rr@10,rr@10,self_consistency,self_consistency
+,mean,count,mean,count,mean,count,mean,count,mean,count,mean,count
+split,,,,,,,,,,,,
+dev,1.0,10,1.0,10,1.0,10,1.0,10,1.0,10,,0
+test,1.0,10,0.9,10,0.9,10,1.0,10,0.925,10,,0

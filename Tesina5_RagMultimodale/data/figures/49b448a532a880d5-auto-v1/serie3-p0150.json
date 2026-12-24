@@ -1,0 +1,164 @@
+{
+  "doc_id": "serie3",
+  "doc_title": "BMW Serie 3",
+  "brand": "BMW",
+  "category": "Berlina",
+  "edition": "49b448a532a880d5",
+  "page": 150,
+  "text": "Azionamento\nVisualizzazione\n\nNei messaggi urgenti un avviso integrativo\nviene visualizzato automaticamente sul control\ndisplay.\n\nAlcuni messaggi del Check-Control scompaiono automaticamente dopo circa 20 secondi e rimangono memorizzati. I messaggi\ndel Check-Control memorizzati possono essere visualizzati sul Control Display. I messaggi urgenti del Check-Control vengono visualizzati in modo permanente e possono\nessere temporaneamente nascosti.\n\nIn presenza di più anomalie, i mssaggi vengono visualizzati in sequenza.\n\nMessaggi specifici che venivano visualizzati\ndurante la marcia vengono nuovamente visualizzati dopo la disattivazione della predisposizione alla marcia.\n\nNascondere i messaggi del Check-\nControl\n\nI simboli nella strumentazione combinata indicano un messaggio del Check-\nControl attivo o memorizzato.\n\nSe necessario, è possibile nascondere brevemente i messaggi del Check-Control visualizzati in modo permanente. Dopo circa\n8 secondi questi messaggi vengono automaticamente visualizzati di nuovo.\n\nUn simbolo della freccia accanto al messaggio del Check-Control indica se è possibile\nnascondere il messaggio.\n\nPer nascondere i messaggi di Check-\nControl, premere il pulsante a freccia\nsinistro sul volante.\n\nSpie di controllo e spie di\navvertimento\n\nVisualizzazione dei messaggi del\nCheck-Control memorizzati\n\nPrincipio\n\nUlteriori informazioni (per es. sulla causa di\nun'anomalia e sulla sua risoluzione) possono\nessere richiamate tramite il Check-Control.\n\nLe spie di controllo e di avvertimento nella\nstrumentazione combinata segnalano lo stato\ndi alcune funzioni nel veicolo. Le spie di controllo e di avvertimento segnalano la presenza\ndi anomalie nei sistemi sorvegliati.\n\nA seconda del messaggio del Check-Control si\npossono selezionare altri aiuti.\n\n1.\n  Menu App\n\nAspetti generali\n\n2. « Vettura »\n\nLe spie di controllo e di avvertimento possono\naccendersi in combinazioni e colori diversi.\n\n3. « Stato vettura »\n\n4. « Check-Control »\n\nIn fase di azionamento della predisposizione\nalla marcia, viene controllato il funzionamento\ndi alcune spie che si accendono brevemente.\n\n5. Selezionare il messaggio di testo desiderato.\n\nVisualizzazione\n\nUn messaggio del Check-Control viene visualizzato nella strumentazione combinata sotto\nforma di messaggio di testo con simbolo.\n\n150\nOnline Edition for Part no. 01405B73896 - VI/25",
+  "figures": [
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 150,
+      "fig_id": "serie3-p0150-f000",
+      "type": "figure",
+      "bbox": [
+        207.7637939453125,
+        155.70431518554688,
+        235.7637939453125,
+        183.70431518554688
+      ],
+      "caption": "I simboli nella strumentazione combinata indicano un messaggio del Check-\nControl attivo o memorizzato.\nMessaggi specifici che venivano visualizzati\ndurante la marcia vengono nuovamente visualizzati dopo la disattivazione della predisposizione alla marcia.\nSe necessario, è possibile nascondere brevemente i messaggi del Check-Control visualizzati in modo permanente. Dopo circa\n8 secondi questi messaggi vengono automaticamente visualizzati di nuovo.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0150-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 150,
+      "fig_id": "serie3-p0150-f001",
+      "type": "figure",
+      "bbox": [
+        207.7637939453125,
+        184.79556274414062,
+        235.7637939453125,
+        212.79556274414062
+      ],
+      "caption": "I simboli nella strumentazione combinata indicano un messaggio del Check-\nControl attivo o memorizzato.\nSe necessario, è possibile nascondere brevemente i messaggi del Check-Control visualizzati in modo permanente. Dopo circa\n8 secondi questi messaggi vengono automaticamente visualizzati di nuovo.\nMessaggi specifici che venivano visualizzati\ndurante la marcia vengono nuovamente visualizzati dopo la disattivazione della predisposizione alla marcia.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0150-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 150,
+      "fig_id": "serie3-p0150-f002",
+      "type": "figure",
+      "bbox": [
+        207.7637939453125,
+        213.88681030273438,
+        235.7637939453125,
+        241.88681030273438
+      ],
+      "caption": "Se necessario, è possibile nascondere brevemente i messaggi del Check-Control visualizzati in modo permanente. Dopo circa\n8 secondi questi messaggi vengono automaticamente visualizzati di nuovo.\nUn simbolo della freccia accanto al messaggio del Check-Control indica se è possibile\nnascondere il messaggio.\nSpie di controllo e spie di\navvertimento",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0150-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 150,
+      "fig_id": "serie3-p0150-f003",
+      "type": "figure",
+      "bbox": [
+        207.7637939453125,
+        242.97805786132812,
+        235.7637939453125,
+        270.9780578613281
+      ],
+      "caption": "Spie di controllo e spie di\navvertimento\nUn simbolo della freccia accanto al messaggio del Check-Control indica se è possibile\nnascondere il messaggio.\nPer nascondere i messaggi di Check-\nControl, premere il pulsante a freccia\nsinistro sul volante.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0150-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 150,
+      "fig_id": "serie3-p0150-f004",
+      "type": "figure",
+      "bbox": [
+        12.173230171203613,
+        269.7043151855469,
+        40.1732292175293,
+        297.7043151855469
+      ],
+      "caption": "Per nascondere i messaggi di Check-\nControl, premere il pulsante a freccia\nsinistro sul volante.\nUn simbolo della freccia accanto al messaggio del Check-Control indica se è possibile\nnascondere il messaggio.\nVisualizzazione dei messaggi del\nCheck-Control memorizzati",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0150-f004.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 150,
+      "fig_id": "serie3-p0150-f005",
+      "type": "figure",
+      "bbox": [
+        15.833532333374023,
+        10.314462661743164,
+        29.34623146057129,
+        25.61846160888672
+      ],
+      "caption": "Azionamento\nVisualizzazione\nAlcuni messaggi del Check-Control scompaiono automaticamente dopo circa 20 secondi e rimangono memorizzati. I messaggi\ndel Check-Control memorizzati possono essere visualizzati sul Control Display. I messaggi urgenti del Check-Control vengono visualizzati in modo permanente e possono\nessere temporaneamente nascosti.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0150-f005.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 150,
+      "fig_id": "serie3-p0150-f006",
+      "type": "figure",
+      "bbox": [
+        12.173230171203613,
+        230.71377563476562,
+        25.293230056762695,
+        243.11376953125
+      ],
+      "caption": "Un simbolo della freccia accanto al messaggio del Check-Control indica se è possibile\nnascondere il messaggio.\nSe necessario, è possibile nascondere brevemente i messaggi del Check-Control visualizzati in modo permanente. Dopo circa\n8 secondi questi messaggi vengono automaticamente visualizzati di nuovo.\nPer nascondere i messaggi di Check-\nControl, premere il pulsante a freccia\nsinistro sul volante.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0150-f006.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 150,
+      "fig_id": "serie3-p0150-f007",
+      "type": "figure",
+      "bbox": [
+        24.929140090942383,
+        410.7137451171875,
+        37.56914138793945,
+        423.1137390136719
+      ],
+      "caption": "1.\n  Menu App\n2. « Vettura »\nA seconda del messaggio del Check-Control si\npossono selezionare altri aiuti.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0150-f007.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

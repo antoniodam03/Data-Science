@@ -1,0 +1,145 @@
+{
+  "doc_id": "x1",
+  "doc_title": "BMW X1",
+  "brand": "BMW",
+  "category": "SUV",
+  "edition": "0d5e98a3d899ad22",
+  "page": 55,
+  "text": "BMW iDrive\nAzionamento\n\nun Centro Assistenza autorizzato, a un altro\nCentro Assistenza qualificato o a un'officina\nspecializzata.\n\n7\nTemperatura esterna  173\n\n8\nCampo di indicazione centrale  174\n\nShift Lights  173\n\n9\nModalità di guida My Modes  152\n\nPanoramica\n\n10 Speed Limit Info  249\n\nSpeed Limit Assist  278\n\n11 Ora  177\n\n12 Indicatore livello del carburante  172\n\nAutonomia  172\n\nLe posizioni di alcuni indicatori possono variare, per es. l'indicatore della leva selettrice.\n\nLa visualizzazione nel quadro strumenti può\ndifferire parzialmente dalle illustrazioni nel libretto di uso e manutenzione.\n\nLa strumentazione combinata si trova dietro il\nvolante.\n\nUlteriori informazioni:\n\nCampi di visualizzazione nel quadro\nstrumenti\n\nSpie di controllo e spie di avvertimento, vedi\npagina 162.\n\nElementi di comando sul volante\n\nElemento\ndi comando\n\nFunzione\n\nVisualizzare l’elenco menu nel\nquadro strumenti.\n\nRuotare la rotella zigrinata: scorrere la selezione verso l'alto o\nverso il basso.\n\n1\nIndicatore di velocità\n\n2\nSistemi di assistenza alla guida  249\n\nSistemi di assistenza al parcheggio  284\n\nInclinare la rotella zigrinata nella\ndirezione corrispondente: spostare la selezione verso sinistra\no verso destra.\n\n3\nDriver Attention Camera  243\n\n4\nCheck-Control  161\n\nIndicatore della leva selettrice  145\n\nPremere la rotella zigrinata: confermare la selezione.\n\nSuggeritore cambio  170\n\nListe di selezione  169\n\nEfficiency Trainer  371\n\n5\nIndicatore di potenza  170\n\nContagiri  171\n\n6\nTemperatura motore  173\n\n55\nOnline Edition for Part no. 01405B9DCA5 - VI/26",
+  "figures": [
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 55,
+      "fig_id": "x1-p0055-f000",
+      "type": "figure",
+      "bbox": [
+        26.346460342407227,
+        283.93499755859375,
+        211.78646850585938,
+        384.4150085449219
+      ],
+      "caption": "1\nIndicatore di velocità\nCampi di visualizzazione nel quadro\nstrumenti\nElementi di comando sul volante",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0055-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 55,
+      "fig_id": "x1-p0055-f001",
+      "type": "figure",
+      "bbox": [
+        26.346460342407227,
+        115.87360382080078,
+        211.78646850585938,
+        216.35360717773438
+      ],
+      "caption": "La strumentazione combinata si trova dietro il\nvolante.\nPanoramica\n11 Ora  177",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0055-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 55,
+      "fig_id": "x1-p0055-f002",
+      "type": "figure",
+      "bbox": [
+        26.346460342407227,
+        43.35432815551758,
+        211.7637939453125,
+        89.02362060546875
+      ],
+      "caption": "un Centro Assistenza autorizzato, a un altro\nCentro Assistenza qualificato o a un'officina\nspecializzata.\nPanoramica\n7\nTemperatura esterna  173",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0055-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 55,
+      "fig_id": "x1-p0055-f003",
+      "type": "figure",
+      "bbox": [
+        221.93702697753906,
+        306.8582763671875,
+        407.3543701171875,
+        349.9832763671875
+      ],
+      "caption": "Elemento\ndi comando\nFunzione\nVisualizzare l’elenco menu nel\nquadro strumenti.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0055-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 55,
+      "fig_id": "x1-p0055-f004",
+      "type": "figure",
+      "bbox": [
+        224.93702697753906,
+        349.9582824707031,
+        252.93702697753906,
+        377.9582824707031
+      ],
+      "caption": "Elemento\ndi comando\nVisualizzare l’elenco menu nel\nquadro strumenti.\nRuotare la rotella zigrinata: scorrere la selezione verso l'alto o\nverso il basso.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0055-f004.png",
+      "table": ""
+    },
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 55,
+      "fig_id": "x1-p0055-f005",
+      "type": "figure",
+      "bbox": [
+        224.93702697753906,
+        383.7877502441406,
+        252.93702697753906,
+        411.7877502441406
+      ],
+      "caption": "Ruotare la rotella zigrinata: scorrere la selezione verso l'alto o\nverso il basso.\nElemento\ndi comando\n2\nSistemi di assistenza alla guida  249",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0055-f005.png",
+      "table": ""
+    },
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 55,
+      "fig_id": "x1-p0055-f006",
+      "type": "figure",
+      "bbox": [
+        389.5067138671875,
+        10.314493179321289,
+        403.0194091796875,
+        25.618492126464844
+      ],
+      "caption": "BMW iDrive\nAzionamento\n8\nCampo di indicazione centrale  174\n7\nTemperatura esterna  173",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0055-f006.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

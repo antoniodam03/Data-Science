@@ -1,0 +1,11 @@
+doc_id,kind,gold,predicted,accepted_hit,hit@1,hit@3,hit@5,rr@10
+a4,trasformata,a4-p0085-f000,"['a4-p0085-f000', 'a4-p0085-f002', 'a4-p0085-f001']",1,1,1,1,1.0
+serie3,trasformata,serie3-p0150-f005,"['serie3-p0100-f007', 'serie3-p0120-f003', 'serie3-p0150-f005']",0,0,1,1,0.3333333333333333
+tipo,trasformata,tipo-p0085-f010,"['tipo-p0015-f012', 'tipo-p0055-f010', 'tipo-p0085-f010']",0,0,1,1,0.3333333333333333
+classec,trasformata,classec-p0030-f002,"['classec-p0015-f004', 'classec-p0030-f002', 'classec-p0055-f006']",0,0,1,1,0.5
+model3,trasformata,model3-p0120-f002,"['model3-p0015-f004', 'model3-p0015-f005', 'model3-p0055-f002']",0,0,0,1,0.25
+q5,trasformata,q5-p0120-f006,"['q5-p0120-f007', 'q5-p0120-f006', 'q5-p0120-f004']",0,0,1,1,0.5
+x1,trasformata,x1-p0120-f002,"['x1-p0120-f002', 'x1-p0120-f000', 'x1-p0120-f003']",1,1,1,1,1.0
+500x,trasformata,500x-p0015-f014,"['500x-p0150-f005', '500x-p0055-f012', '500x-p0015-f014']",0,0,1,1,0.3333333333333333
+gla,trasformata,gla-p0030-f003,"['gla-p0015-f002', 'gla-p0030-f003', 'gla-p0055-f006']",0,0,1,1,0.5
+modely,trasformata,modely-p0120-f001,"['modely-p0120-f001', 'modely-p0120-f002', 'modely-p0120-f000']",1,1,1,1,1.0

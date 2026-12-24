@@ -1,0 +1,69 @@
+{
+  "doc_id": "model3",
+  "doc_title": "Tesla Model 3",
+  "brand": "Tesla",
+  "category": "Berlina",
+  "edition": "d87121d1302e1f93",
+  "page": 55,
+  "text": "Seggiolini di sicurezza per bambini\n\nSedili posteriori\n\nI neonati o i bambini possono occupare un sedile posteriore esterno utilizzando sistemi di ritenuta con cinture di sicurezza \noppure ISOFIX (IU)//i-Size (i-U).\n\nNOTA: I sedili posteriori supportano l'uso delle cinghie di stabilizzazione superiori (vedere Aggancio delle cinghie di \nstabilizzazione superiori a pagina 55).\n\nI bambini più grandi possono occupare anche i sedili posteriori esterni usando un seggiolino elevatore, agganciato alle barre \ndi ancoraggio inferiori o allacciato tramite cinture, come descritto nelle istruzioni fornite dal produttore del sistema di ritenuta \nper bambini.\n\nI sedili posteriori esterni supportano l'uso delle seguenti classi di dimensioni ISOFIX/i-Size:\n\n• Classe dimensioni A, B e B1 rivolto in avanti.\n\n• Classe dimensioni C, D ed E rivolto all'indietro.\n\nNOTA: Per montare sistemi di ritenuta per bambini ISOFIX/i-Size grandi rivolti all'indietro (classe dimensioni C), potrebbe \nessere necessario spostare il sedile anteriore corrispondente in avanti a metà corsa (fino a 13 cm in avanti rispetto alla \nposizione più arretrata), sollevare il sedile (2 cm dalla posizione più bassa) e inclinare lo schienale secondo necessità.\n\nAVVERTENZA: Non utilizzare la funzione Easy Entry (come descritto in Profili conducente a pagina 106) per spostare \nautomaticamente il sedile del conducente nella posizione più arretrata se sul sedile posteriore corrispondente è \ninstallato un seggiolino di sicurezza per bambini. Se la distanza è ridotta, il movimento del sedile potrebbe urtare le \ngambe del bambino, causare lesioni o il distacco del seggiolino.\n\nSedili e sistemi di ritenuta\n53",
+  "figures": [
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 55,
+      "fig_id": "model3-p0055-f000",
+      "type": "figure",
+      "bbox": [
+        52.0,
+        100.04000854492188,
+        578.0,
+        489.3584289550781
+      ],
+      "caption": "Sedili posteriori\nI neonati o i bambini possono occupare un sedile posteriore esterno utilizzando sistemi di ritenuta con cinture di sicurezza \noppure ISOFIX (IU)//i-Size (i-U).\nNOTA: I sedili posteriori supportano l'uso delle cinghie di stabilizzazione superiori (vedere Aggancio delle cinghie di \nstabilizzazione superiori a pagina 55).",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0055-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 55,
+      "fig_id": "model3-p0055-f001",
+      "type": "figure",
+      "bbox": [
+        547.9000244140625,
+        26.80000114440918,
+        573.5,
+        52.400001525878906
+      ],
+      "caption": "Seggiolini di sicurezza per bambini",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0055-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 55,
+      "fig_id": "model3-p0055-f002",
+      "type": "figure",
+      "bbox": [
+        52.0,
+        703.4434814453125,
+        74.0,
+        720.9434814453125
+      ],
+      "caption": "NOTA: Per montare sistemi di ritenuta per bambini ISOFIX/i-Size grandi rivolti all'indietro (classe dimensioni C), potrebbe \nessere necessario spostare il sedile anteriore corrispondente in avanti a metà corsa (fino a 13 cm in avanti rispetto alla \nposizione più arretrata), sollevare il sedile (2 cm dalla posizione più bassa) e inclinare lo schienale secondo necessità.\nAVVERTENZA: Non utilizzare la funzione Easy Entry (come descritto in Profili conducente a pagina 106) per spostare \nautomaticamente il sedile del conducente nella posizione più arretrata se sul sedile posteriore corrispondente è \ninstallato un seggiolino di sicurezza per bambini. Se la distanza è ridotta, il movimento del sedile potrebbe urtare le \ngambe del bambino, causare lesioni o il distacco del seggiolino.\nSedili e sistemi di ritenuta\n53",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0055-f002.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

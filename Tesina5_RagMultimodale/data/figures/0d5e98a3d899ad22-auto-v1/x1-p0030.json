@@ -1,0 +1,88 @@
+{
+  "doc_id": "x1",
+  "doc_title": "BMW X1",
+  "brand": "BMW",
+  "category": "SUV",
+  "edition": "0d5e98a3d899ad22",
+  "page": 30,
+  "text": "Guida rapida\nIn viaggio\n\nIn viaggio\n\nMarcia\n\nIl motore viene spento e il veicolo passa\nall'operatività.\n\nLa predisposizione alla marcia si disattiva automaticamente se, aprendo la portiera del guidatore, la cintura guidatore è slacciata.\n\nPredisposizione alla marcia\n\nPanoramica\n\nFunzione start/stop automatico\n\nLa funzione start/stop automatico spegne autonomamente il motore quando la vettura si\narresta, per risparmiare carburante. Per la partenza il motore si avvia in automatico con i\nseguenti requisiti:\n\n▷\nCon il rilascio del pedale del freno.\n\n▷\nSe con l'Automatic Hold attivato viene premuto il pedale dell'acceleratore.\n\nPulsante Start/Stop.\n\n▷\nA seconda dell'equipaggiamento e della situazione di marcia tramite i sistemi di assistenza alla guida attivati.\n\nAzionamento della predisposizione\nalla marcia\n\nCambio automatico\n\nPer attivare la predisposizione alla marcia,\nprocedere come segue:\n\nPosizionamento della leva selettrice su\nD, N, R, S, L\n\n1. Premere il pedale del freno.\n\n2. Premere il tasto Start/Stop.\n\nSe nella strumentazione combinata viene visualizzato READY, la funzione start/stop automatico è pronta per l'avviamento automatico\ndel motore.\n\nDisattivazione della predisposizione\nalla marcia\n\nPer disattivare la predisposizione alla marcia\nprocedere come segue:\n\n▷\nD Posizione di marcia.\n\n▷\nN Folle.\n\n1. A vettura ferma, azionare il pedale del freno\ne inserire il freno di stazionamento.\n\n▷\nR Retromarcia.\n\n▷\nCon levette di comando: S Programma\nsportivo.\n\n2. Premere il tasto Start/Stop.\n\nL'indicatore READY si spegne e viene\nemesso un segnale acustico.\n\n▷\nSenza levette di comando: modalità\nLOW L.\n\n30\nOnline Edition for Part no. 01405B9DCA5 - VI/26",
+  "figures": [
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 30,
+      "fig_id": "x1-p0030-f000",
+      "type": "figure",
+      "bbox": [
+        12.173230171203613,
+        154.97201538085938,
+        197.6132354736328,
+        255.4520263671875
+      ],
+      "caption": "Pulsante Start/Stop.\nPanoramica\nFunzione start/stop automatico",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0030-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 30,
+      "fig_id": "x1-p0030-f001",
+      "type": "figure",
+      "bbox": [
+        207.7637939453125,
+        363.204345703125,
+        393.20379638671875,
+        463.6843566894531
+      ],
+      "caption": "▷\nD Posizione di marcia.\nPosizionamento della leva selettrice su\nD, N, R, S, L\nSe nella strumentazione combinata viene visualizzato READY, la funzione start/stop automatico è pronta per l'avviamento automatico\ndel motore.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0030-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 30,
+      "fig_id": "x1-p0030-f002",
+      "type": "figure",
+      "bbox": [
+        12.173230171203613,
+        261.5334167480469,
+        40.1732292175293,
+        289.5334167480469
+      ],
+      "caption": "Pulsante Start/Stop.\nAzionamento della predisposizione\nalla marcia\nPer attivare la predisposizione alla marcia,\nprocedere come segue:",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0030-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 30,
+      "fig_id": "x1-p0030-f003",
+      "type": "figure",
+      "bbox": [
+        16.177431106567383,
+        11.21609115600586,
+        29.677230834960938,
+        24.716392517089844
+      ],
+      "caption": "Guida rapida\nIn viaggio\nIn viaggio\nMarcia",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0030-f003.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

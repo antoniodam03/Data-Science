@@ -1,0 +1,50 @@
+{
+  "doc_id": "q5",
+  "doc_title": "Audi Q5",
+  "brand": "Audi",
+  "category": "SUV",
+  "edition": "65d2596d9f9d33b3",
+  "page": 150,
+  "text": "Sistema ad alto voltaggio\n\nSpie\nSignificato\nMisura correttiva\n\n\n \nsi illumina di rosso\n\nL’unità di comando è surriscaldata. Il processo di ricarica si è\ninterrotto.\n\nDopo il raffreddamento dell’unità di comando, l’anomalia si risolve automaticamente e il processo di ricarica riprende.\nNon esporre l’unità di comando per lunghi intervalli di tempo alla luce solare diretta. Se il problema persiste, far controllare l’unità di comando presso un’officina\nspecializzata o un Centro Service Audi.\n\n\nspento\n\n\nspento\n\n\n\nsi illumina di\ngiallo\n\n\n \nspento\n\n\n \nsi illumina di rosso\n\nL’infrastruttura di ricarica della rete elettrica/presa domestica è limitata nel suo funzionamento. Possibile causa del\nproblema: tensione o frequenza di rete insufficiente. Il processo di ricarica si è interrotto.\n\nDopo la stabilizzazione della rete elettrica/presa domestica, l’anomalia si risolve\nautomaticamente e il processo di ricarica\nriprende. Se il problema persiste, far controllare la rete elettrica/la presa domestica da un elettricista qualificato.\n\n\nlampeggia in\n\ngiallo\n\n\nspento\n\n\n\nspento\n\n\n \nspento\n\n\n \nsi illumina di rosso\n\nIl sistema di ricarica della vettura presenta un’anomalia. Il\nprocesso di ricarica si è interrotto.\n\nDopo la stabilizzazione del sistema di ricarica della vettura, l’anomalia si risolve\nautomaticamente e il processo di ricarica\nriprende. Se il problema persiste, far controllare la vettura presso un’officina specializzata o un Centro Service Audi.\n\n\nspento\n\n\nlampeggia in\n\ngiallo\n\n\n\nspento\n\n\n \nspento\n\n\n \nsi illumina di rosso\n\nFar sostituire il cavo di rete o della vettura\npresso un’officina specializzata o un Centro Service Audi.\n\nspento\n\nIl cavo di rete o quello della\nvettura sono guasti. Possibile\ncausa del problema: le resistenze di codifica del cavo di\nrete o di quello della vettura\nnon sono compatibili. Il processo di ricarica si è interrotto.\n\n\nspento\n\n\n\nlampeggia in\ngiallo\n\n\n \nspento\n\n\n \nsi illumina di rosso\n\nIl sistema di ricarica della vettura presenta un’anomalia. Il\nprocesso di ricarica si è interrotto.\n\nInterrompere il processo di ricarica sulla\nvettura e staccare il cavo dalla presa di ricarica della vettura stessa. Scollegare il\ncaricabatteria dalla rete elettrica e ripristinare il collegamento dopo 60 secondi.\nRiavviare il processo di ricarica\nð \npag. 136. Se il problema persiste, far\ncontrollare la vettura presso un’officina\nspecializzata o un Centro Service Audi.\n\n\nspento\n\n\nsi illumina di ros-\n\nso\n\n\n\nspento\n\n\n \nspento\n\n\n148",
+  "figures": [
+    {
+      "doc_id": "q5",
+      "doc_title": "Audi Q5",
+      "brand": "Audi",
+      "category": "SUV",
+      "edition": "65d2596d9f9d33b3",
+      "page": 150,
+      "fig_id": "q5-p0150-f000",
+      "type": "table",
+      "bbox": [
+        20.667985916137695,
+        31.9532470703125,
+        387.54693603515625,
+        497.7865905761719
+      ],
+      "caption": "Spie\nSignificato\nMisura correttiva\n\n \nsi illumina di rosso\nL’unità di comando è surriscaldata. Il processo di ricarica si è\ninterrotto.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\65d2596d9f9d33b3-auto-v1\\q5-p0150-f000.png",
+      "table": "|Spie|Significato|Misura correttiva|\n|---|---|---|\n|<br>si illumina di ros-<br>so<br><br>spento<br><br>spento<br><br><br>si illumina di<br>giallo<br><br>spento|L’unità di comando è surriscal-<br>data. Il processo di ricarica si è<br>interrotto.|Dopo il raffreddamento dell’unità di co-<br>mando, l’anomalia si risolve automatica-<br>mente e il processo di ricarica riprende.<br>Non esporre l’unità di comando per lun-<br>ghi intervalli di tempo alla luce solare di-<br>retta. Se il problema persiste, far control-<br>lare l’unità di comando presso un’officina<br>specializzata o un Centro Service Audi.|\n|<br>si illumina di ros-<br>so<br><br>lampeggia in<br>giallo<br><br>spento<br><br><br>spento<br><br>spento|L’infrastruttura di ricarica del-<br>la rete elettrica/presa dome-<br>stica è limitata nel suo funzio-<br>namento. Possibile causa del<br>problema: tensione o frequen-<br>za di rete insufficiente. Il pro-<br>cesso di ricarica si è interrotto.|Dopo la stabilizzazione della rete elettri-<br>ca/presa domestica, l’anomalia si risolve<br>automaticamente e il processo di ricarica<br>riprende. Se il problema persiste, far con-<br>trollare la rete elettrica/la presa domesti-<br>ca da un elettricista qualificato.|\n|<br>si illumina di ros-<br>so<br><br>spento<br><br>lampeggia in<br>giallo<br><br><br>spento<br><br>spento|Il sistema di ricarica della vet-<br>tura presenta un’anomalia. Il<br>processo di ricarica si è inter-<br>rotto.|Dopo la stabilizzazione del sistema di ri-<br>carica della vettura, l’anomalia si risolve<br>automaticamente e il processo di ricarica<br>riprende. Se il problema persiste, far con-<br>trollare la vettura presso un’officina spe-<br>cializzata o un Centro Service Audi.|\n|<br>si illumina di ros-<br>so<br><br>spento<br><br>spento<br><br><br>lampeggia in<br>giallo<br><br>spento|Il cavo di rete o quello della<br>vettura sono guasti. Possibile<br>causa del problema: le resi-<br>stenze di codifica del cavo di<br>rete o di quello della vettura<br>non sono compatibili. Il pro-<br>cesso di ricarica si è interrotto.|Far sostituire il cavo di rete o della vettura<br>presso un’officina specializzata o un Cen-<br>tro Service Audi.|\n|<br>si illumina di ros-<br>so<br><br>spento<br><br>si illumina di ros-<br>so<br><br><br>spento<br><br>spento|Il sistema di ricarica della vet-<br>tura presenta un’anomalia. Il<br>processo di ricarica si è inter-<br>rotto.|Interrompere il processo di ricarica sulla<br>vettura e staccare il cavo dalla presa di ri-<br>carica della vettura stessa. Scollegare il<br>caricabatteria dalla rete elettrica e ripri-<br>stinare il collegamento dopo 60 secondi.<br>Riavviare il processo di ricarica<br>ð <br>_pag. 136_. Se il problema persiste, far<br>controllare la vettura presso un’officina<br>specializzata o un Centro Service Audi.|\n\n"
+    },
+    {
+      "doc_id": "q5",
+      "doc_title": "Audi Q5",
+      "brand": "Audi",
+      "category": "SUV",
+      "edition": "65d2596d9f9d33b3",
+      "page": 150,
+      "fig_id": "q5-p0150-f001",
+      "type": "figure",
+      "bbox": [
+        20.42724609375,
+        31.7657470703125,
+        387.76123046875,
+        497.8907470703125
+      ],
+      "caption": "Spie\nSignificato\nMisura correttiva\n\n \nsi illumina di rosso\nL’unità di comando è surriscaldata. Il processo di ricarica si è\ninterrotto.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\65d2596d9f9d33b3-auto-v1\\q5-p0150-f001.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

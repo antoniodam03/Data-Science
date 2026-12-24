@@ -1,0 +1,107 @@
+{
+  "doc_id": "500x",
+  "doc_title": "Fiat 500X",
+  "brand": "Fiat",
+  "category": "SUV",
+  "edition": "62b92a75b3c63056",
+  "page": 30,
+  "text": "Con dispositivo di avviamento in\nposizione MAR e luci fendinebbia\naccese, risultano accese anche le luci\ndi posizione e le luci targa mentre sono\nspente le luci diurne.\nPer spegnere, premere nuovamente il\npulsante oppure ruotare la ghiera del\ncommutatore in posizione O.\nLe luci fendinebbia, per versioni/\nmercati, ove previsto, si spengono\ninserendo le luci abbaglianti oppure\nportando il dispositivo di avviamento in\nposizione STOP.\nSe viene portato il dispositivo di\navviamento in posizione STOP con luci\nfendinebbia accese, riportando la\nchiave in posizione MAR, queste\nrimangono attive.\n\nCon display multifunzionale\nriconfigurabile e/oUconnect™7’’: è\npossibile settare il ritardo dello\nspegnimento dei fari (0,30,60 fino a\n90 secondi) agendo sul Menu.\nSe sul Menu il ritardo spegnimento fari\nè impostato su 0 secondi è possibile,\nagendo sulla leva delle luci abbaglianti\nentro 2 minuti dallo spegnimento del\nmotore, attivare l’accensione delle luci\nper un tempo predefinito di 30 secondi.\nÈ possibile attivare l’accensione delle\nluci per 7 volte fino ad un massimo di\n210 secondi.\nSe il valore impostato sul Menu è\ndiverso da 0, è possibile attivare\nl’accensione delle luci per il tempo\npreselezionato portando la ghiera dalla\nposizione\n(con motore avviato), alla\nposizione O (con motore spento).\nSulle versioni dotate di sensore\ncrepuscolare è possibile attivare la\nfunzionalità in modo automatico: con\nmotore avviato, ruotare la ghiera in\nposizione AUTO. Se il sensore rileva\nuna scarsa quantità di luce attiva i fari\nanabbaglianti. Quando si porta il\ndispositivo di avviamento in posizione\nSTOP con gli anabbaglianti accesi, si\nattiva automaticamente il ritardo dello\nspegnimento dei fari per il tempo\nselezionato nel Menu.\n\nPer spegnerla, premere nuovamente il\npulsante; la luce retronebbia si spegne\ninoltre automaticamente spegnendo gli\nanabbaglianti oppure i fendinebbia,\noppure portando il dispositivo di\navviamento in posizione STOP.\n\nCONOSCENZA DELLA VETTURA\n\nLUCI DI PARCHEGGIO\nSi accendono portando la ghiera del\ncommutatore luci in posizione\n.\nSul quadro strumenti si illumina la spia\n\n.\nAVVERTENZA Questa posizione del\ncommutatore luci non deve essere\nselezionata con vettura in marcia, ma\nunicamente con vettura in sosta per\nsegnalarne lo stazionamento quando\nprescritto dalle norme vigenti nel Paese\nin cui si circola (Codice della Strada).\nPer spegnere le luci portare la ghiera\ndel commutatore luci in posizione O\n\nLUCE RETRONEBBIA\n(ove presente)\nIl pulsante che comanda l'accensione e\nlo spegnimento della luce retronebbia è\nintegrato nel commutatore luci.\nCon luci di posizione e anabbaglianti o\nfendinebbia accese, per accendere la\nluce retronebbia premere il pulsante\n\nRITARDO SPEGNIMENTO\nFARI (Follow me home)\nAttivazione\nCon display multifunzionale e\nUconnect™Radio’: portare il\ndispositivo di avviamento in posizione\nSTOP. Entro 2 minuti tirare la leva sinistra\nin modalità lampeggio abbaglianti: il\nritardo dello spegnimento fari viene\nattivato per 30 secondi. È possibile\nattivare tale funzionalità per 7 volte\nconsecutive quindi fino ad un massimo di\n210 secondi.\n\n.\nCon luce retronebbia inserita, sul\nquadro strumenti si accende la spia\n\n.\n\n28",
+  "figures": [
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 30,
+      "fig_id": "500x-p0030-f000",
+      "type": "figure",
+      "bbox": [
+        349.9219970703125,
+        109.39098358154297,
+        374.6759948730469,
+        123.92698669433594
+      ],
+      "caption": "LUCI DI PARCHEGGIO\nSi accendono portando la ghiera del\ncommutatore luci in posizione\n.\nSul quadro strumenti si illumina la spia\n.\nAVVERTENZA Questa posizione del\ncommutatore luci non deve essere\nselezionata con vettura in marcia, ma\nunicamente con vettura in sosta per\nsegnalarne lo stazionamento quando\nprescritto dalle norme vigenti nel Paese\nin cui si circola (Codice della Strada).\nPer spegnere le luci portare la ghiera\ndel commutatore luci in posizione O\nPer spegnerla, premere nuovamente il\npulsante; la luce retronebbia si spegne\ninoltre automaticamente spegnendo gli\nanabbaglianti oppure i fendinebbia,\noppure portando il dispositivo di\navviamento in posizione STOP.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0030-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 30,
+      "fig_id": "500x-p0030-f001",
+      "type": "figure",
+      "bbox": [
+        232.79400634765625,
+        131.30401611328125,
+        257.5480041503906,
+        145.8400115966797
+      ],
+      "caption": ".\nAVVERTENZA Questa posizione del\ncommutatore luci non deve essere\nselezionata con vettura in marcia, ma\nunicamente con vettura in sosta per\nsegnalarne lo stazionamento quando\nprescritto dalle norme vigenti nel Paese\nin cui si circola (Codice della Strada).\nPer spegnere le luci portare la ghiera\ndel commutatore luci in posizione O\nLUCI DI PARCHEGGIO\nSi accendono portando la ghiera del\ncommutatore luci in posizione\n.\nSul quadro strumenti si illumina la spia\nCon dispositivo di avviamento in\nposizione MAR e luci fendinebbia\naccese, risultano accese anche le luci\ndi posizione e le luci targa mentre sono\nspente le luci diurne.\nPer spegnere, premere nuovamente il\npulsante oppure ruotare la ghiera del\ncommutatore in posizione O.\nLe luci fendinebbia, per versioni/\nmercati, ove previsto, si spengono\ninserendo le luci abbaglianti oppure\nportando il dispositivo di avviamento in\nposizione STOP.\nSe viene portato il dispositivo di\navviamento in posizione STOP con luci\nfendinebbia accese, riportando ",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0030-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 30,
+      "fig_id": "500x-p0030-f002",
+      "type": "figure",
+      "bbox": [
+        439.802001953125,
+        217.552001953125,
+        457.74700927734375,
+        232.47000122070312
+      ],
+      "caption": "Con display multifunzionale\nriconfigurabile e/oUconnect™7’’: è\npossibile settare il ritardo dello\nspegnimento dei fari (0,30,60 fino a\n90 secondi) agendo sul Menu.\nSe sul Menu il ritardo spegnimento fari\nè impostato su 0 secondi è possibile,\nagendo sulla leva delle luci abbaglianti\nentro 2 minuti dallo spegnimento del\nmotore, attivare l’accensione delle luci\nper un tempo predefinito di 30 secondi.\nÈ possibile attivare l’accensione delle\nluci per 7 volte fino ad un massimo di\n210 secondi.\nSe il valore impostato sul Menu è\ndiverso da 0, è possibile attivare\nl’accensione delle luci per il tempo\npreselezionato portando la ghiera dalla\nposizione\n(con motore avviato), alla\nposizione O (con motore spento).\nSulle versioni dotate di sensore\ncrepuscolare è possibile attivare la\nfunzionalità in modo automatico: con\nmotore avviato, ruotare la ghiera in\nposizione AUTO. Se il sensore rileva\nuna scarsa quantità di luce attiva i fari\nanabbaglianti. Quando si porta il\ndispositivo di avviamento in posiz",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0030-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 30,
+      "fig_id": "500x-p0030-f003",
+      "type": "figure",
+      "bbox": [
+        64.26799774169922,
+        349.42999267578125,
+        79.09300231933594,
+        363.9800109863281
+      ],
+      "caption": ".\nCon luce retronebbia inserita, sul\nquadro strumenti si accende la spia\n.\nLUCE RETRONEBBIA\n(ove presente)\nIl pulsante che comanda l'accensione e\nlo spegnimento della luce retronebbia è\nintegrato nel commutatore luci.\nCon luci di posizione e anabbaglianti o\nfendinebbia accese, per accendere la\nluce retronebbia premere il pulsante",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0030-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 30,
+      "fig_id": "500x-p0030-f004",
+      "type": "figure",
+      "bbox": [
+        64.26799774169922,
+        314.5669860839844,
+        79.09300231933594,
+        329.1159973144531
+      ],
+      "caption": ".\nCon luce retronebbia inserita, sul\nquadro strumenti si accende la spia\nLUCE RETRONEBBIA\n(ove presente)\nIl pulsante che comanda l'accensione e\nlo spegnimento della luce retronebbia è\nintegrato nel commutatore luci.\nCon luci di posizione e anabbaglianti o\nfendinebbia accese, per accendere la\nluce retronebbia premere il pulsante\n.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0030-f004.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

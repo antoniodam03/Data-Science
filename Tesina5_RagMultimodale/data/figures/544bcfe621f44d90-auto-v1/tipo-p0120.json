@@ -1,0 +1,88 @@
+{
+  "doc_id": "tipo",
+  "doc_title": "Fiat Tipo",
+  "brand": "Fiat",
+  "category": "Berlina",
+  "edition": "544bcfe621f44d90",
+  "page": 120,
+  "text": "TRAINO DI\nRIMORCHI\n\nAVVERTENZE\n\nAVVIAMENTO E GUIDA\n\nAVVERTENZA\n\nAVVERTENZA In alcune circostanze,\ncome ad esempio presenza di ghiaccio,\nneve oppure fango sulla superficie della\ntelecamera, la sensibilità della stessa\npotrebbe risultare ridotta.\n\n44) Per il corretto funzionamento è\nindispensabile che la telecamera sia\nsempre pulita da fango, sporcizia, neve o\nghiaccio. Durante la pulizia della telecamera\nprestare la massima attenzione a non\nrigarla o danneggiarla; evitare l’uso di panni\nasciutti, ruvidi o duri. La telecamera deve\nessere lavata con acqua pulita,\neventualmente con l’aggiunta di shampoo\nper auto. Nelle stazioni di lavaggio che\nutilizzano idropulitrici a getto di vapore o ad\nalta pressione, pulire rapidamente la\ntelecamera mantenendo l’ugello oltre i 10\ncm di distanza. Non apporre inoltre adesivi\nsulla telecamera.\n\nAVVERTENZE\n\n122) 123)\n\nPer il traino di roulottes oppure di\nrimorchi la vettura deve essere dotata di\ngancio di traino omologato e di\nadeguato impianto elettrico. Qualora sia\nrichiesta l'installazione in aftermarket,\nquesta deve essere eseguita da\npersonale specializzato.\nMontare eventualmente specchi\nretrovisori specifici e/o supplementari,\nnel rispetto delle norme del Codice di\nCircolazione Stradale vigente.\nRicordare che un rimorchio al traino\nriduce la possibilità di superare le\npendenze massime, aumenta gli spazi\nd'arresto ed i tempi per un sorpasso\nsempre in relazione al peso\ncomplessivo del rimorchio stesso.\nNei percorsi in discesa inserire una\nmarcia bassa, anziché usare\ncostantemente il freno.\nIl peso che il rimorchio esercita sul\ngancio di traino della vettura, riduce di\nuguale valore la capacità di carico della\nvettura stessa. Per essere sicuri di non\nsuperare il peso massimo rimorchiabile\n(riportato sulla carta di circolazione) si\ndeve tener conto del peso del rimorchio\n\nAVVERTENZA Durante le manovre di\nparcheggio prestare sempre la\nmassima attenzione agli ostacoli che\npotrebbero trovarsi sopra o sotto il\ncampo d'azione della telecamera.\n\nATTENZIONE\n\n121) La responsabilità del parcheggio e di\naltre manovre, potenzialmente pericolose,\nè sempre e comunque affidata al\nguidatore. Effettuando queste manovre,\nassicurarsi sempre che nello spazio di\nmanovra non siano presenti né persone\n(specialmente bambini) né animali. La\ntelecamera costituisce un aiuto per il\nguidatore, il quale però non deve mai\nridurre l’attenzione durante le manovre\npotenzialmente pericolose anche se\neseguite a bassa velocità. Procedere\ninoltre sempre ad una velocità moderata, in\nmodo da poter frenare tempestivamente\nnel caso di rilevamento di un ostacolo.\n\n118",
+  "figures": [
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 120,
+      "fig_id": "tipo-p0120-f000",
+      "type": "figure",
+      "bbox": [
+        64.61299896240234,
+        165.3730010986328,
+        222.625,
+        191.3249969482422
+      ],
+      "caption": "ATTENZIONE\n121) La responsabilità del parcheggio e di\naltre manovre, potenzialmente pericolose,\nè sempre e comunque affidata al\nguidatore. Effettuando queste manovre,\nassicurarsi sempre che nello spazio di\nmanovra non siano presenti né persone\n(specialmente bambini) né animali. La\ntelecamera costituisce un aiuto per il\nguidatore, il quale però non deve mai\nridurre l’attenzione durante le manovre\npotenzialmente pericolose anche se\neseguite a bassa velocità. Procedere\ninoltre sempre ad una velocità moderata, in\nmodo da poter frenare tempestivamente\nnel caso di rilevamento di un ostacolo.\n44) Per il corretto funzionamento è\nindispensabile che la telecamera sia\nsempre pulita da fango, sporcizia, neve o\nghiaccio. Durante la pulizia della telecamera\nprestare la massima attenzione a non\nrigarla o danneggiarla; evitare l’uso di panni\nasciutti, ruvidi o duri. La telecamera deve\nessere lavata con acqua pulita,\neventualmente con l’aggiunta di shampoo\nper auto. Nelle stazioni di lavaggio che\nutili",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0120-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 120,
+      "fig_id": "tipo-p0120-f001",
+      "type": "figure",
+      "bbox": [
+        232.7969970703125,
+        25.719024658203125,
+        390.8089904785156,
+        51.670013427734375
+      ],
+      "caption": "AVVERTENZA\n44) Per il corretto funzionamento è\nindispensabile che la telecamera sia\nsempre pulita da fango, sporcizia, neve o\nghiaccio. Durante la pulizia della telecamera\nprestare la massima attenzione a non\nrigarla o danneggiarla; evitare l’uso di panni\nasciutti, ruvidi o duri. La telecamera deve\nessere lavata con acqua pulita,\neventualmente con l’aggiunta di shampoo\nper auto. Nelle stazioni di lavaggio che\nutilizzano idropulitrici a getto di vapore o ad\nalta pressione, pulire rapidamente la\ntelecamera mantenendo l’ugello oltre i 10\ncm di distanza. Non apporre inoltre adesivi\nsulla telecamera.\nTRAINO DI\nRIMORCHI",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0120-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 120,
+      "fig_id": "tipo-p0120-f002",
+      "type": "figure",
+      "bbox": [
+        401.9960021972656,
+        47.04599380493164,
+        430.6510009765625,
+        59.090999603271484
+      ],
+      "caption": "TRAINO DI\nRIMORCHI\nAVVERTENZE\n122) 123)",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0120-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 120,
+      "fig_id": "tipo-p0120-f003",
+      "type": "figure",
+      "bbox": [
+        400.92401123046875,
+        75.60398864746094,
+        416.4430236816406,
+        90.41598510742188
+      ],
+      "caption": "122) 123)\nPer il traino di roulottes oppure di\nrimorchi la vettura deve essere dotata di\ngancio di traino omologato e di\nadeguato impianto elettrico. Qualora sia\nrichiesta l'installazione in aftermarket,\nquesta deve essere eseguita da\npersonale specializzato.\nMontare eventualmente specchi\nretrovisori specifici e/o supplementari,\nnel rispetto delle norme del Codice di\nCircolazione Stradale vigente.\nRicordare che un rimorchio al traino\nriduce la possibilità di superare le\npendenze massime, aumenta gli spazi\nd'arresto ed i tempi per un sorpasso\nsempre in relazione al peso\ncomplessivo del rimorchio stesso.\nNei percorsi in discesa inserire una\nmarcia bassa, anziché usare\ncostantemente il freno.\nIl peso che il rimorchio esercita sul\ngancio di traino della vettura, riduce di\nuguale valore la capacità di carico della\nvettura stessa. Per essere sicuri di non\nsuperare il peso massimo rimorchiabile\n(riportato sulla carta di circolazione) si\ndeve tener conto del peso del rimorchio\nAVVERTENZE",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0120-f003.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

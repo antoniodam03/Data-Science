@@ -1,0 +1,50 @@
+{
+  "doc_id": "a4",
+  "doc_title": "Audi A4",
+  "brand": "Audi",
+  "category": "Berlina",
+  "edition": "b962902274b5c43a",
+  "page": 30,
+  "text": "Display touch\n\nAccensione e spegnimento del display\ncentrale\n\n►Seguire le istruzioni visualizzate sul display\n\ncentrale.\n\n►Vale per: MMI: per richiamare l’assistenza alla\n\n►Per accendere e spegnere il display centrale,\n\nconfigurazione in un secondo momento, selezionare nella schermata iniziale: AIUTO > Assistenza configurazione.\n\npremere il tasto  nella console centrale al di\nsopra della leva selettrice, oppure\n\n►Per spegnere il display centrale, premere \n\nnella centrale notifiche ð \npag. 31.\n\nConsigli di utilizzo\n\n►Per accendere il display centrale, toccare il di-\n\nQualora lo si desideri è possibile farsi visualizzare\ndei consigli di utilizzo. Vengono così presentate\nsvariate funzioni dell’MMI.\n\nsplay o premere di nuovo .\n\nIntroduzione\n\n►Vale per: MMI: per richiamare i consigli di utiliz-\n\nGrazie al display touch del Multi Media Interface,\nin breve MMI, è possibile visualizzare e comandare diverse funzioni del sistema di infotainment e\ndella vettura.\n\nzo, selezionare sulla schermata iniziale: AIUTO\n> Consigli di utilizzo > Informazioni di base ovvero Informazioni per esperti.\n\n►Seguire le istruzioni visualizzate sul display.\n\nInoltre, a seconda dell’equipaggiamento è possibile scaricare app aggiuntive rispetto a quelle\npreinstallate ð \npag. 226.\n\nManuale di bordo online\n\nVale per: vetture con manuale di bordo online\n\nMediante il manuale di bordo online è possibile\nvisualizzare il libretto di uso e manutenzione direttamente nel sistema di infotainment ð \npag. 8.\n\nAssistenza configurazione\n\nDopo la prima messa in funzione, l’assistenza alla\nconfigurazione aiuta l’utente a configurare funzioni della vettura, come per esempio l’impostazione della lingua di sistema desiderata o il collegamento di un telefono.\n\n►Vale per: MMI: selezionare sulla schermata ini-\n\nziale: AIUTO > Manuale.\n\nMenù e simboli\n\nFig. 16 MMI: display centrale\n\n\n28",
+  "figures": [
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 30,
+      "fig_id": "a4-p0030-f000",
+      "type": "figure",
+      "bbox": [
+        20.67724609375,
+        351.6407470703125,
+        387.5122375488281,
+        503.0277404785156
+      ],
+      "caption": "Fig. 16 MMI: display centrale\n\nMenù e simboli\nDopo la prima messa in funzione, l’assistenza alla\nconfigurazione aiuta l’utente a configurare funzioni della vettura, come per esempio l’impostazione della lingua di sistema desiderata o il collegamento di un telefono.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0030-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 30,
+      "fig_id": "a4-p0030-f001",
+      "type": "figure",
+      "bbox": [
+        20.67724609375,
+        144.34075927734375,
+        199.00823974609375,
+        160.44076538085938
+      ],
+      "caption": "Introduzione\nGrazie al display touch del Multi Media Interface,\nin breve MMI, è possibile visualizzare e comandare diverse funzioni del sistema di infotainment e\ndella vettura.\nsplay o premere di nuovo .",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0030-f001.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

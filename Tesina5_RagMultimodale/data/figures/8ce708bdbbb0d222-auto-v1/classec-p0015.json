@@ -1,0 +1,107 @@
+{
+  "doc_id": "classec",
+  "doc_title": "Mercedes Classe C",
+  "brand": "Mercedes",
+  "category": "Berlina",
+  "edition": "8ce708bdbbb0d222",
+  "page": 15,
+  "text": "Classe C Berlina - Istruzioni d'uso\n\nIntegrazioni\nGame controller\n\nScollegamento dell'app Game Controller\n\nRequisiti\n\nR\nNel sistema multimediale e nel game controller è attivato il Bluetooth®\n\nSistema multimediale:\n\n(/ pagina 640).\n\n4 © 5 Impostazioni 5 App 5 Impostazioni del controller di gioco\n5 Visualizzazione dei controller disponibili\n\nR\nSi utilizza l'attuale firmware di un game controller supportato (vedi istruzioni del produttore).\n\n#\nSelezionare il game controller.\n\nR\nSi utilizza l'attuale versione software di MBUX (/ pagina 644).\n\n#\nPremere leggermente su E.\n\nSistema multimediale:\n\n#\nConfermare il messaggio Rimuovere il dispositivo da MBUX? con Sì.\n\n4 © 5 Impostazioni 5 App 5 Regolazione controller\n\nIl game controller viene rimosso dal sistema.\n\n#\nSelezionare Aggiungere nuovo controller.\n\nCollegare tramite l'app Game Controller\n\n#\nMettere il game controller nella modalità di pairing (vedi istruzioni del\nproduttore).\n\nRequisiti\n\n#\nSelezionare Controller Bluetooth .\n\nR\nSi utilizza il software attuale del sistema operativo dello smartphone\n(vedi le istruzioni d'uso del produttore).\n\n#\nSelezionare un game controller.\n\nAppare un messaggio di conferma del collegamento.\n\nR\nL'app \"MBUX Gamepad\" è installata sullo smartphone.\n\nR\nLa WLAN del sistema multimediale è attivata (/ pagina 641).\n\nAl display centrale si possono collegare due game controller contemporaneamente.\n\nR\nSi utilizza l'attuale versione software di MBUX (/ pagina 644).\n\n%\nPer ricevere un elenco completo di game controller compatibili,\nrivolgersi al Mercedes-Benz Support.\n\nSistema multimediale:\n\n4 © 5 Impostazioni 5 App 5 Regolazione controller\n\n#\nSelezionare Aggiungere nuovo controller.\n\n#\nSelezionare MBUX Gamepad .\n\nSulla schermata Home appare un codice QR.\n\n#\nAprire l'app \"MBUX Gamepad\" sul proprio smartphone.\n\nF206 0176 06",
+  "figures": [
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 15,
+      "fig_id": "classec-p0015-f000",
+      "type": "figure",
+      "bbox": [
+        0.0,
+        0.0,
+        621.2269897460938,
+        66.8460922241211
+      ],
+      "caption": "Classe C Berlina - Istruzioni d'uso\nIntegrazioni\nGame controller\nScollegamento dell'app Game Controller",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0015-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 15,
+      "fig_id": "classec-p0015-f001",
+      "type": "figure",
+      "bbox": [
+        43.0,
+        402.7417297363281,
+        400.4448547363281,
+        453.6230163574219
+      ],
+      "caption": "%\nPer ricevere un elenco completo di game controller compatibili,\nrivolgersi al Mercedes-Benz Support.\nAl display centrale si possono collegare due game controller contemporaneamente.\nSistema multimediale:",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0015-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 15,
+      "fig_id": "classec-p0015-f002",
+      "type": "figure",
+      "bbox": [
+        782.0,
+        18.0,
+        820.0,
+        56.0
+      ],
+      "caption": "Scollegamento dell'app Game Controller",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0015-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 15,
+      "fig_id": "classec-p0015-f003",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        512.740478515625,
+        824.94580078125,
+        538.672119140625
+      ],
+      "caption": "#\nAprire l'app \"MBUX Gamepad\" sul proprio smartphone.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0015-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 15,
+      "fig_id": "classec-p0015-f004",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        552.7401733398438,
+        824.94580078125,
+        578.6718139648438
+      ],
+      "caption": "",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0015-f004.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

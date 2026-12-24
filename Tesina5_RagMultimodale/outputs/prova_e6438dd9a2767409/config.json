@@ -1,0 +1,118 @@
+{
+  "profile": "prova",
+  "docs": {
+    "a4": {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\Documentazione\\Berlina\\Manuale Audi A4.pdf",
+      "pages": 378,
+      "edition": "b962902274b5c43a"
+    },
+    "serie3": {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\Documentazione\\Berlina\\Manuale BMW Serie 3.pdf",
+      "pages": 452,
+      "edition": "49b448a532a880d5"
+    },
+    "tipo": {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\Documentazione\\Berlina\\Manuale Fiat Tipo.pdf",
+      "pages": 252,
+      "edition": "544bcfe621f44d90"
+    },
+    "classec": {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\Documentazione\\Berlina\\Manuale Mercedes Classe C.pdf",
+      "pages": 1173,
+      "edition": "8ce708bdbbb0d222"
+    },
+    "model3": {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\Documentazione\\Berlina\\Manuale Tesla Model 3.pdf",
+      "pages": 365,
+      "edition": "d87121d1302e1f93"
+    },
+    "q5": {
+      "doc_id": "q5",
+      "doc_title": "Audi Q5",
+      "brand": "Audi",
+      "category": "SUV",
+      "path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\Documentazione\\SUV\\Audi_Q5_2026-09_IT.pdf",
+      "pages": 397,
+      "edition": "65d2596d9f9d33b3"
+    },
+    "x1": {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\Documentazione\\SUV\\BMW_X1_2026-06_IT.pdf",
+      "pages": 484,
+      "edition": "0d5e98a3d899ad22"
+    },
+    "500x": {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\Documentazione\\SUV\\Fiat_500X_2018-07_IT.pdf",
+      "pages": 296,
+      "edition": "62b92a75b3c63056"
+    },
+    "gla": {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\Documentazione\\SUV\\mercedes-gla-suv-2024-aprile-h247-mbux-istruzioni-d-uso-1.pdf",
+      "pages": 1109,
+      "edition": "ef403c28ac8fe431"
+    },
+    "modely": {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\Documentazione\\SUV\\Owners_Manual.pdf",
+      "pages": 365,
+      "edition": "cd9095fe3c1aae99"
+    }
+  },
+  "index": "e6438dd9a2767409",
+  "seed": 42,
+  "generator": null,
+  "vlm": null,
+  "judge": null,
+  "text": "BAAI/bge-m3",
+  "clip": "clip-ViT-B-32",
+  "top_k": [
+    6,
+    3
+  ],
+  "thresholds": [
+    0.2,
+    0.65
+  ],
+  "chunk": [
+    384,
+    64
+  ],
+  "splits": [
+    "dev",
+    "test"
+  ]
+}

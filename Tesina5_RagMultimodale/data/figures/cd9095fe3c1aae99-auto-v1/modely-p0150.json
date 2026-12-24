@@ -1,0 +1,50 @@
+{
+  "doc_id": "modely",
+  "doc_title": "Tesla Model Y",
+  "brand": "Tesla",
+  "category": "SUV",
+  "edition": "cd9095fe3c1aae99",
+  "page": 150,
+  "text": "Controllo dei semafori e degli stop\n\nTipo di semaforo\nRisposta prevista del veicolo\n\nModel Y rallenta. Per procedere, è necessario premere brevemente il pedale \ndell'acceleratore. In caso contrario, Model Y si ferma in corrispondenza della linea rossa di \narresto visualizzata sul touchscreen.\n\nNOTA: Per evitare che Model Y si fermi e per ridurre al minimo la misura del rallentamento \ndurante l'avvicinamento al semaforo, è possibile confermare che si desidera proseguire la \nmarcia premendo brevemente il pedale dell'acceleratore in qualunque momento dopo che \nsul touchscreen viene visualizzata la linea di arresto rossa. Model Y ripristina la velocità di \ncrociera impostata immediatamente dopo la conferma (tenendo conto della velocità di un \neventuale altro veicolo di fronte al proprio).\n\nAVVERTENZA: Avvicinarsi all'incrocio con attenzione ed essere pronti a premere il \npedale del freno per rallentare o arrestare il veicolo.\n\nModel Y rallenta e si ferma del tutto in corrispondenza della linea rossa di arresto \nvisualizzata sul touchscreen. Quando si vuole attraversare l'incrocio (ad esempio, se il \ncodice stradale e le condizioni del traffico indicano che è sicuro e legittimo farlo), è \nnecessario premere brevemente il pedale dell'acceleratore.\n\n148\nMODEL Y Manuale d'uso",
+  "figures": [
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 150,
+      "fig_id": "modely-p0150-f000",
+      "type": "figure",
+      "bbox": [
+        34.0,
+        59.5,
+        560.0,
+        570.4759521484375
+      ],
+      "caption": "Tipo di semaforo\nRisposta prevista del veicolo\nModel Y rallenta. Per procedere, è necessario premere brevemente il pedale \ndell'acceleratore. In caso contrario, Model Y si ferma in corrispondenza della linea rossa di \narresto visualizzata sul touchscreen.\nNOTA: Per evitare che Model Y si fermi e per ridurre al minimo la misura del rallentamento \ndurante l'avvicinamento al semaforo, è possibile confermare che si desidera proseguire la \nmarcia premendo brevemente il pedale dell'acceleratore in qualunque momento dopo che \nsul touchscreen viene visualizzata la linea di arresto rossa. Model Y ripristina la velocità di \ncrociera impostata immediatamente dopo la conferma (tenendo conto della velocità di un \neventuale altro veicolo di fronte al proprio).",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0150-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 150,
+      "fig_id": "modely-p0150-f001",
+      "type": "figure",
+      "bbox": [
+        38.5,
+        26.80000114440918,
+        64.0999984741211,
+        52.400001525878906
+      ],
+      "caption": "Controllo dei semafori e degli stop\nTipo di semaforo\nRisposta prevista del veicolo",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0150-f001.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

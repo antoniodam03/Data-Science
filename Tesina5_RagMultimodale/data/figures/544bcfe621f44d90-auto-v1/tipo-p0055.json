@@ -1,0 +1,221 @@
+{
+  "doc_id": "tipo",
+  "doc_title": "Fiat Tipo",
+  "brand": "Fiat",
+  "category": "Berlina",
+  "edition": "544bcfe621f44d90",
+  "page": 55,
+  "text": "Spia\nCosa significa\n\nINSERIMENTO SERVOSTERZO ELETTRICO \"DUALDRIVE\"\nLa scritta CITY si accende quando viene inserito il servosterzo elettrico \"Dualdrive\" premendo il relativo\npulsante di comando. Premendo nuovamente il pulsante l'indicazione CITY si spegne.\n\nLUCI DI POSIZIONE E ANABBAGLIANTI\nLa spia si accende attivando le luci di posizione oppure anabbaglianti.\nQuesta funzione permette di mantenere accese le luci per un periodo di 30, 60 oppure 90 secondi dopo il\nposizionamento del dispositivo di avviamento in posizione STOP (funzione follow me home).\n\nLUCI FENDINEBBIA\nLa spia si accende attivando le luci fendinebbia.\n\nINDICATORE DI DIREZIONE SINISTRO\nLa spia si accende quando la leva di comando luci di direzione (frecce) viene spostata verso il basso o,\nassieme alla freccia destra, quando viene premuto il pulsante delle luci di emergenza.\n\nINDICATORE DI DIREZIONE DESTRO\nLa spia si accende quando la leva di comando luci di direzione (frecce) viene spostata verso l'alto o,\nassieme alla freccia sinistra, quando viene premuto il pulsante delle luci di emergenza.\n\nLUCI ABBAGLIANTI\nLa spia si accende attivando le luci abbaglianti.\n\n53",
+  "figures": [
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 55,
+      "fig_id": "tipo-p0055-f000",
+      "type": "figure",
+      "bbox": [
+        27.76300048828125,
+        19.733001708984375,
+        522.14697265625,
+        337.5329895019531
+      ],
+      "caption": "Spia\nCosa significa\nINSERIMENTO SERVOSTERZO ELETTRICO \"DUALDRIVE\"\nLa scritta CITY si accende quando viene inserito il servosterzo elettrico \"Dualdrive\" premendo il relativo\npulsante di comando. Premendo nuovamente il pulsante l'indicazione CITY si spegne.\nLUCI DI POSIZIONE E ANABBAGLIANTI\nLa spia si accende attivando le luci di posizione oppure anabbaglianti.\nQuesta funzione permette di mantenere accese le luci per un periodo di 30, 60 oppure 90 secondi dopo il\nposizionamento del dispositivo di avviamento in posizione STOP (funzione follow me home).",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0055-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 55,
+      "fig_id": "tipo-p0055-f001",
+      "type": "figure",
+      "bbox": [
+        531.5910034179688,
+        190.60400390625,
+        578.9409790039062,
+        220.6439971923828
+      ],
+      "caption": "INDICATORE DI DIREZIONE SINISTRO\nLa spia si accende quando la leva di comando luci di direzione (frecce) viene spostata verso il basso o,\nassieme alla freccia destra, quando viene premuto il pulsante delle luci di emergenza.\nINDICATORE DI DIREZIONE DESTRO\nLa spia si accende quando la leva di comando luci di direzione (frecce) viene spostata verso l'alto o,\nassieme alla freccia sinistra, quando viene premuto il pulsante delle luci di emergenza.\nLUCI DI POSIZIONE E ANABBAGLIANTI\nLa spia si accende attivando le luci di posizione oppure anabbaglianti.\nQuesta funzione permette di mantenere accese le luci per un periodo di 30, 60 oppure 90 secondi dopo il\nposizionamento del dispositivo di avviamento in posizione STOP (funzione follow me home).",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0055-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 55,
+      "fig_id": "tipo-p0055-f002",
+      "type": "figure",
+      "bbox": [
+        541.6199951171875,
+        350.3789978027344,
+        576.35400390625,
+        390.1449890136719
+      ],
+      "caption": "53",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0055-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 55,
+      "fig_id": "tipo-p0055-f003",
+      "type": "figure",
+      "bbox": [
+        533.677978515625,
+        272.51898193359375,
+        576.5970458984375,
+        303.4210205078125
+      ],
+      "caption": "INDICATORE DI DIREZIONE DESTRO\nLa spia si accende quando la leva di comando luci di direzione (frecce) viene spostata verso l'alto o,\nassieme alla freccia sinistra, quando viene premuto il pulsante delle luci di emergenza.\nINDICATORE DI DIREZIONE SINISTRO\nLa spia si accende quando la leva di comando luci di direzione (frecce) viene spostata verso il basso o,\nassieme alla freccia destra, quando viene premuto il pulsante delle luci di emergenza.\n53",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0055-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 55,
+      "fig_id": "tipo-p0055-f004",
+      "type": "figure",
+      "bbox": [
+        533.8040161132812,
+        67.22801208496094,
+        575.3179931640625,
+        98.71200561523438
+      ],
+      "caption": "LUCI DI POSIZIONE E ANABBAGLIANTI\nLa spia si accende attivando le luci di posizione oppure anabbaglianti.\nQuesta funzione permette di mantenere accese le luci per un periodo di 30, 60 oppure 90 secondi dopo il\nposizionamento del dispositivo di avviamento in posizione STOP (funzione follow me home).\nINSERIMENTO SERVOSTERZO ELETTRICO \"DUALDRIVE\"\nLa scritta CITY si accende quando viene inserito il servosterzo elettrico \"Dualdrive\" premendo il relativo\npulsante di comando. Premendo nuovamente il pulsante l'indicazione CITY si spegne.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0055-f004.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 55,
+      "fig_id": "tipo-p0055-f005",
+      "type": "figure",
+      "bbox": [
+        532.9500122070312,
+        27.23800277709961,
+        576.0419921875,
+        54.98699188232422
+      ],
+      "caption": "INSERIMENTO SERVOSTERZO ELETTRICO \"DUALDRIVE\"\nLa scritta CITY si accende quando viene inserito il servosterzo elettrico \"Dualdrive\" premendo il relativo\npulsante di comando. Premendo nuovamente il pulsante l'indicazione CITY si spegne.\nLUCI DI POSIZIONE E ANABBAGLIANTI\nLa spia si accende attivando le luci di posizione oppure anabbaglianti.\nQuesta funzione permette di mantenere accese le luci per un periodo di 30, 60 oppure 90 secondi dopo il\nposizionamento del dispositivo di avviamento in posizione STOP (funzione follow me home).",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0055-f005.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 55,
+      "fig_id": "tipo-p0055-f006",
+      "type": "figure",
+      "bbox": [
+        532.9500122070312,
+        232.92298889160156,
+        574.260986328125,
+        261.5220031738281
+      ],
+      "caption": "INDICATORE DI DIREZIONE DESTRO\nLa spia si accende quando la leva di comando luci di direzione (frecce) viene spostata verso l'alto o,\nassieme alla freccia sinistra, quando viene premuto il pulsante delle luci di emergenza.\nINDICATORE DI DIREZIONE SINISTRO\nLa spia si accende quando la leva di comando luci di direzione (frecce) viene spostata verso il basso o,\nassieme alla freccia destra, quando viene premuto il pulsante delle luci di emergenza.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0055-f006.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 55,
+      "fig_id": "tipo-p0055-f007",
+      "type": "figure",
+      "bbox": [
+        534.780029296875,
+        150.6599884033203,
+        575.7510375976562,
+        179.11399841308594
+      ],
+      "caption": "LUCI DI POSIZIONE E ANABBAGLIANTI\nLa spia si accende attivando le luci di posizione oppure anabbaglianti.\nQuesta funzione permette di mantenere accese le luci per un periodo di 30, 60 oppure 90 secondi dopo il\nposizionamento del dispositivo di avviamento in posizione STOP (funzione follow me home).\nINDICATORE DI DIREZIONE SINISTRO\nLa spia si accende quando la leva di comando luci di direzione (frecce) viene spostata verso il basso o,\nassieme alla freccia destra, quando viene premuto il pulsante delle luci di emergenza.\nINDICATORE DI DIREZIONE DESTRO\nLa spia si accende quando la leva di comando luci di direzione (frecce) viene spostata verso l'alto o,\nassieme alla freccia sinistra, quando viene premuto il pulsante delle luci di emergenza.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0055-f007.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 55,
+      "fig_id": "tipo-p0055-f008",
+      "type": "figure",
+      "bbox": [
+        536.5719604492188,
+        313.427001953125,
+        568.9940185546875,
+        344.9750061035156
+      ],
+      "caption": "53\nINDICATORE DI DIREZIONE DESTRO\nLa spia si accende quando la leva di comando luci di direzione (frecce) viene spostata verso l'alto o,\nassieme alla freccia sinistra, quando viene premuto il pulsante delle luci di emergenza.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0055-f008.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 55,
+      "fig_id": "tipo-p0055-f009",
+      "type": "figure",
+      "bbox": [
+        539.0350341796875,
+        108.48499298095703,
+        572.2330322265625,
+        139.20199584960938
+      ],
+      "caption": "LUCI DI POSIZIONE E ANABBAGLIANTI\nLa spia si accende attivando le luci di posizione oppure anabbaglianti.\nQuesta funzione permette di mantenere accese le luci per un periodo di 30, 60 oppure 90 secondi dopo il\nposizionamento del dispositivo di avviamento in posizione STOP (funzione follow me home).\nINSERIMENTO SERVOSTERZO ELETTRICO \"DUALDRIVE\"\nLa scritta CITY si accende quando viene inserito il servosterzo elettrico \"Dualdrive\" premendo il relativo\npulsante di comando. Premendo nuovamente il pulsante l'indicazione CITY si spegne.\nINDICATORE DI DIREZIONE SINISTRO\nLa spia si accende quando la leva di comando luci di direzione (frecce) viene spostata verso il basso o,\nassieme alla freccia destra, quando viene premuto il pulsante delle luci di emergenza.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0055-f009.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 55,
+      "fig_id": "tipo-p0055-f010",
+      "type": "figure",
+      "bbox": [
+        529.7350463867188,
+        365.4029846191406,
+        542.1260375976562,
+        386.67498779296875
+      ],
+      "caption": "53",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0055-f010.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,88 @@
+{
+  "doc_id": "model3",
+  "doc_title": "Tesla Model 3",
+  "brand": "Tesla",
+  "category": "Berlina",
+  "edition": "d87121d1302e1f93",
+  "page": 100,
+  "text": "Sistema di assistenza al parcheggio\n\nAVVERTENZA: Pulire le telecamere eliminando \nsporcizia, residui, neve e ghiaccio. Evitare l'uso \ndi dispositivi di lavaggio ad alta pressione sulle \ntelecamere e non pulire una telecamera con oggetti \nappuntiti o abrasivi che possono graffiarne o \ndanneggiarne la superficie.\n\nAltri strumenti di assistenza al \nparcheggio\n\nOltre al sistema di assistenza al parcheggio, quando è \ninnestata la retromarcia, la telecamera posteriore mostra \nl'area che si trova dietro la Model 3 (vedere Telecamere \nposteriori a pagina 111).\n\nAVVERTENZA: Non installare accessori o adesivi sopra \no nelle vicinanze delle telecamere.\n\nControllo delle informazioni acustiche\n\nIl sistema di assistenza al parcheggio può essere utilizzato \ncon o senza le informazioni acustiche. Per attivare o \ndisattivare i segnali acustici, toccare Comandi > Sicurezza > \nSegnali acustici per il sistema di assistenza al parcheggio.\n\nLimitazioni e falsi avvisi\n\nNelle situazioni seguenti, è possibile che il sistema di \nassistenza al parcheggio non funzioni correttamente:\n\n• L'oggetto è posizionato a un'altezza inferiore a 20 cm\ncirca, ad esempio nel caso di un marciapiede o una \nbarriera bassa.\n\nAVVERTENZA: Gli oggetti più bassi rilevati (ad \nesempio marciapiedi e barriere basse) si possono \nspostare su un punto cieco. Model 3 non è in \ngrado di avvisare il conducente della presenza di un \noggetto che si trova in un punto cieco.\n\n• Le condizioni atmosferiche (pioggia intensa, neve o \nnebbia).\n\n• L'oggetto è sottile (ad esempio un segnale stradale).\n\n• È stato superato il raggio di azione del sistema di \nassistenza al parcheggio.\n\n• L'oggetto è fonoassorbente o morbido (ad esempio \nfiocchi di neve).\n\n• L'oggetto è in pendenza (ad esempio una rampa di \naccesso in discesa).\n\n• Model 3 è stata parcheggiata o viene guidata a \ntemperature eccessivamente elevate o basse.\n\n• L'oggetto è situato troppo vicino al paraurti.\n\n• Il paraurti non è correttamente allineato o è danneggiato.\n\n• Un oggetto montato sulla Model 3, ad esempio un \nportabici o un adesivo sul paraurti, interferisce con il \nsistema di assistenza al parcheggio e/o lo ostruisce.\n\n• Model 3 si sposta liberamente nella direzione opposta \nselezionata (ad esempio, non si riceverà alcuna \nsegnalazione Park Assist se la Model 3 si sposta \nall'indietro su un percorso in salita con la marcia avanti \ninnestata).\n\n98\nMODEL 3 Manuale d'uso",
+  "figures": [
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 100,
+      "fig_id": "model3-p0100-f000",
+      "type": "figure",
+      "bbox": [
+        38.5,
+        26.80000114440918,
+        64.0999984741211,
+        52.400001525878906
+      ],
+      "caption": "AVVERTENZA: Pulire le telecamere eliminando \nsporcizia, residui, neve e ghiaccio. Evitare l'uso \ndi dispositivi di lavaggio ad alta pressione sulle \ntelecamere e non pulire una telecamera con oggetti \nappuntiti o abrasivi che possono graffiarne o \ndanneggiarne la superficie.\nSistema di assistenza al parcheggio\nAVVERTENZA: Non installare accessori o adesivi sopra \no nelle vicinanze delle telecamere.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0100-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 100,
+      "fig_id": "model3-p0100-f001",
+      "type": "figure",
+      "bbox": [
+        34.0,
+        60.0,
+        56.0,
+        77.5
+      ],
+      "caption": "AVVERTENZA: Pulire le telecamere eliminando \nsporcizia, residui, neve e ghiaccio. Evitare l'uso \ndi dispositivi di lavaggio ad alta pressione sulle \ntelecamere e non pulire una telecamera con oggetti \nappuntiti o abrasivi che possono graffiarne o \ndanneggiarne la superficie.\nSistema di assistenza al parcheggio\nAVVERTENZA: Non installare accessori o adesivi sopra \no nelle vicinanze delle telecamere.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0100-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 100,
+      "fig_id": "model3-p0100-f002",
+      "type": "figure",
+      "bbox": [
+        34.0,
+        129.8000030517578,
+        56.0,
+        147.3000030517578
+      ],
+      "caption": "AVVERTENZA: Non installare accessori o adesivi sopra \no nelle vicinanze delle telecamere.\nControllo delle informazioni acustiche\nAVVERTENZA: Pulire le telecamere eliminando \nsporcizia, residui, neve e ghiaccio. Evitare l'uso \ndi dispositivi di lavaggio ad alta pressione sulle \ntelecamere e non pulire una telecamera con oggetti \nappuntiti o abrasivi che possono graffiarne o \ndanneggiarne la superficie.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0100-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 100,
+      "fig_id": "model3-p0100-f003",
+      "type": "figure",
+      "bbox": [
+        47.5,
+        345.7599792480469,
+        69.5,
+        363.2599792480469
+      ],
+      "caption": "• L'oggetto è posizionato a un'altezza inferiore a 20 cm\ncirca, ad esempio nel caso di un marciapiede o una \nbarriera bassa.\nAVVERTENZA: Gli oggetti più bassi rilevati (ad \nesempio marciapiedi e barriere basse) si possono \nspostare su un punto cieco. Model 3 non è in \ngrado di avvisare il conducente della presenza di un \noggetto che si trova in un punto cieco.\nNelle situazioni seguenti, è possibile che il sistema di \nassistenza al parcheggio non funzioni correttamente:",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0100-f003.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

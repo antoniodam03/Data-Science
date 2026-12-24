@@ -1,0 +1,164 @@
+{
+  "doc_id": "serie3",
+  "doc_title": "BMW Serie 3",
+  "brand": "BMW",
+  "category": "Berlina",
+  "edition": "49b448a532a880d5",
+  "page": 100,
+  "text": "Azionamento\nApertura e chiusura\n\nAspetti generali\n\nAlzacristallo\n\nLa funzione è disponibile con il Comfort Access.\n\nRequisiti per il funzionamento\n\nRequisito per il funzionamento\n\nLa chiave della vettura o una chiave digitale si\ntrovano nell'abitacolo.\n\nPortare con sé la chiave della vettura, per es.\nnella tasca dei pantaloni.\n\nApertura di finestrini\n\nChiusura di finestrini\n\n▷\nPremere l'interruttore fino al punto\ndi resistenza.\n\nIl finestrino si apre finché viene\nazionato l'interruttore.\n\n▷\nPremere l'interruttore oltre il punto\ndi resistenza.\n\nIl finestrino si apre automaticamente. Premendo di nuovo l'interruttore il\nmovimento si interrompe.\n\nToccare e tenere con il dito la superficie scanalata sulla maniglia della portiera di una portiera chiusa senza afferrare la maniglia della\nportiera.\n\nChiusura di finestrini\n\n▷\nTirare l'interruttore fino al punto di\nresistenza.\n\nIl finestrino si chiude finché viene\nazionato l'interruttore.\n\nOltre a essere bloccati, i finestrini e il tetto in\nvetro con le alette parasole vengono chiusi.\n\n▷\nTirare l'interruttore oltre il punto di\nresistenza.\n\nA seconda dell'equipaggiamento, gli specchi\nretrovisori esterni vengono ripiegati, sempre\nche non lo siano già stati al momento del\nbloccaggio. Con i lampeggiatori di emergenza\nazionati gli specchietti retrovisori esterni non\nvengono ripiegati.\n\nIl finestrino si chiude automaticamente. Tirando una seconda volta, il movimento si interrompe.\n\nProtezione antischiacciamento\n\nNell'abitacolo\n\nPrincipio\n\nPanoramica\n\nLa protezione antischiacciamento impedisce\nche oggetti o parti del corpo rimangano incastrati tra cornice della porta e cristallo durante\nla chiusura di una finestra.\n\nAspetti generali\n\nSe quando si chiude un finestrino viene rilevata\nuna resistenza o un blocco, la manovra di chiusura si interrompe.\n\n100\nOnline Edition for Part no. 01405B73896 - VI/25",
+  "figures": [
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 100,
+      "fig_id": "serie3-p0100-f000",
+      "type": "figure",
+      "bbox": [
+        12.173230171203613,
+        158.20431518554688,
+        197.6132354736328,
+        258.684326171875
+      ],
+      "caption": "Toccare e tenere con il dito la superficie scanalata sulla maniglia della portiera di una portiera chiusa senza afferrare la maniglia della\nportiera.\nChiusura di finestrini\n▷\nPremere l'interruttore fino al punto\ndi resistenza.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0100-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 100,
+      "fig_id": "serie3-p0100-f001",
+      "type": "figure",
+      "bbox": [
+        12.173230171203613,
+        457.1215515136719,
+        197.6132354736328,
+        557.6015625
+      ],
+      "caption": "Panoramica\n100\nOnline Edition for Part no. 01405B73896 - VI/25\nLa protezione antischiacciamento impedisce\nche oggetti o parti del corpo rimangano incastrati tra cornice della porta e cristallo durante\nla chiusura di una finestra.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0100-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 100,
+      "fig_id": "serie3-p0100-f002",
+      "type": "figure",
+      "bbox": [
+        220.5196990966797,
+        148.79559326171875,
+        248.5196990966797,
+        176.79559326171875
+      ],
+      "caption": "▷\nPremere l'interruttore fino al punto\ndi resistenza.\nIl finestrino si apre finché viene\nazionato l'interruttore.\nApertura di finestrini",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0100-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 100,
+      "fig_id": "serie3-p0100-f003",
+      "type": "figure",
+      "bbox": [
+        220.5196990966797,
+        198.79559326171875,
+        248.5196990966797,
+        226.79559326171875
+      ],
+      "caption": "▷\nPremere l'interruttore oltre il punto\ndi resistenza.\nIl finestrino si apre automaticamente. Premendo di nuovo l'interruttore il\nmovimento si interrompe.\nIl finestrino si apre finché viene\nazionato l'interruttore.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0100-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 100,
+      "fig_id": "serie3-p0100-f004",
+      "type": "figure",
+      "bbox": [
+        220.5196990966797,
+        282.79559326171875,
+        248.5196990966797,
+        310.79559326171875
+      ],
+      "caption": "▷\nTirare l'interruttore fino al punto di\nresistenza.\nIl finestrino si chiude finché viene\nazionato l'interruttore.\nChiusura di finestrini",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0100-f004.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 100,
+      "fig_id": "serie3-p0100-f005",
+      "type": "figure",
+      "bbox": [
+        220.5196990966797,
+        332.79559326171875,
+        248.5196990966797,
+        360.79559326171875
+      ],
+      "caption": "▷\nTirare l'interruttore oltre il punto di\nresistenza.\nIl finestrino si chiude automaticamente. Tirando una seconda volta, il movimento si interrompe.\nIl finestrino si chiude finché viene\nazionato l'interruttore.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0100-f005.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 100,
+      "fig_id": "serie3-p0100-f006",
+      "type": "figure",
+      "bbox": [
+        207.7637939453125,
+        45.70433807373047,
+        235.7637939453125,
+        73.70433807373047
+      ],
+      "caption": "Alzacristallo\nRequisiti per il funzionamento\nAzionamento\nApertura e chiusura",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0100-f006.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 100,
+      "fig_id": "serie3-p0100-f007",
+      "type": "figure",
+      "bbox": [
+        15.833532333374023,
+        10.314493179321289,
+        29.34623146057129,
+        25.618492126464844
+      ],
+      "caption": "Azionamento\nApertura e chiusura\nAspetti generali\nLa funzione è disponibile con il Comfort Access.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0100-f007.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

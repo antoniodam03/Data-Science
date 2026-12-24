@@ -1,0 +1,107 @@
+{
+  "doc_id": "gla",
+  "doc_title": "Mercedes GLA",
+  "brand": "Mercedes",
+  "category": "SUV",
+  "edition": "ef403c28ac8fe431",
+  "page": 30,
+  "text": "GLA - Istruzioni d'uso\n\nAvviamento rapido e suggerimenti\nNovità del sistema multimediale\n\nDATI DEL VEICOLO\n\nR\nAttivare la navigazione fino alla località in cui è stato organizzato un\nincontro.\n\nVENGONO VISUALIZZATI ADESEMPIO I SEGUENTI DATI:\n\nR\nattivazione del pedale dell'acceleratore e del pedale del freno\n\nInformazioni sulle App Mercedes me\n\nR\nattivazione dei montanti telescopici\n\nR\nangolazione della ruota\n\nTRAMITE IL MENU APP MERCEDES ME È POSSIBILE USUFRUIRE DEI \nDIVERSI SERVIZI E DELLE FUNZIONI ONLINE:\n\nR\nforza G relativa all'accelerazione longitudinale e trasversale\n\nDATI DEL MOTORE\n\nR\nGestione dei servizi Mercedes me\n\nVENGONO VISUALIZZATI I SEGUENTI DATI:\n\nR\nUtilizzo della dash cam\n\nR\nUtilizzo del browser web per navigare in Internet\n\nR\ntemperatura dell'olio del cambio\n\nR\ntemperatura del motore/del liquido di raffreddamento\n\nPer poter utilizzare le offerte e i servizi è necessario possedere un account e\ncollegare tale account al veicolo.\n\nR\npotenza\n\nR\ncoppia\n\nR\npressione di sovralimentazione\n\n%\nSe sul telefono cellulare è disponibile l'app Mercedes me, il collegamento con il veicolo può avvenire utilizzando il codice QR\nvisualizzato.\n\nVALORI RELATIVI AL CONSUMO\nA seconda dello stile di guida, l'indicazione mostra il consumo di carburante\nattuale e medio. Insieme alle indicazioni dei dati relativi al veicolo e al motore\nqueste indicazioni consentono di impostare uno stile di guida in grado di raggiungere la massima efficienza mantenendo ridotti i consumi.\n\nTenere presente che l'offerta varia a seconda del Paese.\n\nInformazioni relative alle impostazioni\n\nInformazioni sul servizio In-Car Office\n\nNelle Impostazioni è possibile definire la configurazione di base del sistema\nmultimediale e del veicolo. In questo menu è possibile accedere a tutte le funzioni, dall'attivazione/disattivazione dei sistemi di assistenza alla guida alle\nimpostazioni del display e della lingua.\n\nTramite il menu In-Car Office è possibile collegarsi ai propri servizi online utilizzandoli tramite il sistema multimediale.\n\nIN QUESTO MODO È POSSIBILE USUFRUIRE DI NUMEROSE POSSIBILITÀ:\n\nLE IMPOSTAZIONI SONO SUDDIVISE NEI SEGUENTI MENU:\n\nR\nOrganizzare incontri e teleconferenze.\n\nR\nGestire e-mail e scadenze.\n\nR\nAssistenza\n\nF247 0112 06",
+  "figures": [
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 30,
+      "fig_id": "gla-p0030-f000",
+      "type": "figure",
+      "bbox": [
+        0.0,
+        0.0,
+        621.2269897460938,
+        66.8460922241211
+      ],
+      "caption": "GLA - Istruzioni d'uso\nAvviamento rapido e suggerimenti\nNovità del sistema multimediale\nDATI DEL VEICOLO",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0030-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 30,
+      "fig_id": "gla-p0030-f001",
+      "type": "figure",
+      "bbox": [
+        426.44390869140625,
+        305.43756103515625,
+        783.8887939453125,
+        369.7588195800781
+      ],
+      "caption": "%\nSe sul telefono cellulare è disponibile l'app Mercedes me, il collegamento con il veicolo può avvenire utilizzando il codice QR\nvisualizzato.\nTenere presente che l'offerta varia a seconda del Paese.\nPer poter utilizzare le offerte e i servizi è necessario possedere un account e\ncollegare tale account al veicolo.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0030-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 30,
+      "fig_id": "gla-p0030-f002",
+      "type": "figure",
+      "bbox": [
+        782.0,
+        18.0,
+        820.0,
+        56.0
+      ],
+      "caption": "R\nAttivare la navigazione fino alla località in cui è stato organizzato un\nincontro.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0030-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 30,
+      "fig_id": "gla-p0030-f003",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        512.740478515625,
+        824.94580078125,
+        538.672119140625
+      ],
+      "caption": "Nelle Impostazioni è possibile definire la configurazione di base del sistema\nmultimediale e del veicolo. In questo menu è possibile accedere a tutte le funzioni, dall'attivazione/disattivazione dei sistemi di assistenza alla guida alle\nimpostazioni del display e della lingua.\nLE IMPOSTAZIONI SONO SUDDIVISE NEI SEGUENTI MENU:",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0030-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 30,
+      "fig_id": "gla-p0030-f004",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        552.7401733398438,
+        824.94580078125,
+        578.6718139648438
+      ],
+      "caption": "Nelle Impostazioni è possibile definire la configurazione di base del sistema\nmultimediale e del veicolo. In questo menu è possibile accedere a tutte le funzioni, dall'attivazione/disattivazione dei sistemi di assistenza alla guida alle\nimpostazioni del display e della lingua.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0030-f004.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

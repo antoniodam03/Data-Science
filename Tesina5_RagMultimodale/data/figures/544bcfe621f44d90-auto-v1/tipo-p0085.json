@@ -1,0 +1,221 @@
+{
+  "doc_id": "tipo",
+  "doc_title": "Fiat Tipo",
+  "brand": "Fiat",
+  "category": "Berlina",
+  "edition": "544bcfe621f44d90",
+  "page": 85,
+  "text": "IDONEITÀ DEI SEDILI PASSEGGERO PER L'UTILIZZO DEI SEGGIOLINI ISOFIX\n\nPOSIZIONI ISOFIX SU VETTURA\n\nPasseggero\n\nCategorie di peso\nCategoria\ndimensioni\nDispositivo\nPasseggero\n\nPasseggeri\nposteriori laterali\n\nposteriore\n\nanteriore\n\ncentrale\n\nGruppo 0 (fino a 10 kg)\nE\nISO/R1\nX\nIL\nX\n\nE\nISO/R1\nX\nIL\nX\n\nGruppo 0+ (fino a\n13 kg)\n\nD\nISO/R2\nX\nIL\nX\n\nC\nISO/R3\nX\nIL (*)\nX\n\nD\nISO/R2\nX\nIL\nX\n\nC\nISO/R3\nX\nIL (*)\nX\n\nB\nISO/F2\nX\nIUF\n\n-IL\nX\n\nGruppo 1 (da 9 fino a\n18 kg)\n\nB1\nISO/F2X\nX\nIUF\n- IL\nX\n\nA\nISO/F3\nX\nIUF\n- IL\nX\n\nX Posizione ISOFIX non adatta ai sistemi di protezione per bambini ISOFIX per questa categoria di peso e/o di dimensioni.\nIL Adatto per sistemi di ritenuta bambini ISOFIX delle categorie \"Specifica del veicolo\", \"Limitata\" o \"Semi-universale\", omologati per questa\n\nspecifica vettura.\nIL (*) È possibile montare il seggiolino ISOFIX agendo sulle regolazioni del sedile anteriore.\nIUF Adatto per sistemi di ritenuta per bambini ISOFIX della categoria universale rivolti in avanti ed omologati per l'utilizzo nel gruppo di peso.\n\n83",
+  "figures": [
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 85,
+      "fig_id": "tipo-p0085-f000",
+      "type": "figure",
+      "bbox": [
+        27.76300048828125,
+        35.697021484375,
+        522.14697265625,
+        96.07101440429688
+      ],
+      "caption": "POSIZIONI ISOFIX SU VETTURA\nPasseggero\nCategorie di peso\nCategoria\ndimensioni\nDispositivo\nPasseggero",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0085-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 85,
+      "fig_id": "tipo-p0085-f001",
+      "type": "figure",
+      "bbox": [
+        531.5910034179688,
+        190.60400390625,
+        578.9409790039062,
+        220.6439971923828
+      ],
+      "caption": "-IL\nX\nB1\nISO/F2X\nX\nIUF\n- IL\nX\nC\nISO/R3\nX\nIL (*)\nX",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0085-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 85,
+      "fig_id": "tipo-p0085-f002",
+      "type": "figure",
+      "bbox": [
+        541.6199951171875,
+        350.3789978027344,
+        576.35400390625,
+        390.1449890136719
+      ],
+      "caption": "83\nspecifica vettura.\nIL (*) È possibile montare il seggiolino ISOFIX agendo sulle regolazioni del sedile anteriore.\nIUF Adatto per sistemi di ritenuta per bambini ISOFIX della categoria universale rivolti in avanti ed omologati per l'utilizzo nel gruppo di peso.\nX Posizione ISOFIX non adatta ai sistemi di protezione per bambini ISOFIX per questa categoria di peso e/o di dimensioni.\nIL Adatto per sistemi di ritenuta bambini ISOFIX delle categorie \"Specifica del veicolo\", \"Limitata\" o \"Semi-universale\", omologati per questa",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0085-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 85,
+      "fig_id": "tipo-p0085-f003",
+      "type": "figure",
+      "bbox": [
+        533.677978515625,
+        272.51898193359375,
+        576.5970458984375,
+        303.4210205078125
+      ],
+      "caption": "specifica vettura.\nIL (*) È possibile montare il seggiolino ISOFIX agendo sulle regolazioni del sedile anteriore.\nIUF Adatto per sistemi di ritenuta per bambini ISOFIX della categoria universale rivolti in avanti ed omologati per l'utilizzo nel gruppo di peso.\nX Posizione ISOFIX non adatta ai sistemi di protezione per bambini ISOFIX per questa categoria di peso e/o di dimensioni.\nIL Adatto per sistemi di ritenuta bambini ISOFIX delle categorie \"Specifica del veicolo\", \"Limitata\" o \"Semi-universale\", omologati per questa\nA\nISO/F3\nX\nIUF\n- IL\nX",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0085-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 85,
+      "fig_id": "tipo-p0085-f004",
+      "type": "figure",
+      "bbox": [
+        533.8040161132812,
+        67.22801208496094,
+        575.3179931640625,
+        98.71200561523438
+      ],
+      "caption": "Passeggero\nposteriore\ncentrale",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0085-f004.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 85,
+      "fig_id": "tipo-p0085-f005",
+      "type": "figure",
+      "bbox": [
+        532.9500122070312,
+        27.23800277709961,
+        576.0419921875,
+        54.98699188232422
+      ],
+      "caption": "IDONEITÀ DEI SEDILI PASSEGGERO PER L'UTILIZZO DEI SEGGIOLINI ISOFIX\nPasseggero\nposteriore",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0085-f005.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 85,
+      "fig_id": "tipo-p0085-f006",
+      "type": "figure",
+      "bbox": [
+        532.9500122070312,
+        232.92298889160156,
+        574.260986328125,
+        261.5220031738281
+      ],
+      "caption": "B1\nISO/F2X\nX\nIUF\n- IL\nX\nA\nISO/F3\nX\nIUF\n- IL\nX\nX Posizione ISOFIX non adatta ai sistemi di protezione per bambini ISOFIX per questa categoria di peso e/o di dimensioni.\nIL Adatto per sistemi di ritenuta bambini ISOFIX delle categorie \"Specifica del veicolo\", \"Limitata\" o \"Semi-universale\", omologati per questa",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0085-f006.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 85,
+      "fig_id": "tipo-p0085-f007",
+      "type": "figure",
+      "bbox": [
+        534.780029296875,
+        150.6599884033203,
+        575.7510375976562,
+        179.11399841308594
+      ],
+      "caption": "D\nISO/R2\nX\nIL\nX\nC\nISO/R3\nX\nIL (*)\nX\nC\nISO/R3\nX\nIL (*)\nX",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0085-f007.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 85,
+      "fig_id": "tipo-p0085-f008",
+      "type": "figure",
+      "bbox": [
+        536.5719604492188,
+        313.427001953125,
+        568.9940185546875,
+        344.9750061035156
+      ],
+      "caption": "specifica vettura.\nIL (*) È possibile montare il seggiolino ISOFIX agendo sulle regolazioni del sedile anteriore.\nIUF Adatto per sistemi di ritenuta per bambini ISOFIX della categoria universale rivolti in avanti ed omologati per l'utilizzo nel gruppo di peso.\n83\nX Posizione ISOFIX non adatta ai sistemi di protezione per bambini ISOFIX per questa categoria di peso e/o di dimensioni.\nIL Adatto per sistemi di ritenuta bambini ISOFIX delle categorie \"Specifica del veicolo\", \"Limitata\" o \"Semi-universale\", omologati per questa",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0085-f008.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 85,
+      "fig_id": "tipo-p0085-f009",
+      "type": "figure",
+      "bbox": [
+        539.0350341796875,
+        108.48499298095703,
+        572.2330322265625,
+        139.20199584960938
+      ],
+      "caption": "E\nISO/R1\nX\nIL\nX\nD\nISO/R2\nX\nIL\nX\ncentrale",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0085-f009.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 85,
+      "fig_id": "tipo-p0085-f010",
+      "type": "figure",
+      "bbox": [
+        529.7350463867188,
+        365.4029846191406,
+        542.1260375976562,
+        386.67498779296875
+      ],
+      "caption": "83\nspecifica vettura.\nIL (*) È possibile montare il seggiolino ISOFIX agendo sulle regolazioni del sedile anteriore.\nIUF Adatto per sistemi di ritenuta per bambini ISOFIX della categoria universale rivolti in avanti ed omologati per l'utilizzo nel gruppo di peso.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0085-f010.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

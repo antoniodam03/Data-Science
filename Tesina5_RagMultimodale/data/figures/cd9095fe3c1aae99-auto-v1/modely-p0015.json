@@ -1,0 +1,88 @@
+{
+  "doc_id": "modely",
+  "doc_title": "Tesla Model Y",
+  "brand": "Tesla",
+  "category": "SUV",
+  "edition": "cd9095fe3c1aae99",
+  "page": 15,
+  "text": "Componenti elettronici dell'abitacolo\n\nCaricabatterie wireless per telefono\n\nAlimentazione accessori\n\nNella console anteriore sono integrati caricabatterie wireless \nper telefono, ciascuno in grado di fornire fino a 15 W per \ncaricare telefoni abilitati alla ricarica Qi. Per ricaricare il \ntelefono, posizionarlo su una delle due basi. Il telefono deve \ntoccare il caricabatterie wireless. Il dispositivo può risultare \ncaldo al tatto durante la ricarica, ma si tratta di un normale \neffetto della ricarica a induzione.\n\nL'alimentazione è disponibile quando il veicolo è in uso o \nrileva la presenza di un utente. Perché venga riconosciuta la \npresenza di un utente:\n\n• Il sedile del conducente, il sedile del passeggero o un \nsedile della seconda fila deve essere occupato da una \npersona.\n\n• Qualcuno deve interagire con il touchscreen.\n\nPer disattivare i caricabatterie wireless per telefono mentre \nci si trova nel veicolo, toccare Comandi > Ricarica > Basi di \nricarica wireless per telefono.\n\n• Il veicolo è in Modalità camp.\n\nLasciare un accessorio collegato non determina lo \nscaricamento della batteria a bassa tensione.\n\nAVVERTENZA: Prima di effettuare la ricarica, rimuovere \neventuali oggetti (monete, chiavi, oggetti metallici \necc.) presenti tra il telefono e il caricabatterie, nonché \neventuali schede NFC (ad esempio, la chiave a scheda \ndel veicolo, carte di credito o chiavi di hotel) poste \nsu o dietro il telefono (nelle custodie integrate). Se \nsi ricarica il telefono senza prima rimuovere eventuali \nschede NFC, queste ultime potrebbero riportare dei \ndanni.\n\nSe si desidera continuare ad alimentare o ricaricare i propri \ndispositivi quando non è presente nessuno a bordo del \nveicolo, abilitare l'opzione Tenere accesa l'alimentazione \naccessori toccando Comandi > Ricarica > Tenere accesa \nl'alimentazione accessori. Disponibile solo quando la Model \nY non è in Modalità bassa alimentazione (vedere Modalità \nbassa alimentazione a pagina 231).\n\nNOTA: Se si abilita l'opzione Tenere accesa l'alimentazione \naccessori, si aumenta il consumo di energia del veicolo anche \nse non viene alimentato o ricaricato alcun dispositivo.\n\nBassa tensione Presa di alimentazione \n(se in dotazione)\n\nLa presa di alimentazione della Model Y è situata nel vano \ndella console centrale e nel vano bagagli. Per accedere alla \npresa da bassa tensione, aprire il vano anteriore della console \ncentrale.\n\nUna volta posizionato sul caricabatterie wireless, il telefono si \nricarica se il veicolo è acceso (il touchscreen è acceso e si \nè all'interno del veicolo). Se si esce dal veicolo, il telefono \nnon si ricarica a meno che non sia attiva una funzione \ncome Tenere acceso il climatizzatore, la Modalità Animale \ndomestico, la Modalità camp o la Modalità sentinella.\n\nNOTA: Il caricabatterie wireless per telefono potrebbe non \nfunzionare se la custodia del telefono è troppo spessa o \nrealizzata in metallo. Provare a estrarre il telefono dalla \ncustodia prima di posizionarlo sul caricabatterie.\n\nPanoramica\n13",
+  "figures": [
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 15,
+      "fig_id": "modely-p0015-f000",
+      "type": "figure",
+      "bbox": [
+        52.0,
+        318.780029296875,
+        310.0,
+        576.780029296875
+      ],
+      "caption": "AVVERTENZA: Prima di effettuare la ricarica, rimuovere \neventuali oggetti (monete, chiavi, oggetti metallici \necc.) presenti tra il telefono e il caricabatterie, nonché \neventuali schede NFC (ad esempio, la chiave a scheda \ndel veicolo, carte di credito o chiavi di hotel) poste \nsu o dietro il telefono (nelle custodie integrate). Se \nsi ricarica il telefono senza prima rimuovere eventuali \nschede NFC, queste ultime potrebbero riportare dei \ndanni.\nUna volta posizionato sul caricabatterie wireless, il telefono si \nricarica se il veicolo è acceso (il touchscreen è acceso e si \nè all'interno del veicolo). Se si esce dal veicolo, il telefono \nnon si ricarica a meno che non sia attiva una funzione \ncome Tenere acceso il climatizzatore, la Modalità Animale \ndomestico, la Modalità camp o la Modalità sentinella.\nNOTA: Se si abilita l'opzione Tenere accesa l'alimentazione \naccessori, si aumenta il consumo di energia del veicolo anche \nse non viene alimentato o ricaricato alcun dispositivo.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0015-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 15,
+      "fig_id": "modely-p0015-f001",
+      "type": "figure",
+      "bbox": [
+        320.0,
+        469.85986328125,
+        578.0,
+        727.85986328125
+      ],
+      "caption": "La presa di alimentazione della Model Y è situata nel vano \ndella console centrale e nel vano bagagli. Per accedere alla \npresa da bassa tensione, aprire il vano anteriore della console \ncentrale.\nUna volta posizionato sul caricabatterie wireless, il telefono si \nricarica se il veicolo è acceso (il touchscreen è acceso e si \nè all'interno del veicolo). Se si esce dal veicolo, il telefono \nnon si ricarica a meno che non sia attiva una funzione \ncome Tenere acceso il climatizzatore, la Modalità Animale \ndomestico, la Modalità camp o la Modalità sentinella.\nNOTA: Il caricabatterie wireless per telefono potrebbe non \nfunzionare se la custodia del telefono è troppo spessa o \nrealizzata in metallo. Provare a estrarre il telefono dalla \ncustodia prima di posizionarlo sul caricabatterie.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0015-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 15,
+      "fig_id": "modely-p0015-f002",
+      "type": "figure",
+      "bbox": [
+        547.9000244140625,
+        26.80000114440918,
+        573.5,
+        52.400001525878906
+      ],
+      "caption": "Componenti elettronici dell'abitacolo\nL'alimentazione è disponibile quando il veicolo è in uso o \nrileva la presenza di un utente. Perché venga riconosciuta la \npresenza di un utente:\n• Il sedile del conducente, il sedile del passeggero o un \nsedile della seconda fila deve essere occupato da una \npersona.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0015-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 15,
+      "fig_id": "modely-p0015-f003",
+      "type": "figure",
+      "bbox": [
+        52.0,
+        216.58001708984375,
+        74.0,
+        234.08001708984375
+      ],
+      "caption": "AVVERTENZA: Prima di effettuare la ricarica, rimuovere \neventuali oggetti (monete, chiavi, oggetti metallici \necc.) presenti tra il telefono e il caricabatterie, nonché \neventuali schede NFC (ad esempio, la chiave a scheda \ndel veicolo, carte di credito o chiavi di hotel) poste \nsu o dietro il telefono (nelle custodie integrate). Se \nsi ricarica il telefono senza prima rimuovere eventuali \nschede NFC, queste ultime potrebbero riportare dei \ndanni.\nPer disattivare i caricabatterie wireless per telefono mentre \nci si trova nel veicolo, toccare Comandi > Ricarica > Basi di \nricarica wireless per telefono.\nNella console anteriore sono integrati caricabatterie wireless \nper telefono, ciascuno in grado di fornire fino a 15 W per \ncaricare telefoni abilitati alla ricarica Qi. Per ricaricare il \ntelefono, posizionarlo su una delle due basi. Il telefono deve \ntoccare il caricabatterie wireless. Il dispositivo può risultare \ncaldo al tatto durante la ricarica, ma si tratta di un normale \neffetto",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0015-f003.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

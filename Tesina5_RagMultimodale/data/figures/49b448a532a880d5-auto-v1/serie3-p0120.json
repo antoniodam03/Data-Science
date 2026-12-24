@@ -1,0 +1,88 @@
+{
+  "doc_id": "serie3",
+  "doc_title": "BMW Serie 3",
+  "brand": "BMW",
+  "category": "Berlina",
+  "edition": "49b448a532a880d5",
+  "page": 120,
+  "text": "Azionamento\nSedili, specchietti e volante\n\nAVVERTENZA\n\nPericolo d'incastro durante lo spostamento\ndei sedili. Sussiste il pericolo d'infortunio e il\npericolo di danni materiali. Prima di effettuare\nle impostazioni, accertarsi che la zona di movimento del sedile sia libera.\n\nPanoramica\n\nI tasti MEMORY si trovano nelle porte anteriori.\n\nMemorizzazione delle regolazioni\n\n1.\nRegolare la posizione desiderata.\n\n2.\n  Premere il tasto. Il LED si accende.\n\n3. Tenere premuto il tasto Memory desiderato 1 o 2 fino all'accensione del LED. Viene\nemesso un segnale acustico.\n\nRichiamo dell'impostazione\n\nPremere il tasto MEMORY desiderato 1 o 2.\n\nLa posizione memorizzata viene richiamata.\n\nLa procedura viene interrotta se si preme nuovamente un interruttore per l'impostazione sedile o uno dei tasti MEMORY.\n\nL'impostazione della posizione del sedile sul\nlato guida durante la marcia viene interrotta\ndopo un breve intervallo.\n\n120\nOnline Edition for Part no. 01405B73896 - VI/25",
+  "figures": [
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 120,
+      "fig_id": "serie3-p0120-f000",
+      "type": "figure",
+      "bbox": [
+        12.17323112487793,
+        164.71145629882812,
+        197.6132354736328,
+        265.19146728515625
+      ],
+      "caption": "I tasti MEMORY si trovano nelle porte anteriori.\nPanoramica\nMemorizzazione delle regolazioni",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0120-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 120,
+      "fig_id": "serie3-p0120-f001",
+      "type": "figure",
+      "bbox": [
+        12.173230171203613,
+        44.85432815551758,
+        197.59056091308594,
+        137.86148071289062
+      ],
+      "caption": "AVVERTENZA\nPericolo d'incastro durante lo spostamento\ndei sedili. Sussiste il pericolo d'infortunio e il\npericolo di danni materiali. Prima di effettuare\nle impostazioni, accertarsi che la zona di movimento del sedile sia libera.\nPanoramica",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0120-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 120,
+      "fig_id": "serie3-p0120-f002",
+      "type": "figure",
+      "bbox": [
+        24.929141998291016,
+        325.02874755859375,
+        52.929141998291016,
+        353.02874755859375
+      ],
+      "caption": "2.\n  Premere il tasto. Il LED si accende.\n3. Tenere premuto il tasto Memory desiderato 1 o 2 fino all'accensione del LED. Viene\nemesso un segnale acustico.\n1.\nRegolare la posizione desiderata.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0120-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 120,
+      "fig_id": "serie3-p0120-f003",
+      "type": "figure",
+      "bbox": [
+        15.833532333374023,
+        10.314493179321289,
+        29.34623146057129,
+        25.618492126464844
+      ],
+      "caption": "Azionamento\nSedili, specchietti e volante\nPericolo d'incastro durante lo spostamento\ndei sedili. Sussiste il pericolo d'infortunio e il\npericolo di danni materiali. Prima di effettuare\nle impostazioni, accertarsi che la zona di movimento del sedile sia libera.\nAVVERTENZA",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0120-f003.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

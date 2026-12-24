@@ -1,0 +1,50 @@
+{
+  "doc_id": "a4",
+  "doc_title": "Audi A4",
+  "brand": "Audi",
+  "category": "Berlina",
+  "edition": "b962902274b5c43a",
+  "page": 55,
+  "text": "Apertura e chiusura\n\nMemorizzazione dell'angolo di apertura del\ncofano del bagagliaio\n\ndistanza non superiore a circa 1,5 m dal bagagliaio se questo è bloccato.\n\nVale per: Avant\n\nChiusura del cofano del bagagliaio\n\nLa posizione può essere memorizzata solo a partire da un determinato angolo.\n\n►Premere il tasto  nel cofano del bagagliaio.\n\nOppure\n\n►Portare il cofano nella posizione di apertura de-\n\n►Premere la maniglia del cofano del bagagliaio\n\nsiderata. Quando si abbassa il cofano, accompagnarlo lentamente, facendogli compiere tratti\nbrevi, per evitare che si chiuda automaticamente.\n\nð \npag. 52, fig. 31. Oppure\n\n►Spingere leggermente verso il basso il cofano\n\ndel bagagliaio. Oppure\n\n►A quadro strumenti acceso, tenere tirato il ta-\n\n►Per memorizzare la posizione di apertura desi-\n\nsto  nella porta del conducente ð \npag. 52,\nfig. 32 finché il cofano del bagagliaio non si è\nchiuso. Oppure\n\nderata, tener premuto il tasto  nel cofano\ndel bagagliaio per almeno quattro secondi. Viene emesso un segnale ottico e acustico.\n\n►Vale per: vetture con chiave comfort: a quadro\n\n►Per impostare un angolo di apertura maggiore,\n\nspento premere il tasto   sulla chiave della\nvettura fino a quando il cofano del bagagliaio\nnon si chiude. Posizionarsi a una distanza sufficiente (al massimo 3 m) dal cofano del bagagliaio. Oppure\n\nattendere cinque secondi e premere con cautela\nil cofano del bagagliaio verso l'alto.\n\n►Per memorizzare l'angolo di apertura, premere\n\ndi nuovo il tasto  per almeno quattro secondi.\n\n►Premere il tasto  nel cofano del bagagliaio.\n\nOppure\n\nApertura e chiusura di emergenza del cofano\ndel bagagliaio\n\n►Vale per: vetture con chiave comfort: a quadro\n\nspento premere il tasto   /  sul cofano del\nbagagliaio. La chiave della vettura non deve trovarsi a una distanza superiore a circa 1,5 m dal\nbagagliaio, né all’interno della vettura. Premendo il tasto *, si blocca quindi la vettura.\n\nSe non funziona la trazione elettrica ovvero se la\nbatteria della vettura è scarica, il cofano del bagagliaio può essere aperto e chiuso manualmente. È necessario applicare una forza maggiore.\nMuovere il cofano lentamente, in modo che la\nforza da esercitare sia minore.\n\nInterruzione del movimento automatico\n\n►Tirare leggermente il cofano del bagagliaio ver-\n\nLa corsa automatica del cofano del bagagliaio si\narresta quando\n\nso il basso, afferrandone la maniglia interna,\nquindi spingerlo verso il basso finché non scatta nella serratura.\n\n►si aziona nuovamente il tasto  oppure la ma-\n\nniglia nel cofano del bagagliaio ð \npag. 52,\nfig. 31. Oppure\n\nATTENZIONE\n\n►si preme il tasto  della chiave comfort*. Op-\n\nOsservare le avvertenze sulla sicurezza\nð \npag. 51.\n\npure\n\n►attriti interni o un ostacolo esterno ostacolano\n\nil processo.\n\nAvvertenza\n\nSe a questo punto si aziona nuovamente il tasto\n o la maniglia nel cofano del bagagliaio\nð \npag. 52, fig. 31, quest’ultimo si riapre/si richiude.\n\nSe la chiave della vettura si trova nel bagagliaio o nell’abitacolo, mentre il cofano è\naperto, il tasto * sul cofano del bagagliaio è\nsenza funzione.\n\n8W1012750AN\n\n53",
+  "figures": [
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 55,
+      "fig_id": "a4-p0055-f000",
+      "type": "figure",
+      "bbox": [
+        220.51974487304688,
+        454.1938171386719,
+        398.8507385253906,
+        520.653076171875
+      ],
+      "caption": "Avvertenza\nSe la chiave della vettura si trova nel bagagliaio o nell’abitacolo, mentre il cofano è\naperto, il tasto * sul cofano del bagagliaio è\nsenza funzione.\nOsservare le avvertenze sulla sicurezza\nð \npag. 51.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0055-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 55,
+      "fig_id": "a4-p0055-f001",
+      "type": "figure",
+      "bbox": [
+        220.51974487304688,
+        407.0908203125,
+        399.3007507324219,
+        453.44342041015625
+      ],
+      "caption": "ATTENZIONE\nOsservare le avvertenze sulla sicurezza\nð \npag. 51.\nso il basso, afferrandone la maniglia interna,\nquindi spingerlo verso il basso finché non scatta nella serratura.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0055-f001.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

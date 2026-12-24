@@ -1,0 +1,69 @@
+{
+  "doc_id": "tipo",
+  "doc_title": "Fiat Tipo",
+  "brand": "Fiat",
+  "category": "Berlina",
+  "edition": "544bcfe621f44d90",
+  "page": 150,
+  "text": "RESET SISTEMA BLOCCO COMBUSTIBLE\n\nIN EMERGENZA\n\nPer ripristinare il corretto funzionamento della vettura effettuare la seguente procedura (tale procedura deve essere avviata e\ncompletata in meno di 1 minuto):\n\n145)\n\nAzioni da svolgere\nVisualizzazione\n\nCon leva degli indicatori di direzione in posizione neutrale, portare il\ndispositivo di avviamento su STOP\n\nPortare il dispositivo di avviamento su MAR\nIndicatore di direzione a destra lampeggiante\n\nAttivare l'indicatore di direzione a destra\nIndicatore di direzione a sinistra lampeggiante; indicatore di direzione\na destra acceso fisso\n\nAttivare l'indicatore di direzione a sinistra\nIndicatore di direzione a destra lampeggiante; indicatore di direzione\na sinistra acceso fisso\n\nAttivare l'indicatore di direzione a destra\nIndicatore di direzione a sinistra lampeggiante; indicatore di direzione\na destra acceso fisso\n\nAttivare l'indicatore di direzione a sinistra\nEntrambi gli indicatori di direzione restano accese fisse\n\nDisattivare l'indicatore di direzione a sinistra\nEntrambi gli indicatori di direzione si spengono\n\nPortare il dispositivo di avviamento su STOP\n\nPortare il dispositivo di avviamento su MAR\nIl sistema è stato resettato e il motore può essere riavviato\n\nATTENZIONE\n\n145) Dopo l'urto, se si avvertisse odore di combustibile o si notassero delle perdite dall'impianto di alimentazione, non reinserire il sistema per\nevitare rischi di incendio.\n\n148",
+  "figures": [
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 150,
+      "fig_id": "tipo-p0150-f000",
+      "type": "table",
+      "bbox": [
+        69.60169982910156,
+        86.0627212524414,
+        558.61279296875,
+        270.1512451171875
+      ],
+      "caption": "Azioni da svolgere\nVisualizzazione\nCon leva degli indicatori di direzione in posizione neutrale, portare il\ndispositivo di avviamento su STOP\nPortare il dispositivo di avviamento su MAR\nIndicatore di direzione a destra lampeggiante",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0150-f000.png",
+      "table": "|Azioni da svolgere<br>Con leva degli indicatori di direzione in posizione neutrale, portare il<br>dispositivo di avviamento su STOP|Col2|Visualizzazione|\n|---|---|---|\n|Portare il dispositivo di avviamento su MAR||Indicatore di direzione a destra lampeggiante|\n|Attivare l'indicatore di direzione a destra||Indicatore di direzione a sinistra lampeggiante; indicatore di direzione<br>a destra acceso fisso|\n|Attivare l'indicatore di direzione a sinistra||Indicatore di direzione a destra lampeggiante; indicatore di direzione<br>a sinistra acceso fisso|\n|Attivare l'indicatore di direzione a destra||Indicatore di direzione a sinistra lampeggiante; indicatore di direzione<br>a destra acceso fisso|\n|Attivare l'indicatore di direzione a sinistra||Entrambi gli indicatori di direzione restano accese fisse|\n|Disattivare l'indicatore di direzione a sinistra||Entrambi gli indicatori di direzione si spengono|\n|Portare il dispositivo di avviamento su STOP|||\n|Portare il dispositivo di avviamento su MAR||Il sistema è stato resettato e il motore può essere riavviato|\n\n"
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 150,
+      "fig_id": "tipo-p0150-f001",
+      "type": "figure",
+      "bbox": [
+        65.10399627685547,
+        282.2440185546875,
+        87.1189956665039,
+        303.416015625
+      ],
+      "caption": "145) Dopo l'urto, se si avvertisse odore di combustibile o si notassero delle perdite dall'impianto di alimentazione, non reinserire il sistema per\nevitare rischi di incendio.\nPortare il dispositivo di avviamento su MAR\nIl sistema è stato resettato e il motore può essere riavviato\nPortare il dispositivo di avviamento su STOP",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0150-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 150,
+      "fig_id": "tipo-p0150-f002",
+      "type": "figure",
+      "bbox": [
+        64.56400299072266,
+        55.624000549316406,
+        80.08399963378906,
+        70.49600219726562
+      ],
+      "caption": "145)\nPer ripristinare il corretto funzionamento della vettura effettuare la seguente procedura (tale procedura deve essere avviata e\ncompletata in meno di 1 minuto):\nIN EMERGENZA",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0150-f002.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

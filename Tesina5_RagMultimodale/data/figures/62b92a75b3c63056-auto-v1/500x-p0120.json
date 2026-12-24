@@ -1,0 +1,31 @@
+{
+  "doc_id": "500x",
+  "doc_title": "Fiat 500X",
+  "brand": "Fiat",
+  "category": "SUV",
+  "edition": "62b92a75b3c63056",
+  "page": 120,
+  "text": "SICUREZZA\n\n99) Con dispositivo di avviamento in\nposizione MAR, sia pure a motore\narrestato, gli air bag possono attivarsi\nanche a vettura ferma, qualora questa\nvenga urtata da un altro veicolo in marcia.\nQuindi, anche con vettura ferma, i\nseggiolini bambino che si montano nel\nverso opposto a quello di marcia NON\nvanno installati sul sedile anteriore\npasseggero in presenza di air bag frontale\npasseggero attivo. L'attivazione dell'air bag\nin caso di urto potrebbe produrre lesioni\nmortali al bambino trasportato. Pertanto,\ndisinserire sempre l'air bag lato\npasseggero quando sul sedile anteriore\npasseggero viene installato un seggiolino\nper bambino montato nel verso opposto a\nquello di marcia. Inoltre, il sedile anteriore\npasseggero dovrà essere regolato nella\nposizione più arretrata, al fine di evitare\neventuali contatti del seggiolino bambini\ncon la plancia. Riattivare immediatamente\nl'air bag passeggero non appena\ndisinstallato il seggiolino medesimo. Si\nricorda infine che, qualora il dispositivo di\navviamento si trovi in posizione STOP,\nnessun dispositivo di sicurezza (air bag o\npretensionatori) si attiva in conseguenza di\nun urto; la mancata attivazione di tali\ndispositivi in questi casi, pertanto, non può\nessere considerata come indice di\nmalfunzionamento del sistema.\n100) Il malfunzionamento della spia\nviene indicato con l'accensione, sul\ndisplay del quadro strumenti, di un'icona di\navaria airbag e dalla visualizzazione di un\nmessaggio dedicato. Non vengono\ndisabilitate le cariche pirotecniche. Prima di\nproseguire, contattare la Rete Assistenziale\nFiat per l'immediato controllo del sistema\n\n101) L'intervento dell'air bag frontale è\nprevisto per urti di entità superiore a quella\ndei pretensionatori. Per urti compresi\nnell'intervallo tra le due soglie di attivazione\nè pertanto normale che entrino in funzione i\nsoli pretensionatori.\n102) L'air bag non sostituisce le cinture di\nsicurezza, ma ne incrementa l'efficacia.\nPoiché gli air bag frontali non intervengono\nin caso di urti frontali a bassa velocità, urti\nlaterali, tamponamenti o ribaltamenti, gli\noccupanti sono protetti, oltre che da\neventuali airbag laterali, dalle sole cinture di\nsicurezza che, pertanto, vanno sempre\nallacciate.\n\n118",
+  "figures": [
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 120,
+      "fig_id": "500x-p0120-f000",
+      "type": "figure",
+      "bbox": [
+        67.5999984741211,
+        319.3349914550781,
+        81.29399871826172,
+        331.95098876953125
+      ],
+      "caption": "99) Con dispositivo di avviamento in\nposizione MAR, sia pure a motore\narrestato, gli air bag possono attivarsi\nanche a vettura ferma, qualora questa\nvenga urtata da un altro veicolo in marcia.\nQuindi, anche con vettura ferma, i\nseggiolini bambino che si montano nel\nverso opposto a quello di marcia NON\nvanno installati sul sedile anteriore\npasseggero in presenza di air bag frontale\npasseggero attivo. L'attivazione dell'air bag\nin caso di urto potrebbe produrre lesioni\nmortali al bambino trasportato. Pertanto,\ndisinserire sempre l'air bag lato\npasseggero quando sul sedile anteriore\npasseggero viene installato un seggiolino\nper bambino montato nel verso opposto a\nquello di marcia. Inoltre, il sedile anteriore\npasseggero dovrà essere regolato nella\nposizione più arretrata, al fine di evitare\neventuali contatti del seggiolino bambini\ncon la plancia. Riattivare immediatamente\nl'air bag passeggero non appena\ndisinstallato il seggiolino medesimo. Si\nricorda infine che, qualora il dispositivo d",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0120-f000.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

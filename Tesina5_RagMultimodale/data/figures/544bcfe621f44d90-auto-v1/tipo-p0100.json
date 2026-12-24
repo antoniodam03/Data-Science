@@ -1,0 +1,126 @@
+{
+  "doc_id": "tipo",
+  "doc_title": "Fiat Tipo",
+  "brand": "Fiat",
+  "category": "Berlina",
+  "edition": "544bcfe621f44d90",
+  "page": 100,
+  "text": "AVVIAMENTO DEL\nMOTORE\n\navviamento in posizione STOP ed\nattendere 10-15 secondi prima di\nripetere la manovra di avviamento;\n\nAVVIAMENTO E GUIDA\n\nAVVERTENZA\n\nripetuta la manovra, se il problema\ndovesse persistere, rivolgersi alla Rete\nAssistenziale Fiat.\n\n28) Si consiglia, nel primo periodo d’uso,\novvero nei primi 1600 km, di non richiedere\nalla vettura le massime prestazioni (ad es.\neccessive accelerazioni, percorrenze\ntroppo prolungate ai regimi massimi,\nfrenate eccessivamente intense, ecc.).\n29) Con motore arrestato non lasciare il\ndispositivo di avviamento in posizione MAR\nper evitare che un inutile assorbimento di\ncorrente scarichi la batteria.\n30) Il “colpo d’acceleratore” prima di\narrestare il motore non serve a nulla,\nprovoca un consumo inutile di combustibile\ne, specialmente per motori con\nturbocompressore, è dannoso.\n31) L’accensione della spia\nin modo\nlampeggiante dopo l’avviamento oppure\ndurante un trascinamento prolungato\nsegnala un'anomalia al sistema di\npreriscaldamento candelette. Se il motore\nsi avvia, la vettura può essere regolarmente\nutilizzata, ma è necessario rivolgersi il più\npresto possibile alla Rete Assistenziale Fiat.\n\nPrima di avviare la vettura regolare il\nsedile, gli specchi retrovisori interni ed\nesterni ed allacciare correttamente la\ncintura di sicurezza.\nPer l'avviamento del motore non\npremere mai il pedale dell'acceleratore.\nAll'occorrenza, sul display possono\nessere visualizzati messaggi indicanti la\nprocedura per effettuare l'avviamento.\n\nATTENZIONE\n\n103) Non tentare l'avviamento del motore\nversando combustibile od altro liquido\ninfiammabile all'interno della presa d'aria\ndel corpo farfallato: questa operazione\npotrebbe provocare danni al motore e ad\neventuali persone che si trovino in\nprossimità di esso.\n104) È pericoloso far funzionare il motore in\nlocali chiusi. Il motore consuma ossigeno e\nscarica anidride carbonica, ossido di\ncarbonio ed altri gas tossici.\n105) Fin quando il motore non è avviato, il\nservofreno non è attivo, quindi è\nnecessario esercitare uno sforzo sul pedale\ndel freno di gran lunga superiore all'usuale.\n106) Evitare l’avviamento mediante spinta,\ntraino oppure sfruttando le discese. Queste\nmanovre potrebbero danneggiare la\nmarmitta catalitica.\n\nPROCEDURA\nAVVIAMENTO MOTORE\n\n103) 104) 105) 106)\n\n28) 29) 30) 31)\n\nProcedere come segue:\n\ninserire il freno di stazionamento e\nposizionare la leva del cambio in folle;\n\npremere a fondo il pedale della\nfrizione, senza premere l'acceleratore;\n\nsolo per versioni Diesel, portare il\ndispositivo di avviamento in posizione\nMAR, sul quadro strumenti si accende\nla spia\ned attendere lo\nspegnimento della spia;\n\nportare il dispositivo di avviamento in\nposizione AVV e rilasciarlo appena il\nmotore si è avviato;\n\nse il motore non si avvia entro 10\nsecondi, riportare il dispositivo di\n\n98",
+  "figures": [
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 100,
+      "fig_id": "tipo-p0100-f000",
+      "type": "figure",
+      "bbox": [
+        400.9830017089844,
+        18.186004638671875,
+        558.9949951171875,
+        44.136993408203125
+      ],
+      "caption": "AVVERTENZA\n28) Si consiglia, nel primo periodo d’uso,\novvero nei primi 1600 km, di non richiedere\nalla vettura le massime prestazioni (ad es.\neccessive accelerazioni, percorrenze\ntroppo prolungate ai regimi massimi,\nfrenate eccessivamente intense, ecc.).\n29) Con motore arrestato non lasciare il\ndispositivo di avviamento in posizione MAR\nper evitare che un inutile assorbimento di\ncorrente scarichi la batteria.\n30) Il “colpo d’acceleratore” prima di\narrestare il motore non serve a nulla,\nprovoca un consumo inutile di combustibile\ne, specialmente per motori con\nturbocompressore, è dannoso.\n31) L’accensione della spia\nin modo\nlampeggiante dopo l’avviamento oppure\ndurante un trascinamento prolungato\nsegnala un'anomalia al sistema di\npreriscaldamento candelette. Se il motore\nsi avvia, la vettura può essere regolarmente\nutilizzata, ma è necessario rivolgersi il più\npresto possibile alla Rete Assistenziale Fiat.\navviamento in posizione STOP ed\nattendere 10-15 secondi prima di\nripetere la manov",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0100-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 100,
+      "fig_id": "tipo-p0100-f001",
+      "type": "figure",
+      "bbox": [
+        232.7969970703125,
+        100.39901733398438,
+        390.8089904785156,
+        126.35000610351562
+      ],
+      "caption": "ATTENZIONE\n103) Non tentare l'avviamento del motore\nversando combustibile od altro liquido\ninfiammabile all'interno della presa d'aria\ndel corpo farfallato: questa operazione\npotrebbe provocare danni al motore e ad\neventuali persone che si trovino in\nprossimità di esso.\n104) È pericoloso far funzionare il motore in\nlocali chiusi. Il motore consuma ossigeno e\nscarica anidride carbonica, ossido di\ncarbonio ed altri gas tossici.\n105) Fin quando il motore non è avviato, il\nservofreno non è attivo, quindi è\nnecessario esercitare uno sforzo sul pedale\ndel freno di gran lunga superiore all'usuale.\n106) Evitare l’avviamento mediante spinta,\ntraino oppure sfruttando le discese. Queste\nmanovre potrebbero danneggiare la\nmarmitta catalitica.\n28) Si consiglia, nel primo periodo d’uso,\novvero nei primi 1600 km, di non richiedere\nalla vettura le massime prestazioni (ad es.\neccessive accelerazioni, percorrenze\ntroppo prolungate ai regimi massimi,\nfrenate eccessivamente intense, ecc.).\n29) Con motore a",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0100-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 100,
+      "fig_id": "tipo-p0100-f002",
+      "type": "figure",
+      "bbox": [
+        64.88800048828125,
+        48.96200942993164,
+        93.54400634765625,
+        61.00698471069336
+      ],
+      "caption": "Prima di avviare la vettura regolare il\nsedile, gli specchi retrovisori interni ed\nesterni ed allacciare correttamente la\ncintura di sicurezza.\nPer l'avviamento del motore non\npremere mai il pedale dell'acceleratore.\nAll'occorrenza, sul display possono\nessere visualizzati messaggi indicanti la\nprocedura per effettuare l'avviamento.\nAVVIAMENTO DEL\nMOTORE\nAVVIAMENTO E GUIDA",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0100-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 100,
+      "fig_id": "tipo-p0100-f003",
+      "type": "figure",
+      "bbox": [
+        92.81500244140625,
+        308.333984375,
+        113.61900329589844,
+        320.7349853515625
+      ],
+      "caption": "solo per versioni Diesel, portare il\ndispositivo di avviamento in posizione\nMAR, sul quadro strumenti si accende\nla spia\ned attendere lo\nspegnimento della spia;\nportare il dispositivo di avviamento in\nposizione AVV e rilasciarlo appena il\nmotore si è avviato;\npremere a fondo il pedale della\nfrizione, senza premere l'acceleratore;",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0100-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 100,
+      "fig_id": "tipo-p0100-f004",
+      "type": "figure",
+      "bbox": [
+        64.56400299072266,
+        191.2239990234375,
+        79.36500549316406,
+        205.67599487304688
+      ],
+      "caption": "103) 104) 105) 106)\nPROCEDURA\nAVVIAMENTO MOTORE\nProcedere come segue:",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0100-f004.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 100,
+      "fig_id": "tipo-p0100-f005",
+      "type": "figure",
+      "bbox": [
+        64.56400299072266,
+        205.20401000976562,
+        79.36500549316406,
+        219.656005859375
+      ],
+      "caption": "28) 29) 30) 31)\nProcedere come segue:\ninserire il freno di stazionamento e\nposizionare la leva del cambio in folle;",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0100-f005.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,69 @@
+{
+  "doc_id": "tipo",
+  "doc_title": "Fiat Tipo",
+  "brand": "Fiat",
+  "category": "Berlina",
+  "edition": "544bcfe621f44d90",
+  "page": 30,
+  "text": "CLIMATIZZAZIONE\n\nCONOSCENZA DELLA VETTURA\n\n2)\n\nCLIMATIZZATORE MANUALE\n\nComandi\n\n35\nP2000027-000-000\n\n28",
+  "figures": [
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 30,
+      "fig_id": "tipo-p0030-f000",
+      "type": "figure",
+      "bbox": [
+        83.28399658203125,
+        106.38398742675781,
+        540.9559936523438,
+        337.0159912109375
+      ],
+      "caption": "35\nP2000027-000-000\nComandi\nCLIMATIZZATORE MANUALE",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0030-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 30,
+      "fig_id": "tipo-p0030-f001",
+      "type": "figure",
+      "bbox": [
+        65.09200286865234,
+        34.851993560791016,
+        93.74800109863281,
+        46.89699935913086
+      ],
+      "caption": "CLIMATIZZAZIONE\n2)\nCONOSCENZA DELLA VETTURA",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0030-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 30,
+      "fig_id": "tipo-p0030-f002",
+      "type": "figure",
+      "bbox": [
+        64.56400299072266,
+        46.744014739990234,
+        79.36500549316406,
+        61.196014404296875
+      ],
+      "caption": "2)\nCLIMATIZZATORE MANUALE\nCONOSCENZA DELLA VETTURA",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0030-f002.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

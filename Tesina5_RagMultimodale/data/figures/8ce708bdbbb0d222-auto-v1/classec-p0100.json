@@ -1,0 +1,107 @@
+{
+  "doc_id": "classec",
+  "doc_title": "Mercedes Classe C",
+  "brand": "Mercedes",
+  "category": "Berlina",
+  "edition": "8ce708bdbbb0d222",
+  "page": 100,
+  "text": "Classe C Berlina - Istruzioni d'uso\n\nUno sguardo ai comandi\nPlancia (veicoli ibridi plug-in)\n\nPlancia (veicoli ibridi plug-in)\n\nVeicolo con guida a sinistra\n\nF206 0176 06",
+  "figures": [
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 100,
+      "fig_id": "classec-p0100-f000",
+      "type": "figure",
+      "bbox": [
+        57.1732292175293,
+        164.95362854003906,
+        523.1732177734375,
+        409.91363525390625
+      ],
+      "caption": "Veicolo con guida a sinistra\nPlancia (veicoli ibridi plug-in)",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0100-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 100,
+      "fig_id": "classec-p0100-f001",
+      "type": "figure",
+      "bbox": [
+        0.0,
+        0.0,
+        621.2269897460938,
+        66.8460922241211
+      ],
+      "caption": "Classe C Berlina - Istruzioni d'uso\nUno sguardo ai comandi\nPlancia (veicoli ibridi plug-in)\nPlancia (veicoli ibridi plug-in)",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0100-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 100,
+      "fig_id": "classec-p0100-f002",
+      "type": "figure",
+      "bbox": [
+        782.0,
+        18.0,
+        820.0,
+        56.0
+      ],
+      "caption": "",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0100-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 100,
+      "fig_id": "classec-p0100-f003",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        512.740478515625,
+        824.94580078125,
+        538.672119140625
+      ],
+      "caption": "",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0100-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 100,
+      "fig_id": "classec-p0100-f004",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        552.7401733398438,
+        824.94580078125,
+        578.6718139648438
+      ],
+      "caption": "",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0100-f004.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

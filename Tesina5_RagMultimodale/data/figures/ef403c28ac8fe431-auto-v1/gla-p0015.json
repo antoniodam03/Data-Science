@@ -1,0 +1,88 @@
+{
+  "doc_id": "gla",
+  "doc_title": "Mercedes GLA",
+  "brand": "Mercedes",
+  "category": "SUV",
+  "edition": "ef403c28ac8fe431",
+  "page": 15,
+  "text": "GLA - Istruzioni d'uso\n\nAvviamento rapido e suggerimenti\nAssistente per interni MBUX\n\nAssistente per interni MBUX\n\nUtilizzo dell'assistente per interni MBUX\n\nR\nCOMFORT\n\nL'assistente aumenta il comfort automatizzando le funzioni dell'abitacolo\ne supportando l'interazione naturale con il veicolo.\n\nSe il veicolo è dotato dell'assistente per interni MBUX, alcune funzioni del\nsistema multimediale possono essere utilizzate senza toccare alcun comando.\n\nR\nINFOTAINMENT\n\nL'assistente facilita il comando delle funzioni di Infotainment.\n\nL'assistente riconosce le interazioni del conducente e del passeggero anteriore.\n\nUn esempio è rappresentato dall'accensione o dallo spegnimento della luce di\nlettura.\n\nL'ASSISTENTE SUPPORTA LE FUNZIONALITÀ DI INFOTAINMENT E DEL VEI‐\nCOLO IN BASE A TRE LIVELLI DI INTERAZIONE:\n\nR\nINTELLIGENT\n\nL'assistente riconosce automaticamente gli occupanti e gli oggetti e\nattiva determinate funzioni.\n\nR\nREACTIVE\n\nL'assistente riconosce il linguaggio naturale del corpo degli occupanti ed\nesegue automaticamente le funzioni adeguandole in base ad un criterio\nsituazionale.\n\nEsecuzione del comando di azionamento della luce di lettura per il conducente e per il passeggero\nanteriore\n\nR\nCONTACTLESS\n\nL'occupante può richiedere attivamente una funzione con un gesto o con\nuna posa della mano.\n\n#\nPortare la mano sotto lo specchio retrovisore interno, quindi sollevarla o\nabbassarla.\n\nLa luce di lettura viene accesa o spenta.\n\nLE FUNZIONI DEL SISTEMA DI ASSISTENZA RIGUARDANO I SEGUENTI \nASPETTI:\n\nR\nSICUREZZA\n\nL'assistente supporta gli occupanti nell'utilizzo dei sistemi di ritenuta.\n\nF247 0112 06",
+  "figures": [
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 15,
+      "fig_id": "gla-p0015-f000",
+      "type": "figure",
+      "bbox": [
+        426.44390869140625,
+        298.0726623535156,
+        606.324951171875,
+        391.5726623535156
+      ],
+      "caption": "Esecuzione del comando di azionamento della luce di lettura per il conducente e per il passeggero\nanteriore\nUn esempio è rappresentato dall'accensione o dallo spegnimento della luce di\nlettura.\nL'assistente riconosce il linguaggio naturale del corpo degli occupanti ed\nesegue automaticamente le funzioni adeguandole in base ad un criterio\nsituazionale.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0015-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 15,
+      "fig_id": "gla-p0015-f001",
+      "type": "figure",
+      "bbox": [
+        782.0,
+        18.0,
+        820.0,
+        56.0
+      ],
+      "caption": "",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0015-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 15,
+      "fig_id": "gla-p0015-f002",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        512.740478515625,
+        824.94580078125,
+        538.672119140625
+      ],
+      "caption": "#\nPortare la mano sotto lo specchio retrovisore interno, quindi sollevarla o\nabbassarla.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0015-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 15,
+      "fig_id": "gla-p0015-f003",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        552.7401733398438,
+        824.94580078125,
+        578.6718139648438
+      ],
+      "caption": "",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0015-f003.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

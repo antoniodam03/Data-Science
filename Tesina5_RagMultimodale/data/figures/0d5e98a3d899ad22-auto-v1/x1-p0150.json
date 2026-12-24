@@ -1,0 +1,69 @@
+{
+  "doc_id": "x1",
+  "doc_title": "BMW X1",
+  "brand": "BMW",
+  "category": "SUV",
+  "edition": "0d5e98a3d899ad22",
+  "page": 150,
+  "text": "Azionamento\nMarcia\n\nCambio automatico sportivo: Launch Control\n\nOperazione di innesto del cambio\n\nPrincipio\n\nIn condizioni ambientali secche, la funzione\nLaunch Control consente un'accelerazione ottimizzata su una carreggiata non sdrucciolevole.\n\nAspetti generali\n\n▷\nPer il passaggio a marcia superiore, tirare\nla levetta di comando destra.\n\nL'utilizzo del Launch Control provoca un'usura\nprematura dei componenti, infatti questa funzione rappresenta per la vettura una sollecitazione molto intensa.\n\n▷\nPer lo scalo di marcia, tirare la levetta di\ncomando sinistra.\n\nNella strumentazione combinata viene visualizzata brevemente la marcia selezionata, poi\ndi nuovo quella corrente.\n\nA seconda dell'equipaggiamento, alla partenza\ncon Launch Control viene messa a disposizione una maggiore potenza di trazione.\n\nPer partire utilizzando la funzione Launch Control, non girare il volante.\n\nModalità ampliata\n\nNon utilizzare la funzione Launch Control durante il rodaggio.\n\nAspetti generali\n\nA seconda dell'equipaggiamento, il cambio automatico offre una modalità ampliata con commutazione di marcia adattata.\n\nUlteriori informazioni:\n\nIndicazioni per il rodaggio, vedi pagina 350.\n\n▷\nSi evita lo scalo automatico alla marcia più\nbassa possibile.\n\nRequisito per il funzionamento\n\nQuando il motore è a temperatura di esercizio\nil Launch Control è disponibile. Il motore è a\ntemperatura di esercizio dopo un viaggio ininterrotto di almeno 10 km.\n\nCon l’azionamento manuale in caso di kickdown il cambio automatico non passa alla\nmarcia più bassa possibile.\n\n▷\nNell’azionamento manuale viene impedito\nil passaggio automatico a marcia superiore.\n\nPartenza con Launch Control\n\nIn modalità manuale, il cambio automatico\nnon passa automaticamente alla marcia\nsuperiore al raggiungimento del limite del\nnumero di giri.\n\nPer partire con il Launch Control, procedere\ncome segue:\n\n1. Azionare la predisposizione alla marcia.\n\n2. Inserire la posizione di marcia per la marcia\navanti.\n\nAttivazione della modalità ampliata\n\nLa modalità ampliata è attiva per es. nelle seguenti situazioni:\n\n3.\n  Nella consolle centrale premere il\ntasto per My Modes.\n\n▷\nIl cambio è in azionamento manuale.\n\n▷\n« SPORT PLUS »: l'impostazione alla voce\nTrazione in Sport Mode di My Modes.\n\n150\nOnline Edition for Part no. 01405B9DCA5 - VI/26",
+  "figures": [
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 150,
+      "fig_id": "x1-p0150-f000",
+      "type": "figure",
+      "bbox": [
+        12.173230171203613,
+        63.204322814941406,
+        197.6132354736328,
+        163.684326171875
+      ],
+      "caption": "▷\nPer il passaggio a marcia superiore, tirare\nla levetta di comando destra.\nOperazione di innesto del cambio\nPrincipio",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0150-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 150,
+      "fig_id": "x1-p0150-f001",
+      "type": "figure",
+      "bbox": [
+        220.5196990966797,
+        500.3719482421875,
+        248.5196990966797,
+        528.3719482421875
+      ],
+      "caption": "3.\n  Nella consolle centrale premere il\ntasto per My Modes.\n2. Inserire la posizione di marcia per la marcia\navanti.\n1. Azionare la predisposizione alla marcia.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0150-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 150,
+      "fig_id": "x1-p0150-f002",
+      "type": "figure",
+      "bbox": [
+        15.833532333374023,
+        10.314432144165039,
+        29.34623146057129,
+        25.618431091308594
+      ],
+      "caption": "Azionamento\nMarcia\nOperazione di innesto del cambio",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0150-f002.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

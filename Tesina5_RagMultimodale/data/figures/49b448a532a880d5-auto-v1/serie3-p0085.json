@@ -1,0 +1,107 @@
+{
+  "doc_id": "serie3",
+  "doc_title": "BMW Serie 3",
+  "brand": "BMW",
+  "category": "Berlina",
+  "edition": "49b448a532a880d5",
+  "page": 85,
+  "text": "Apertura e chiusura\nAzionamento\n\nKey Card\n\n1.\nAprire la copertura del vano per lo smartphone.\n\n2. Collocare la Key Card al centro del vano per\nlo smartphone.\n\nAspetti generali\n\nLa disponibilità della Key Card dipende dall'equipaggiamento e dalla versione nazionale.\n\n3. Seguire le indicazioni sul control display.\n\nDisattivare o portare con sé la Key Card\nquando si esce dalla vettura, perché con la\nKey Card attivata è possibile avviare la vettura.\nPortare sempre con sé la chiave del veicolo a\nun appuntamento per il service.\n\nDisattivazione della Key Card\n\n1.\n  Menu App\n\n2. « Vettura »\n\n3. « Chiavi »\n\n4. « Digital Key »\n\nAvvertenza di sicurezza\n\n5. Selezionare la voce Key Card.\n\n6. « Disattiva Key Card »\n\nAVVISO\n\nUna Key Card disattivata rimane presente nell'elenco delle chiavi digitali registrate.\n\nSe si inseriscono contemporaneamente la\nKey Card e un dispositivo mobile nel vano\nper la carica wireless, la Key Card può danneggiarsi. Sussiste il pericolo di danni materiali. Non inserire contemporaneamente la\nKey Card con un dispositivo mobile nel vano\nper la carica wireless.\n\nSe sono state utilizzate una chiave digitale\no una chiave della vettura e contemporaneamente è stata rilevata una Key Card attivata,\nsul control display viene visualizzato un messaggio aggiuntivo per la disattivazione della\nKey Card.\n\nBloccaggio e sbloccaggio della vettura\n\nAttivazione/disattivazione della Key\nCard nel veicolo\n\nLa vettura può essere sbloccata e bloccata con\nla Key Card attivata.\n\nRequisito per il funzionamento\n\nUlteriori informazioni:\n\nPer attivare e disattivare la Key Card è necessario che una chiave della vettura si trovi all'interno del veicolo.\n\nAccesso all'abitacolo, vedi pagina 86.\n\nAttivazione della predisposizione\nalla marcia con la Key Card\n\nAttivazione della Key Card\n\n85\nOnline Edition for Part no. 01405B73896 - VI/25",
+  "figures": [
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 85,
+      "fig_id": "serie3-p0085-f000",
+      "type": "figure",
+      "bbox": [
+        26.346460342407227,
+        199.62203979492188,
+        211.7637939453125,
+        314.62921142578125
+      ],
+      "caption": "AVVISO\nSe si inseriscono contemporaneamente la\nKey Card e un dispositivo mobile nel vano\nper la carica wireless, la Key Card può danneggiarsi. Sussiste il pericolo di danni materiali. Non inserire contemporaneamente la\nKey Card con un dispositivo mobile nel vano\nper la carica wireless.\nAvvertenza di sicurezza",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0085-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 85,
+      "fig_id": "serie3-p0085-f001",
+      "type": "figure",
+      "bbox": [
+        26.346460342407227,
+        436.4791564941406,
+        211.78646850585938,
+        536.9591674804688
+      ],
+      "caption": "Attivazione della Key Card\nPer attivare e disattivare la Key Card è necessario che una chiave della vettura si trovi all'interno del veicolo.\n85\nOnline Edition for Part no. 01405B73896 - VI/25",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0085-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 85,
+      "fig_id": "serie3-p0085-f002",
+      "type": "figure",
+      "bbox": [
+        221.93702697753906,
+        442.2043151855469,
+        407.37701416015625,
+        542.684326171875
+      ],
+      "caption": "Attivazione della predisposizione\nalla marcia con la Key Card\n85\nOnline Edition for Part no. 01405B73896 - VI/25\nAccesso all'abitacolo, vedi pagina 86.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0085-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 85,
+      "fig_id": "serie3-p0085-f003",
+      "type": "figure",
+      "bbox": [
+        389.5067138671875,
+        10.314462661743164,
+        403.0194091796875,
+        25.61846160888672
+      ],
+      "caption": "Apertura e chiusura\nAzionamento\n1.\nAprire la copertura del vano per lo smartphone.\n2. Collocare la Key Card al centro del vano per\nlo smartphone.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0085-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 85,
+      "fig_id": "serie3-p0085-f004",
+      "type": "figure",
+      "bbox": [
+        234.69293212890625,
+        134.71376037597656,
+        247.3329315185547,
+        147.11375427246094
+      ],
+      "caption": "1.\n  Menu App\n2. « Vettura »\nDisattivazione della Key Card",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0085-f004.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

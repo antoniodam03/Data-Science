@@ -1,0 +1,50 @@
+{
+  "doc_id": "x1",
+  "doc_title": "BMW X1",
+  "brand": "BMW",
+  "category": "SUV",
+  "edition": "0d5e98a3d899ad22",
+  "page": 100,
+  "text": "Azionamento\nApertura e chiusura\n\nA tal fine deve essere attivo un contratto BMW\nConnectedDrive e la My BMW App deve essere installata su uno smartphone.\n\nMuovendo un'altra volta il piede viene fermata\nla manovra di chiusura. Con il movimento successivo del piede il bagagliaio viene nuovamente aperto.\n\nIrregolarità di funzionamento\n\nLimiti del sistema\n\nIl riconoscimento del movimento del piede\npuò essere limitato nelle seguenti situazioni\nesterne:\n\nAVVERTENZA\n\nIn caso di intervento manuale sul cofano posteriore bloccato, esso si può aprire in maniera inaspettata. Sussiste il pericolo d'infortunio e il pericolo di danni materiali. Non\nazionare manualmente il cofano posteriore\nbloccato. Far controllare dal Centro Assistenza autorizzato, da un altro Centro Assistenza qualificato o da un'officina specializzata.\n\n▷\nGhiaccio, neve o fanghiglia di neve nella\nparte posteriore della vettura.\n\n▷\nSporcizia o sale cosparso sulle strade innevate nella parte posteriore della vettura.\n\n▷\nCoperture nell'area del sensore.\n\nCon il gancio traino estratto il riconoscimento\ndel movimento del piede può essere limitato.\n\nUn movimento nell'area dei sensori può causare l'apertura accidentale del bagagliaio,\nper es. lo scolo dell'acqua durante la pulizia\ndel veicolo, una forte pioggia o spazzole in\nmovimento in un autolavaggio. Per evitare in\ntali casi un'apertura accidentale del bagagliaio,\nconservare la chiave della vettura a una distanza sufficiente dalla parte posteriore della\nvettura.\n\nIn caso di difetto elettrico del portellone posteriore, azionare manualmente il portellone posteriore sbloccato, lentamente e senza movimenti bruschi.\n\nPer chiudere del tutto il portellone posteriore\nbasta premere leggermente. La chiusura è automatica.\n\nTasti per la chiusura centralizzata\n\nIrregolarità di funzionamento\n\nIl riconoscimento della chiave o della chiave\ndigitale da parte del veicolo può essere disturbato da oggetti o dispositivi elettronici posti\ntra la chiave e il veicolo. Non trasportare la\nchiave della vettura insieme a oggetti metallici\no dispositivi elettronici. Per es.,non trasportare\nla chiave della vettura con uno smartphone.\nPer un migliore riconoscimento della chiave digitale, portare quest’ultima davanti al corpo.\n\nPrincipio\n\nCon i tasti per la chiusura centralizzata nell'abitacolo è possibile bloccare e sbloccare il veicolo dall'interno.\n\nAlla partenza, la vettura si blocca automaticamente.\n\nIn caso di grave incidente la vettura si sblocca\nautomaticamente. L'impianto lampeggio di\nemergenza e le luci abitacolo si accendono.\n\nCon la My BMW App\n\nI Remote Services della My BMW App offrono\ntra l'altro la possibilità di aprire e chiudere il\nbagagliaio e di arrestare il movimento del portellone posteriore.\n\n100\nOnline Edition for Part no. 01405B9DCA5 - VI/26",
+  "figures": [
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 100,
+      "fig_id": "x1-p0100-f000",
+      "type": "figure",
+      "bbox": [
+        207.7637939453125,
+        106.85432434082031,
+        393.1811218261719,
+        243.84024047851562
+      ],
+      "caption": "AVVERTENZA\nIn caso di intervento manuale sul cofano posteriore bloccato, esso si può aprire in maniera inaspettata. Sussiste il pericolo d'infortunio e il pericolo di danni materiali. Non\nazionare manualmente il cofano posteriore\nbloccato. Far controllare dal Centro Assistenza autorizzato, da un altro Centro Assistenza qualificato o da un'officina specializzata.\nIn caso di difetto elettrico del portellone posteriore, azionare manualmente il portellone posteriore sbloccato, lentamente e senza movimenti bruschi.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0100-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 100,
+      "fig_id": "x1-p0100-f001",
+      "type": "figure",
+      "bbox": [
+        15.833532333374023,
+        10.314477920532227,
+        29.34623146057129,
+        25.61847686767578
+      ],
+      "caption": "Azionamento\nApertura e chiusura\nMuovendo un'altra volta il piede viene fermata\nla manovra di chiusura. Con il movimento successivo del piede il bagagliaio viene nuovamente aperto.\nLimiti del sistema",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0100-f001.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

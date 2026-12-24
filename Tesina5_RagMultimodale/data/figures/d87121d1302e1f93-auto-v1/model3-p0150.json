@@ -1,0 +1,69 @@
+{
+  "doc_id": "model3",
+  "doc_title": "Tesla Model 3",
+  "brand": "Tesla",
+  "category": "Berlina",
+  "edition": "d87121d1302e1f93",
+  "page": 150,
+  "text": "Controllo dei semafori e degli stop\n\nTipo di incrocio\nRisposta prevista del veicolo\n\nCartello e segnaletica stradale di stop\n\nSegnaletica stradale\n\nAVVERTENZA: In corrispondenza di un attraversamento pedonale, Model 3 potrebbe rallentare o arrestarsi, a seconda \nche l'attraversamento sia controllato da semaforo e che le telecamere rilevino la presenza di pedoni, ciclisti ecc. sulle \nstrisce. Prestare particolare attenzione in corrispondenza degli attraversamenti pedonali e tenersi sempre pronti a \nriprendere il controllo del veicolo. La mancata osservanza di queste precauzioni può causare lesioni, anche letali.\n\nLimitazioni\n\nA seconda delle svariate circostanze e condizioni ambientali, il Controllo dei semafori e degli stop potrebbe arrestare o non \narrestare il veicolo in corrispondenza di:\n\n• Passaggi a livello.\n\n• Zone interdette al traffico.\n\n• Caselli di strade a pedaggio.\n\n• Rotonde.\n\n• Attraversamenti pedonali.\n\n• Cartelli di dare precedenza o semafori e stop temporanei (come nel caso delle aree di cantiere).\n\n• Semafori per inversione a U, attraversamenti ciclabili o pedonali, semafori per corsie ecc.\n\nInoltre, è molto probabile che il Controllo dei semafori e degli stop non funzioni come previsto, possa disinserirsi o non \nfunzionare, quando si verificano una o più delle condizioni seguenti:\n\n• Guida attraverso una serie di incroci consecutivi molto ravvicinati controllati da semaforo.\n\n• La visibilità è scarsa (forte pioggia, neve, nebbia e così via) oppure le condizioni atmosferiche interferiscono con il \nfunzionamento delle telecamere o dei sensori.\n\n• Una luce intensa (come la luce solare diretta) interferisce con la visuale delle telecamere.\n\n• Una telecamera è ostruita, coperta, danneggiata o non correttamente tarata.\n\n148\nMODEL 3 Manuale d'uso",
+  "figures": [
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 150,
+      "fig_id": "model3-p0150-f000",
+      "type": "figure",
+      "bbox": [
+        34.0,
+        59.5,
+        560.0,
+        395.63031005859375
+      ],
+      "caption": "Tipo di incrocio\nRisposta prevista del veicolo\nCartello e segnaletica stradale di stop\nSegnaletica stradale",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0150-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 150,
+      "fig_id": "model3-p0150-f001",
+      "type": "figure",
+      "bbox": [
+        38.5,
+        26.80000114440918,
+        64.0999984741211,
+        52.400001525878906
+      ],
+      "caption": "Controllo dei semafori e degli stop\nTipo di incrocio\nRisposta prevista del veicolo",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0150-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 150,
+      "fig_id": "model3-p0150-f002",
+      "type": "figure",
+      "bbox": [
+        34.0,
+        396.63031005859375,
+        56.0,
+        414.13031005859375
+      ],
+      "caption": "AVVERTENZA: In corrispondenza di un attraversamento pedonale, Model 3 potrebbe rallentare o arrestarsi, a seconda \nche l'attraversamento sia controllato da semaforo e che le telecamere rilevino la presenza di pedoni, ciclisti ecc. sulle \nstrisce. Prestare particolare attenzione in corrispondenza degli attraversamenti pedonali e tenersi sempre pronti a \nriprendere il controllo del veicolo. La mancata osservanza di queste precauzioni può causare lesioni, anche letali.\nLimitazioni\nSegnaletica stradale",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0150-f002.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

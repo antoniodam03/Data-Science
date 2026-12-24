@@ -1,0 +1,107 @@
+{
+  "doc_id": "gla",
+  "doc_title": "Mercedes GLA",
+  "brand": "Mercedes",
+  "category": "SUV",
+  "edition": "ef403c28ac8fe431",
+  "page": 85,
+  "text": "GLA - Istruzioni d'uso\n\nUno sguardo ai comandi\nPlancia\n\nJý Attivazione/disattivazione del\n\n1Paddle del cambio al volante\n\nBScomparto portaoggetti\n\nriscaldamento del volante\n\n2Devioguida\n\nCPortabevande\n\nKGruppo di comandi:\n\nDc Sistema di assistenza al par‐\n\n3Display del conducente\n\nDisplay del conducente\n\ncheggio attivo\n\n4Leva del cambio DIRECT SELECT\n\nTEMPOMAT/limitatore di velocità\nvariabile\n\nEVano portaoggetti\n\n5ü Tasto start/stop\n\nFTasto DYNAMIC SELECT\n\nI Sistema di assistenza attivo\nalla regolazione della distanza\nDISTRONIC\n\nè Funzione ECO start/stop\n\n8 Attivazione/disattivazione\ndell'elemento di regolazione del\nvolume e dell'audio\n\nG\n\n6Display centrale\n\nLPresa di diagnosi\n\n7Sistemi di climatizzazione\n\nÜ Attivazione/disattivazione del\nsistema multimediale MBUX\n\nMApertura del cofano del motore\n\n8£ Impianto lampeggiatori di\nemergenza\n\nN! Freno di stazionamento elet‐\n\nHGruppo di comandi sistema multi‐\n\nmediale MBUX\n\ntrico\n\n9Spie di controllo PASSENGER AIR\nBAG\n\nIRegolazione del volante\n\nOInterruttore delle luci\n\nACassetto portaoggetti\n\nF247 0112 06",
+  "figures": [
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 85,
+      "fig_id": "gla-p0085-f000",
+      "type": "table",
+      "bbox": [
+        59.28221130371094,
+        97.12384796142578,
+        744.3031616210938,
+        441.4869384765625
+      ],
+      "caption": "Jý Attivazione/disattivazione del\n1Paddle del cambio al volante\nBScomparto portaoggetti",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0085-f000.png",
+      "table": "|1Paddle del cambio al volante|Col2|BScomparto portaoggetti|Col4|ý Attivazione/disattivazione del<br>J<br>riscaldamento del volante|\n|---|---|---|---|---|\n||||||\n|2Devioguida||CPortabevande||KGruppo di comandi:|\n||||||\n|3Display del conducente||Dc Sistema di assistenza al par‐<br>cheggio attivo||Display del conducente|\n|4Leva del cambio DIRECT SELECT||EVano portaoggetti||TEMPOMAT/limitatore di velocità|\n|||||variabile|\n|5ü Tasto start/stop||FTasto DYNAMIC SELECT||I Sistema di assistenza attivo|\n|è Funzione ECO start/stop<br>6Display centrale||G<br>8 Attivazione/disattivazione<br>dell'elemento di regolazione del<br>volume e dell'audio||alla regolazione della distanza<br>DISTRONIC<br>LPresa di diagnosi|\n|7Sistemi di climatizzazione<br>8£ Impianto lampeggiatori di<br>emergenza<br>9Spie di controllo PASSENGER AIR<br>BAG||Ü Attivazione/disattivazione del<br>sistema multimediale MBUX<br>HGruppo di comandi sistema multi‐<br>mediale MBUX<br>IRegolazione del volante||MApertura del cofano del motore<br>N`!` Freno di stazionamento elet‐<br>trico<br>OInterruttore delle luci|\n||||||\n|ACassetto portaoggetti|||||\n\n"
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 85,
+      "fig_id": "gla-p0085-f001",
+      "type": "figure",
+      "bbox": [
+        0.0,
+        0.0,
+        621.2269287109375,
+        66.8460922241211
+      ],
+      "caption": "GLA - Istruzioni d'uso\nUno sguardo ai comandi\nPlancia\nJý Attivazione/disattivazione del",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0085-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 85,
+      "fig_id": "gla-p0085-f002",
+      "type": "figure",
+      "bbox": [
+        782.0,
+        18.0,
+        820.0,
+        56.0
+      ],
+      "caption": "Jý Attivazione/disattivazione del",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0085-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 85,
+      "fig_id": "gla-p0085-f003",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        512.740478515625,
+        824.94580078125,
+        538.672119140625
+      ],
+      "caption": "",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0085-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 85,
+      "fig_id": "gla-p0085-f004",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        552.7401733398438,
+        824.94580078125,
+        578.6718139648438
+      ],
+      "caption": "",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0085-f004.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

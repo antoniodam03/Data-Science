@@ -1,0 +1,31 @@
+{
+  "doc_id": "a4",
+  "doc_title": "Audi A4",
+  "brand": "Audi",
+  "category": "Berlina",
+  "edition": "b962902274b5c43a",
+  "page": 150,
+  "text": "Traino di un rimorchio\n\nIlluminazione esterna\n\nIl carico statico verticale consentito è riportato\nnei documenti della vettura ovvero a ð \npag. 352.\n\nOsservare le norme di legge vigenti nel paese in\ncui ci si trova in merito ai dispositivi di illuminazione del rimorchio. Se necessario rivolgersi ad\nun’officina specializzata per ulteriori informazioni.\n\nDistribuzione del peso\n\nUn carico inadatto e ripartito male potrebbe avere ripercussioni negative sul comportamento su\nstrada. Il carico dovrebbe essere disposto possibilmente seguendo questi criteri:\n\nPrima della partenza con rimorchio al traino controllare che tutte le luci del rimorchio funzionino\ncorrettamente.\n\n– Utilizzare preferibilmente il bagagliaio per il\n\ntrasporto di oggetti. Distribuire il carico sempre\nin modo che, possibilmente, il peso maggiore si\ntrovi sulla vettura e quello minore sul rimorchio.\n\nLa regolazione della profondità dei fari ne adatta\nautomaticamente la profondità del fascio luminoso.\n\n– Disporre il carico nel rimorchio in modo che gli\n\nQuando la spia  lampeggia, è segno che gli indicatori di direzione del rimorchio sono in funzione. Qualora la vettura abbia un rimorchio al traino, un’eventuale anomalia di funzionamento di\nun indicatore di direzione non viene segnalata da\nun lampeggio della spia a velocità doppia.\n\noggetti più pesanti si trovino il più vicino possibile all’asse.\n\n– Assicurare gli oggetti trasportati in modo che\n\nnon scivolino.\n\n– Sfruttare al massimo il carico statico verticale\n\nconsentito.\n\nSpecchi retrovisori esterni\n\nVelocità\n\nAccertarsi che si possa osservare anche la zona\ndietro il rimorchio con gli specchi retrovisori\nesterni. Se necessario utilizzare specchi retrovisori esterni aggiuntivi. Posizionare gli specchi retrovisori esterni aggiuntivi in modo tale da garantire\nuna buona visuale posteriore. Osservare le norme\ndi legge vigenti nel paese in cui ci si trova in merito all'applicazione di specchi retrovisori esterni\naggiuntivi.\n\nNon superare la velocità di 80 km/h quando si\nviaggia con un rimorchio al traino. Se il rimorchio\nè equipaggiato con la funzione di stabilizzazione,\nnon si possono superare i 100 km/h. Inoltre devono essere rispettate le norme vigenti nel paese\nin cui ci si trova.\n\nAumentando la velocità diminuisce la stabilità. In\ncondizioni stradali e atmosferiche sfavorevoli è\nquindi opportuno viaggiare a una velocità inferiore a quella massima consentita per legge. Quanto\ndetto vale soprattutto per i tratti di strada in discesa.\n\nSistema di raffreddamento del motore\n\nLa marcia con rimorchio al traino comporta una\nmaggiore sollecitazione del motore e del sistema\ndi raffreddamento. Assicurarsi che nel sistema di\nraffreddamento vi sia liquido di raffreddamento a\nsufficienza.\n\nPendenza\n\nQuando si accede ad una tratto in discesa è possibile che le vetture trainanti un rimorchio tendano\nad oscillare prima che in tratti pianeggianti. Ridurre la velocità già ai primi lievi accenni di oscillazione. Non tentare assolutamente di “stirare” il\ntraino accelerando.\n\nTemperatura del liquido di raffreddamento\n\nSoprattutto se la temperatura esterna è alta e si\npercorrono lunghe salite, tenere sotto controllo\nl’indicatore della temperatura del liquido di raffreddamento ð \npag. 21. Inserire per tempo un\nrapporto superiore.\n\nPrima di affrontare una discesa, scalare di marcia\nin modo che il motore agisca da freno ð .\n\nPneumatici\n\nGonfiare i pneumatici della vettura fino a raggiungere il valore corrispondente a “pieno carico” \n\n148",
+  "figures": [
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 150,
+      "fig_id": "a4-p0150-f000",
+      "type": "figure",
+      "bbox": [
+        262.75970458984375,
+        180.54385375976562,
+        277.52935791015625,
+        194.42868041992188
+      ],
+      "caption": "Quando la spia  lampeggia, è segno che gli indicatori di direzione del rimorchio sono in funzione. Qualora la vettura abbia un rimorchio al traino, un’eventuale anomalia di funzionamento di\nun indicatore di direzione non viene segnalata da\nun lampeggio della spia a velocità doppia.\nLa regolazione della profondità dei fari ne adatta\nautomaticamente la profondità del fascio luminoso.\nPrima della partenza con rimorchio al traino controllare che tutte le luci del rimorchio funzionino\ncorrettamente.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0150-f000.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

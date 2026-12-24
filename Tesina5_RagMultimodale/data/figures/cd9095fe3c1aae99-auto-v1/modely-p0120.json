@@ -1,0 +1,164 @@
+{
+  "doc_id": "modely",
+  "doc_title": "Tesla Model Y",
+  "brand": "Tesla",
+  "category": "SUV",
+  "edition": "cd9095fe3c1aae99",
+  "page": 120,
+  "text": "Traino e accessori\n\nAVVERTENZA: Non tentare mai di collegare i freni del \nrimorchio al sistema frenante del veicolo. In tal modo \nsi potrebbero causare danni al veicolo, al rimorchio e al \nsistema frenante, con conseguenti lesioni gravi.\n\n• Il Preavviso collisione laterale è attivo ma le sterzate \nautomatiche sono disattivate.\n\n• La forza frenante fornita dalla Frenata Automatica \nd'Emergenza (vedere Sistema di Prevenzione delle \nCollisioni a pagina 168) potrebbe essere limitata.\n\nModalità rimorchio\n\nAVVERTENZA: Non fare affidamento sul rilevamento \ne sull'innesto automatico della Modalità Rimorchio da \nparte della Model Y. Prima di trainare un rimorchio \nassicurarsi sempre che la Modalità rimorchio sia \ninserita.\n\nLa modalità rimorchio deve essere sempre attiva durante il \ntraino di un rimorchio. Quando si attacca un collegamento \nelettrico di un rimorchio con la marcia di stazionamento \ninserita, la Model Y innesta automaticamente la modalità \nrimorchio. Quando si stacca il collegamento elettrico di \nun rimorchio, la modalità rimorchio viene disinnestata \nautomaticamente. Per inserire o disinserire manualmente la \nmodalità rimorchio, toccare Comandi > Dinamica > Modalità \nrimorchio sul touchscreen. Sul touchscreen viene visualizzato \nuno dei seguenti indicatori:\n\nAVVERTENZA: in nessuna circostanza uscire dalla \nmodalità rimorchio durante il traino di un rimorchio. La \nmancata osservanza di questa precauzione potrebbe \ncausare lesioni gravi.\n\nParcheggio con un rimorchio\n\nLa modalità rimorchio è attiva.\n\nPossibilmente, evitare di parcheggiare in pendenza. Tuttavia, \nnel caso in cui fosse assolutamente necessario parcheggiare \nin pendenza, posizionare dei cunei sotto le ruote del \nrimorchio. Valutare la possibilità di farsi aiutare da \nuna seconda persona per lo svolgimento delle seguenti \noperazioni:\n\nModel Y rileva un collegamento per le luci \ndel rimorchio, ma la Modalità rimorchio è \ndisabilitata. È probabile che sia stato collegato \nun accessorio di trasporto.\n\n• Una persona tiene abbassato il pedale del freno.\n\n• Chiedere a una seconda persona di posizionare dei cunei \nsotto le ruote che si trovano sul lato in pendenza.\n\nModel Y rileva un collegamento elettrico \ndifettoso per le luci del rimorchio. Alcune, \no tutte, le luci del rimorchio potrebbero \nnon funzionare. Accostare non appena \nle condizioni di sicurezza lo consentono \ne ispezionare le luci del rimorchio per \nindividuare eventuali cablaggi o collegamenti \ndifettosi. Se i problemi non vengono \nrisolti e l'icona rossa è ancora visualizzata, \ndisattivare e riattivare la Modalità rimorchio. \nAl termine del traino e dopo aver scollegato il \nconnettore elettrico del rimorchio, disattivare \nmanualmente la modalità rimorchio per far \nspegnere l'icona rossa.\n\n• Dopo aver sistemato i cunei, rilasciare il pedale del freno, \naccertandosi che i cunei stiano sostenendo il peso del \nveicolo e del rimorchio.\n\nNOTA: Durante il controllo dei cunei, assicurarsi che non \nsia inserita la funzione Stazionamento veicolo (vedere \nStazionamento veicolo a pagina 104). Se la funzione \nStazionamento veicolo sta frenando la Model Y, la \nrelativa spia sul touchscreen è accesa. Per disinnestare \nla funzione Stazionamento veicolo, premere e rilasciare il \npedale del freno.\n\n• Portare il veicolo nella posizione di stazionamento.\n\nAVVERTENZA: qualora fosse necessario parcheggiare \nsu una pendenza, accertarsi sempre che tutte le ruote \ndel rimorchio siano ben bloccate con i cunei. La \nmancata osservanza di queste precauzioni può causare \nseri danni o lesioni gravi.\n\nSe la Model Y è in modalità rimorchio o rileva un \ncollegamento per le luci del rimorchio e individua un \nguasto elettrico agli indicatori di direzione del rimorchio, gli \nindicatori di direzione del lato interessato lampeggeranno più \nrapidamente del normale. Al termine del traino e dopo aver \nscollegato il connettore elettrico del rimorchio, gli indicatori \ndi direzione lampeggeranno più rapidamente del normale e \nsul display del quadro strumenti verrà visualizzata la spia \nrossa del rimorchio fino alla disattivazione manuale della \nmodalità rimorchio.\n\nAttenuazione delle oscillazioni del \nrimorchio\n\nQuando viene rilevata un'oscillazione del rimorchio, il sistema \ndi controllo della stabilità tenta di applicare una frenata \ndi intensità adeguata per ridurre al minimo l'oscillazione. \nSul touchscreen viene visualizzato brevemente l'indicatore \ndel sistema di controllo della trazione. Premendo il pedale \ndel freno mentre il sistema sta attivamente frenando per \nattenuare l'oscillazione del rimorchio la frenata automatica \nnon viene annullata.\n\nAlcune funzioni Assisted Driving, oltre alla funzionalità dei \nsensori di parcheggio posteriori, potrebbero non essere \ndisponibili quando è abilitata la Modalità rimorchio. Inoltre, \nle funzioni seguenti operano in modo diverso:\n\n• Cruise Control adattativo al traffico aumenta la distanza \ndal veicolo antistante.\n\n118\nMODEL Y Manuale d'uso",
+  "figures": [
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 120,
+      "fig_id": "modely-p0120-f000",
+      "type": "figure",
+      "bbox": [
+        34.0,
+        264.32000732421875,
+        90.5,
+        320.82000732421875
+      ],
+      "caption": "La modalità rimorchio è attiva.\nLa modalità rimorchio deve essere sempre attiva durante il \ntraino di un rimorchio. Quando si attacca un collegamento \nelettrico di un rimorchio con la marcia di stazionamento \ninserita, la Model Y innesta automaticamente la modalità \nrimorchio. Quando si stacca il collegamento elettrico di \nun rimorchio, la modalità rimorchio viene disinnestata \nautomaticamente. Per inserire o disinserire manualmente la \nmodalità rimorchio, toccare Comandi > Dinamica > Modalità \nrimorchio sul touchscreen. Sul touchscreen viene visualizzato \nuno dei seguenti indicatori:\nModel Y rileva un collegamento per le luci \ndel rimorchio, ma la Modalità rimorchio è \ndisabilitata. È probabile che sia stato collegato \nun accessorio di trasporto.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0120-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 120,
+      "fig_id": "modely-p0120-f001",
+      "type": "figure",
+      "bbox": [
+        34.0,
+        325.7751770019531,
+        90.5,
+        382.2751770019531
+      ],
+      "caption": "Model Y rileva un collegamento per le luci \ndel rimorchio, ma la Modalità rimorchio è \ndisabilitata. È probabile che sia stato collegato \nun accessorio di trasporto.\nModel Y rileva un collegamento elettrico \ndifettoso per le luci del rimorchio. Alcune, \no tutte, le luci del rimorchio potrebbero \nnon funzionare. Accostare non appena \nle condizioni di sicurezza lo consentono \ne ispezionare le luci del rimorchio per \nindividuare eventuali cablaggi o collegamenti \ndifettosi. Se i problemi non vengono \nrisolti e l'icona rossa è ancora visualizzata, \ndisattivare e riattivare la Modalità rimorchio. \nAl termine del traino e dopo aver scollegato il \nconnettore elettrico del rimorchio, disattivare \nmanualmente la modalità rimorchio per far \nspegnere l'icona rossa.\nLa modalità rimorchio deve essere sempre attiva durante il \ntraino di un rimorchio. Quando si attacca un collegamento \nelettrico di un rimorchio con la marcia di stazionamento \ninserita, la Model Y innesta automaticamente la modalità \n",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0120-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 120,
+      "fig_id": "modely-p0120-f002",
+      "type": "figure",
+      "bbox": [
+        34.0,
+        387.2303466796875,
+        90.5,
+        443.7303466796875
+      ],
+      "caption": "Model Y rileva un collegamento elettrico \ndifettoso per le luci del rimorchio. Alcune, \no tutte, le luci del rimorchio potrebbero \nnon funzionare. Accostare non appena \nle condizioni di sicurezza lo consentono \ne ispezionare le luci del rimorchio per \nindividuare eventuali cablaggi o collegamenti \ndifettosi. Se i problemi non vengono \nrisolti e l'icona rossa è ancora visualizzata, \ndisattivare e riattivare la Modalità rimorchio. \nAl termine del traino e dopo aver scollegato il \nconnettore elettrico del rimorchio, disattivare \nmanualmente la modalità rimorchio per far \nspegnere l'icona rossa.\nModel Y rileva un collegamento per le luci \ndel rimorchio, ma la Modalità rimorchio è \ndisabilitata. È probabile che sia stato collegato \nun accessorio di trasporto.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0120-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 120,
+      "fig_id": "modely-p0120-f003",
+      "type": "figure",
+      "bbox": [
+        38.5,
+        26.80000114440918,
+        64.0999984741211,
+        52.400001525878906
+      ],
+      "caption": "AVVERTENZA: Non tentare mai di collegare i freni del \nrimorchio al sistema frenante del veicolo. In tal modo \nsi potrebbero causare danni al veicolo, al rimorchio e al \nsistema frenante, con conseguenti lesioni gravi.\nTraino e accessori\nModalità rimorchio",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0120-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 120,
+      "fig_id": "modely-p0120-f004",
+      "type": "figure",
+      "bbox": [
+        34.0,
+        60.0,
+        56.0,
+        77.5
+      ],
+      "caption": "AVVERTENZA: Non tentare mai di collegare i freni del \nrimorchio al sistema frenante del veicolo. In tal modo \nsi potrebbero causare danni al veicolo, al rimorchio e al \nsistema frenante, con conseguenti lesioni gravi.\nModalità rimorchio\nTraino e accessori",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0120-f004.png",
+      "table": ""
+    },
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 120,
+      "fig_id": "modely-p0120-f005",
+      "type": "figure",
+      "bbox": [
+        302.0,
+        134.07998657226562,
+        324.0,
+        151.57998657226562
+      ],
+      "caption": "AVVERTENZA: Non fare affidamento sul rilevamento \ne sull'innesto automatico della Modalità Rimorchio da \nparte della Model Y. Prima di trainare un rimorchio \nassicurarsi sempre che la Modalità rimorchio sia \ninserita.\nLa modalità rimorchio deve essere sempre attiva durante il \ntraino di un rimorchio. Quando si attacca un collegamento \nelettrico di un rimorchio con la marcia di stazionamento \ninserita, la Model Y innesta automaticamente la modalità \nrimorchio. Quando si stacca il collegamento elettrico di \nun rimorchio, la modalità rimorchio viene disinnestata \nautomaticamente. Per inserire o disinserire manualmente la \nmodalità rimorchio, toccare Comandi > Dinamica > Modalità \nrimorchio sul touchscreen. Sul touchscreen viene visualizzato \nuno dei seguenti indicatori:\n• La forza frenante fornita dalla Frenata Automatica \nd'Emergenza (vedere Sistema di Prevenzione delle \nCollisioni a pagina 168) potrebbe essere limitata.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0120-f005.png",
+      "table": ""
+    },
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 120,
+      "fig_id": "modely-p0120-f006",
+      "type": "figure",
+      "bbox": [
+        302.0,
+        193.07998657226562,
+        324.0,
+        210.57998657226562
+      ],
+      "caption": "AVVERTENZA: in nessuna circostanza uscire dalla \nmodalità rimorchio durante il traino di un rimorchio. La \nmancata osservanza di questa precauzione potrebbe \ncausare lesioni gravi.\nLa modalità rimorchio deve essere sempre attiva durante il \ntraino di un rimorchio. Quando si attacca un collegamento \nelettrico di un rimorchio con la marcia di stazionamento \ninserita, la Model Y innesta automaticamente la modalità \nrimorchio. Quando si stacca il collegamento elettrico di \nun rimorchio, la modalità rimorchio viene disinnestata \nautomaticamente. Per inserire o disinserire manualmente la \nmodalità rimorchio, toccare Comandi > Dinamica > Modalità \nrimorchio sul touchscreen. Sul touchscreen viene visualizzato \nuno dei seguenti indicatori:\nAVVERTENZA: Non fare affidamento sul rilevamento \ne sull'innesto automatico della Modalità Rimorchio da \nparte della Model Y. Prima di trainare un rimorchio \nassicurarsi sempre che la Modalità rimorchio sia \ninserita.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0120-f006.png",
+      "table": ""
+    },
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 120,
+      "fig_id": "modely-p0120-f007",
+      "type": "figure",
+      "bbox": [
+        302.0,
+        542.479736328125,
+        324.0,
+        559.979736328125
+      ],
+      "caption": "AVVERTENZA: qualora fosse necessario parcheggiare \nsu una pendenza, accertarsi sempre che tutte le ruote \ndel rimorchio siano ben bloccate con i cunei. La \nmancata osservanza di queste precauzioni può causare \nseri danni o lesioni gravi.\n• Portare il veicolo nella posizione di stazionamento.\nSe la Model Y è in modalità rimorchio o rileva un \ncollegamento per le luci del rimorchio e individua un \nguasto elettrico agli indicatori di direzione del rimorchio, gli \nindicatori di direzione del lato interessato lampeggeranno più \nrapidamente del normale. Al termine del traino e dopo aver \nscollegato il connettore elettrico del rimorchio, gli indicatori \ndi direzione lampeggeranno più rapidamente del normale e \nsul display del quadro strumenti verrà visualizzata la spia \nrossa del rimorchio fino alla disattivazione manuale della \nmodalità rimorchio.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0120-f007.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

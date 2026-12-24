@@ -1,0 +1,297 @@
+{
+  "doc_id": "500x",
+  "doc_title": "Fiat 500X",
+  "brand": "Fiat",
+  "category": "SUV",
+  "edition": "62b92a75b3c63056",
+  "page": 15,
+  "text": "NOTA Qualora il dispositivo non\ndovesse funzionare nell’effettuare lo\nspegnimento del motore, fare\nriferimento, ove disponibile, a quanto\ndescritto al paragrafo “Display” nel\ncapitolo “Conoscenza del quadro\nstrumenti“ e recarsi prima possibile\npresso la Rete Assistenziale Fiat.\nPer maggiori informazioni\nsull'avviamento del motore, vedere\nquanto descritto al paragrafo\n\"Avviamento del motore\", nel capitolo\n\"Avviamento e guida\".\n\nDisinserimento\nVersioni con chiave meccanica:\nmuovendo leggermente il volante,\nruotare la chiave in posizione MAR.\nVersioni con chiave elettronica: il\nbloccasterzo si disinserisce quando\nviene premuto il dispositivo di\navviamento e la chiave elettronica viene\nriconosciuta.\n\nMAR: posizione di marcia. Tutti i\ndispositivi elettrici sono disponibili. E'\npossibile passare in questo stato\npremendo una volta il pulsante del\ndispositivo di avviamento, senza\npremere il pedale del freno (versioni con\ncambio automatico) o della frizione\n(versioni con cambio manuale);\n\nAVV: avviamento del motore.\nNOTA Il dispositivo di avviamento NON\nsi attiva se la chiave elettronica si trova\nall'interno del bagagliaio e quest'ultimo\nrisulta aperto.\nNOTA Con dispositivo di avviamento in\nstato MAR, trascorsi 30 minuti con\nvettura ferma (versioni con cambio\nmanuale) oppure con leva del cambio in\nposizione P (Parcheggio) (versioni con\ncambio automatico) e motore arrestato,\nil dispositivo di avviamento si porterà\nautomaticamente in posizione STOP.\nNOTA Con motore avviato, è possibile\nabbandonare la vettura portando con\nsé la chiave elettronica. Il motore\nresterà comunque avviato. La vettura\nsegnalerà l'assenza della chiave\nnell'abitacolo una volta richiusa la porta.\n\n6) 7)\n\nATTENZIONE\n\n4) 5)\n\nBLOCCASTERZO\n\n2) In caso di manomissione del dispositivo\ndi avviamento (ad es. un tentativo di furto),\nfarne verificare il funzionamento alla Rete\nAssistenziale Fiat prima di riprendere la\nmarcia.\n3) Scendendo dalla vettura portare sempre\ncon sé la chiave, per evitare che qualcuno\nazioni inavvertitamente i comandi.\nRicordarsi di inserire il freno di\nstazionamento elettrico. Non lasciare mai\nbambini sulla vettura incustodita.\n4) È tassativamente vietato ogni intervento\nin aftermarket, con conseguenti\nmanomissioni della guida o del piantone\nsterzo (ad es. montaggio di antifurto), che\npotrebbero causare, oltre al decadimento\ndelle prestazioni del sistema e della\ngaranzia, gravi problemi di sicurezza,\nnonché la non conformità omologativa\ndella vettura.\n\nInserimento\nVersioni con chiave meccanica: con\ndispositivo in posizione STOP estrarre\nla chiave e ruotare il volante fino ad\navvenuto bloccaggio.\nAVVERTENZA Il blocco dello sterzo è\npossibile solo in seguito alla rimozione\ndella chiave dal dispositivo di\navviamento se è stata effettuata una\nrotazione della chiave stessa dalla\nposizione MAR a quella STOP.\nVersioni con chiave elettronica: il\nbloccasterzo si inserisce all'apertura\ndella porta del guidatore con pulsante\ndel dispositivo di avviamento in stato di\nSTOP e velocità inferiore a 3 km/h.\n\n13",
+  "figures": [
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 15,
+      "fig_id": "500x-p0015-f000",
+      "type": "figure",
+      "bbox": [
+        364.13299560546875,
+        153.20098876953125,
+        522.1480102539062,
+        179.1529998779297
+      ],
+      "caption": "ATTENZIONE\n2) In caso di manomissione del dispositivo\ndi avviamento (ad es. un tentativo di furto),\nfarne verificare il funzionamento alla Rete\nAssistenziale Fiat prima di riprendere la\nmarcia.\n3) Scendendo dalla vettura portare sempre\ncon sé la chiave, per evitare che qualcuno\nazioni inavvertitamente i comandi.\nRicordarsi di inserire il freno di\nstazionamento elettrico. Non lasciare mai\nbambini sulla vettura incustodita.\n4) È tassativamente vietato ogni intervento\nin aftermarket, con conseguenti\nmanomissioni della guida o del piantone\nsterzo (ad es. montaggio di antifurto), che\npotrebbero causare, oltre al decadimento\ndelle prestazioni del sistema e della\ngaranzia, gravi problemi di sicurezza,\nnonché la non conformità omologativa\ndella vettura.\n6) 7)",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0015-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 15,
+      "fig_id": "500x-p0015-f001",
+      "type": "figure",
+      "bbox": [
+        531.593994140625,
+        190.60299682617188,
+        578.9450073242188,
+        220.6439971923828
+      ],
+      "caption": "2) In caso di manomissione del dispositivo\ndi avviamento (ad es. un tentativo di furto),\nfarne verificare il funzionamento alla Rete\nAssistenziale Fiat prima di riprendere la\nmarcia.\n3) Scendendo dalla vettura portare sempre\ncon sé la chiave, per evitare che qualcuno\nazioni inavvertitamente i comandi.\nRicordarsi di inserire il freno di\nstazionamento elettrico. Non lasciare mai\nbambini sulla vettura incustodita.\n4) È tassativamente vietato ogni intervento\nin aftermarket, con conseguenti\nmanomissioni della guida o del piantone\nsterzo (ad es. montaggio di antifurto), che\npotrebbero causare, oltre al decadimento\ndelle prestazioni del sistema e della\ngaranzia, gravi problemi di sicurezza,\nnonché la non conformità omologativa\ndella vettura.\nATTENZIONE\nDisinserimento\nVersioni con chiave meccanica:\nmuovendo leggermente il volante,\nruotare la chiave in posizione MAR.\nVersioni con chiave elettronica: il\nbloccasterzo si disinserisce quando\nviene premuto il dispositivo di\navviamento e la chiave el",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0015-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 15,
+      "fig_id": "500x-p0015-f002",
+      "type": "figure",
+      "bbox": [
+        541.623046875,
+        350.3809814453125,
+        576.3579711914062,
+        390.14801025390625
+      ],
+      "caption": "13\n2) In caso di manomissione del dispositivo\ndi avviamento (ad es. un tentativo di furto),\nfarne verificare il funzionamento alla Rete\nAssistenziale Fiat prima di riprendere la\nmarcia.\n3) Scendendo dalla vettura portare sempre\ncon sé la chiave, per evitare che qualcuno\nazioni inavvertitamente i comandi.\nRicordarsi di inserire il freno di\nstazionamento elettrico. Non lasciare mai\nbambini sulla vettura incustodita.\n4) È tassativamente vietato ogni intervento\nin aftermarket, con conseguenti\nmanomissioni della guida o del piantone\nsterzo (ad es. montaggio di antifurto), che\npotrebbero causare, oltre al decadimento\ndelle prestazioni del sistema e della\ngaranzia, gravi problemi di sicurezza,\nnonché la non conformità omologativa\ndella vettura.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0015-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 15,
+      "fig_id": "500x-p0015-f003",
+      "type": "figure",
+      "bbox": [
+        533.6810302734375,
+        272.52001953125,
+        576.6010131835938,
+        303.4219970703125
+      ],
+      "caption": "2) In caso di manomissione del dispositivo\ndi avviamento (ad es. un tentativo di furto),\nfarne verificare il funzionamento alla Rete\nAssistenziale Fiat prima di riprendere la\nmarcia.\n3) Scendendo dalla vettura portare sempre\ncon sé la chiave, per evitare che qualcuno\nazioni inavvertitamente i comandi.\nRicordarsi di inserire il freno di\nstazionamento elettrico. Non lasciare mai\nbambini sulla vettura incustodita.\n4) È tassativamente vietato ogni intervento\nin aftermarket, con conseguenti\nmanomissioni della guida o del piantone\nsterzo (ad es. montaggio di antifurto), che\npotrebbero causare, oltre al decadimento\ndelle prestazioni del sistema e della\ngaranzia, gravi problemi di sicurezza,\nnonché la non conformità omologativa\ndella vettura.\n13",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0015-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 15,
+      "fig_id": "500x-p0015-f004",
+      "type": "figure",
+      "bbox": [
+        533.8070068359375,
+        67.22499084472656,
+        575.322021484375,
+        98.708984375
+      ],
+      "caption": "Disinserimento\nVersioni con chiave meccanica:\nmuovendo leggermente il volante,\nruotare la chiave in posizione MAR.\nVersioni con chiave elettronica: il\nbloccasterzo si disinserisce quando\nviene premuto il dispositivo di\navviamento e la chiave elettronica viene\nriconosciuta.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0015-f004.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 15,
+      "fig_id": "500x-p0015-f005",
+      "type": "figure",
+      "bbox": [
+        532.9530029296875,
+        27.23501205444336,
+        576.0460205078125,
+        54.98400115966797
+      ],
+      "caption": "Disinserimento\nVersioni con chiave meccanica:\nmuovendo leggermente il volante,\nruotare la chiave in posizione MAR.\nVersioni con chiave elettronica: il\nbloccasterzo si disinserisce quando\nviene premuto il dispositivo di\navviamento e la chiave elettronica viene\nriconosciuta.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0015-f005.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 15,
+      "fig_id": "500x-p0015-f006",
+      "type": "figure",
+      "bbox": [
+        532.9530029296875,
+        232.9239959716797,
+        574.2650146484375,
+        261.5229797363281
+      ],
+      "caption": "2) In caso di manomissione del dispositivo\ndi avviamento (ad es. un tentativo di furto),\nfarne verificare il funzionamento alla Rete\nAssistenziale Fiat prima di riprendere la\nmarcia.\n3) Scendendo dalla vettura portare sempre\ncon sé la chiave, per evitare che qualcuno\nazioni inavvertitamente i comandi.\nRicordarsi di inserire il freno di\nstazionamento elettrico. Non lasciare mai\nbambini sulla vettura incustodita.\n4) È tassativamente vietato ogni intervento\nin aftermarket, con conseguenti\nmanomissioni della guida o del piantone\nsterzo (ad es. montaggio di antifurto), che\npotrebbero causare, oltre al decadimento\ndelle prestazioni del sistema e della\ngaranzia, gravi problemi di sicurezza,\nnonché la non conformità omologativa\ndella vettura.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0015-f006.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 15,
+      "fig_id": "500x-p0015-f007",
+      "type": "figure",
+      "bbox": [
+        534.7830200195312,
+        150.6580047607422,
+        575.7550048828125,
+        179.11399841308594
+      ],
+      "caption": "2) In caso di manomissione del dispositivo\ndi avviamento (ad es. un tentativo di furto),\nfarne verificare il funzionamento alla Rete\nAssistenziale Fiat prima di riprendere la\nmarcia.\n3) Scendendo dalla vettura portare sempre\ncon sé la chiave, per evitare che qualcuno\nazioni inavvertitamente i comandi.\nRicordarsi di inserire il freno di\nstazionamento elettrico. Non lasciare mai\nbambini sulla vettura incustodita.\n4) È tassativamente vietato ogni intervento\nin aftermarket, con conseguenti\nmanomissioni della guida o del piantone\nsterzo (ad es. montaggio di antifurto), che\npotrebbero causare, oltre al decadimento\ndelle prestazioni del sistema e della\ngaranzia, gravi problemi di sicurezza,\nnonché la non conformità omologativa\ndella vettura.\nDisinserimento\nVersioni con chiave meccanica:\nmuovendo leggermente il volante,\nruotare la chiave in posizione MAR.\nVersioni con chiave elettronica: il\nbloccasterzo si disinserisce quando\nviene premuto il dispositivo di\navviamento e la chiave elettronica v",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0015-f007.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 15,
+      "fig_id": "500x-p0015-f008",
+      "type": "figure",
+      "bbox": [
+        536.574951171875,
+        313.42901611328125,
+        568.9979858398438,
+        344.97698974609375
+      ],
+      "caption": "2) In caso di manomissione del dispositivo\ndi avviamento (ad es. un tentativo di furto),\nfarne verificare il funzionamento alla Rete\nAssistenziale Fiat prima di riprendere la\nmarcia.\n3) Scendendo dalla vettura portare sempre\ncon sé la chiave, per evitare che qualcuno\nazioni inavvertitamente i comandi.\nRicordarsi di inserire il freno di\nstazionamento elettrico. Non lasciare mai\nbambini sulla vettura incustodita.\n4) È tassativamente vietato ogni intervento\nin aftermarket, con conseguenti\nmanomissioni della guida o del piantone\nsterzo (ad es. montaggio di antifurto), che\npotrebbero causare, oltre al decadimento\ndelle prestazioni del sistema e della\ngaranzia, gravi problemi di sicurezza,\nnonché la non conformità omologativa\ndella vettura.\n13",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0015-f008.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 15,
+      "fig_id": "500x-p0015-f009",
+      "type": "figure",
+      "bbox": [
+        539.0379638671875,
+        108.48298645019531,
+        572.2369995117188,
+        139.2010040283203
+      ],
+      "caption": "Disinserimento\nVersioni con chiave meccanica:\nmuovendo leggermente il volante,\nruotare la chiave in posizione MAR.\nVersioni con chiave elettronica: il\nbloccasterzo si disinserisce quando\nviene premuto il dispositivo di\navviamento e la chiave elettronica viene\nriconosciuta.\n2) In caso di manomissione del dispositivo\ndi avviamento (ad es. un tentativo di furto),\nfarne verificare il funzionamento alla Rete\nAssistenziale Fiat prima di riprendere la\nmarcia.\n3) Scendendo dalla vettura portare sempre\ncon sé la chiave, per evitare che qualcuno\nazioni inavvertitamente i comandi.\nRicordarsi di inserire il freno di\nstazionamento elettrico. Non lasciare mai\nbambini sulla vettura incustodita.\n4) È tassativamente vietato ogni intervento\nin aftermarket, con conseguenti\nmanomissioni della guida o del piantone\nsterzo (ad es. montaggio di antifurto), che\npotrebbero causare, oltre al decadimento\ndelle prestazioni del sistema e della\ngaranzia, gravi problemi di sicurezza,\nnonché la non conformità omologat",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0015-f009.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 15,
+      "fig_id": "500x-p0015-f010",
+      "type": "figure",
+      "bbox": [
+        529.738037109375,
+        365.406005859375,
+        542.1300048828125,
+        386.6780090332031
+      ],
+      "caption": "2) In caso di manomissione del dispositivo\ndi avviamento (ad es. un tentativo di furto),\nfarne verificare il funzionamento alla Rete\nAssistenziale Fiat prima di riprendere la\nmarcia.\n3) Scendendo dalla vettura portare sempre\ncon sé la chiave, per evitare che qualcuno\nazioni inavvertitamente i comandi.\nRicordarsi di inserire il freno di\nstazionamento elettrico. Non lasciare mai\nbambini sulla vettura incustodita.\n4) È tassativamente vietato ogni intervento\nin aftermarket, con conseguenti\nmanomissioni della guida o del piantone\nsterzo (ad es. montaggio di antifurto), che\npotrebbero causare, oltre al decadimento\ndelle prestazioni del sistema e della\ngaranzia, gravi problemi di sicurezza,\nnonché la non conformità omologativa\ndella vettura.\n13",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0015-f010.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 15,
+      "fig_id": "500x-p0015-f011",
+      "type": "figure",
+      "bbox": [
+        364.0840148925781,
+        123.9640121459961,
+        379.11602783203125,
+        139.19601440429688
+      ],
+      "caption": "6) 7)\nDisinserimento\nVersioni con chiave meccanica:\nmuovendo leggermente il volante,\nruotare la chiave in posizione MAR.\nVersioni con chiave elettronica: il\nbloccasterzo si disinserisce quando\nviene premuto il dispositivo di\navviamento e la chiave elettronica viene\nriconosciuta.\nNOTA Qualora il dispositivo non\ndovesse funzionare nell’effettuare lo\nspegnimento del motore, fare\nriferimento, ove disponibile, a quanto\ndescritto al paragrafo “Display” nel\ncapitolo “Conoscenza del quadro\nstrumenti“ e recarsi prima possibile\npresso la Rete Assistenziale Fiat.\nPer maggiori informazioni\nsull'avviamento del motore, vedere\nquanto descritto al paragrafo\n\"Avviamento del motore\", nel capitolo\n\"Avviamento e guida\".",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0015-f011.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 15,
+      "fig_id": "500x-p0015-f012",
+      "type": "figure",
+      "bbox": [
+        195.9040069580078,
+        166.74400329589844,
+        210.93600463867188,
+        181.9759979248047
+      ],
+      "caption": "4) 5)\nNOTA Qualora il dispositivo non\ndovesse funzionare nell’effettuare lo\nspegnimento del motore, fare\nriferimento, ove disponibile, a quanto\ndescritto al paragrafo “Display” nel\ncapitolo “Conoscenza del quadro\nstrumenti“ e recarsi prima possibile\npresso la Rete Assistenziale Fiat.\nPer maggiori informazioni\nsull'avviamento del motore, vedere\nquanto descritto al paragrafo\n\"Avviamento del motore\", nel capitolo\n\"Avviamento e guida\".\nBLOCCASTERZO",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0015-f012.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 15,
+      "fig_id": "500x-p0015-f013",
+      "type": "figure",
+      "bbox": [
+        27.724000930786133,
+        106.6839828491211,
+        40.35459899902344,
+        118.91598510742188
+      ],
+      "caption": "AVV: avviamento del motore.\nNOTA Il dispositivo di avviamento NON\nsi attiva se la chiave elettronica si trova\nall'interno del bagagliaio e quest'ultimo\nrisulta aperto.\nNOTA Con dispositivo di avviamento in\nstato MAR, trascorsi 30 minuti con\nvettura ferma (versioni con cambio\nmanuale) oppure con leva del cambio in\nposizione P (Parcheggio) (versioni con\ncambio automatico) e motore arrestato,\nil dispositivo di avviamento si porterà\nautomaticamente in posizione STOP.\nNOTA Con motore avviato, è possibile\nabbandonare la vettura portando con\nsé la chiave elettronica. Il motore\nresterà comunque avviato. La vettura\nsegnalerà l'assenza della chiave\nnell'abitacolo una volta richiusa la porta.\nMAR: posizione di marcia. Tutti i\ndispositivi elettrici sono disponibili. E'\npossibile passare in questo stato\npremendo una volta il pulsante del\ndispositivo di avviamento, senza\npremere il pedale del freno (versioni con\ncambio automatico) o della frizione\n(versioni con cambio manuale);",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0015-f013.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 15,
+      "fig_id": "500x-p0015-f014",
+      "type": "figure",
+      "bbox": [
+        27.724000930786133,
+        19.024011611938477,
+        40.35459899902344,
+        31.256011962890625
+      ],
+      "caption": "MAR: posizione di marcia. Tutti i\ndispositivi elettrici sono disponibili. E'\npossibile passare in questo stato\npremendo una volta il pulsante del\ndispositivo di avviamento, senza\npremere il pedale del freno (versioni con\ncambio automatico) o della frizione\n(versioni con cambio manuale);\nAVV: avviamento del motore.\nNOTA Il dispositivo di avviamento NON\nsi attiva se la chiave elettronica si trova\nall'interno del bagagliaio e quest'ultimo\nrisulta aperto.\nNOTA Con dispositivo di avviamento in\nstato MAR, trascorsi 30 minuti con\nvettura ferma (versioni con cambio\nmanuale) oppure con leva del cambio in\nposizione P (Parcheggio) (versioni con\ncambio automatico) e motore arrestato,\nil dispositivo di avviamento si porterà\nautomaticamente in posizione STOP.\nNOTA Con motore avviato, è possibile\nabbandonare la vettura portando con\nsé la chiave elettronica. Il motore\nresterà comunque avviato. La vettura\nsegnalerà l'assenza della chiave\nnell'abitacolo una volta richiusa la porta.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0015-f014.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

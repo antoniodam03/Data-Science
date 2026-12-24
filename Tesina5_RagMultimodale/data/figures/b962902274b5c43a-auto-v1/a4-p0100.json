@@ -1,0 +1,297 @@
+{
+  "doc_id": "a4",
+  "doc_title": "Audi A4",
+  "brand": "Audi",
+  "category": "Berlina",
+  "edition": "b962902274b5c43a",
+  "page": 100,
+  "text": "Scomparti e dettagli pratici\n\nA seconda dell’equipaggiamento della vettura,\ngli schienali possono essere ribaltati in avanti singolarmente o insieme.\n\nOsservare le avvertenze sulla sicurezza\nð \npag. 96.\n\nQuando si aziona il cofano del bagagliaio, la copertura viene azionata elettricamente e portata\nnella posizione 1 ovvero 2 .\n\nOsservare le avvertenze sulla sicurezza\nð \npag. 96.\n\n►Per agganciare la copertura del bagagliaio,\n\nRibaltamento in avanti e raddrizzamento\ndello schienale esterno\n\nestrarre la copertura. Far passare la copertura\nper la posizione 1 e agganciarla nella posizione 2 .\n\n►Per ribaltare in avanti lo schienale, tirare la leva\n\ndi sbloccaggio 1 ovvero 4 nella direzione indicata dalla freccia.\n\n►Per smontare la copertura del bagagliaio, sgan-\n\nciarla e lasciare che si riavvolga.\n\n►Una volta terminato il trasporto di oggetti, ri-\n\n►Tirare la leva 3 con decisione in direzione della\n\nbaltare lo schienale all’indietro fino a che scatta\nin posizione e il contrassegno rosso 2 non è\npiù visibile.\n\nfreccia ed estrarre la copertura verso l'alto.\n\n►Per montare la copertura del bagagliaio, ap-\n\npoggiarla a sinistra sull’alloggiamento del rivestimento laterale.\n\nBloccaggio dello schienale esterno\n\n►Premere la copertura verso il basso nell'allog-\n\nVale per: berlina\n\ngiamento destro finché non scatta.\n\nPer evitare l’accesso al bagagliaio dall’abitacolo,\nlo schienale può essere bloccato, dopo che è scattato in posizione, con la chiave di emergenza\nð \npag. 47 nella serratura 3 .\n\nRibaltamento dello schienale posteriore\nesterno\n\nVale per: vetture con schienale ribaltabile\n\nRibaltamento dello schienale posteriore\ncentrale\n\nVale per: vetture con schienale centrale ribaltabile\n\nFig. 80 Schienale esterno: leva di sbloccaggio, contrassegno rosso per il controllo del fissaggio e serratura*\n\nFig. 82 Schienale posteriore centrale: ribaltamento in\navanti\n\nVale per: Avant/allroad\nFig. 81 Bagagliaio: leva di sbloccaggio\n\nVale per: berlina\nFig. 83 Schienale centrale: sbloccaggio\n\n\n98",
+  "figures": [
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 100,
+      "fig_id": "a4-p0100-f000",
+      "type": "figure",
+      "bbox": [
+        20.67724609375,
+        287.7657470703125,
+        199.00823974609375,
+        412.64276123046875
+      ],
+      "caption": "Fig. 80 Schienale esterno: leva di sbloccaggio, contrassegno rosso per il controllo del fissaggio e serratura*\nVale per: vetture con schienale ribaltabile\nVale per: vetture con schienale centrale ribaltabile",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0100-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 100,
+      "fig_id": "a4-p0100-f001",
+      "type": "figure",
+      "bbox": [
+        209.1812744140625,
+        323.1157531738281,
+        387.51226806640625,
+        445.18475341796875
+      ],
+      "caption": "Fig. 82 Schienale posteriore centrale: ribaltamento in\navanti\nVale per: vetture con schienale centrale ribaltabile\nFig. 80 Schienale esterno: leva di sbloccaggio, contrassegno rosso per il controllo del fissaggio e serratura*",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0100-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 100,
+      "fig_id": "a4-p0100-f002",
+      "type": "figure",
+      "bbox": [
+        20.67724609375,
+        413.64276123046875,
+        199.00823974609375,
+        534.811767578125
+      ],
+      "caption": "Vale per: Avant/allroad\nFig. 81 Bagagliaio: leva di sbloccaggio\nFig. 80 Schienale esterno: leva di sbloccaggio, contrassegno rosso per il controllo del fissaggio e serratura*\nFig. 82 Schienale posteriore centrale: ribaltamento in\navanti",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0100-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 100,
+      "fig_id": "a4-p0100-f003",
+      "type": "figure",
+      "bbox": [
+        209.1812744140625,
+        446.18475341796875,
+        387.51226806640625,
+        567.353759765625
+      ],
+      "caption": "Vale per: berlina\nFig. 83 Schienale centrale: sbloccaggio\n\nFig. 82 Schienale posteriore centrale: ribaltamento in\navanti\nFig. 80 Schienale esterno: leva di sbloccaggio, contrassegno rosso per il controllo del fissaggio e serratura*",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0100-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 100,
+      "fig_id": "a4-p0100-f004",
+      "type": "figure",
+      "bbox": [
+        209.1812744140625,
+        285.1157531738281,
+        387.51226806640625,
+        310.8157653808594
+      ],
+      "caption": "Ribaltamento dello schienale posteriore\ncentrale\nVale per: vetture con schienale centrale ribaltabile\nPer evitare l’accesso al bagagliaio dall’abitacolo,\nlo schienale può essere bloccato, dopo che è scattato in posizione, con la chiave di emergenza\nð \npag. 47 nella serratura 3 .",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0100-f004.png",
+      "table": ""
+    },
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 100,
+      "fig_id": "a4-p0100-f005",
+      "type": "figure",
+      "bbox": [
+        20.67724609375,
+        249.76576232910156,
+        199.00823974609375,
+        275.46575927734375
+      ],
+      "caption": "Ribaltamento dello schienale posteriore\nesterno\nVale per: vetture con schienale ribaltabile\ngiamento destro finché non scatta.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0100-f005.png",
+      "table": ""
+    },
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 100,
+      "fig_id": "a4-p0100-f006",
+      "type": "figure",
+      "bbox": [
+        267.21435546875,
+        134.25331115722656,
+        280.0643615722656,
+        147.1033172607422
+      ],
+      "caption": "di sbloccaggio 1 ovvero 4 nella direzione indicata dalla freccia.\n►Per ribaltare in avanti lo schienale, tirare la leva\n►Una volta terminato il trasporto di oggetti, ri-",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0100-f006.png",
+      "table": ""
+    },
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 100,
+      "fig_id": "a4-p0100-f007",
+      "type": "figure",
+      "bbox": [
+        302.8032531738281,
+        134.25331115722656,
+        315.65325927734375,
+        147.1033172607422
+      ],
+      "caption": "di sbloccaggio 1 ovvero 4 nella direzione indicata dalla freccia.\n►Per ribaltare in avanti lo schienale, tirare la leva\n►Una volta terminato il trasporto di oggetti, ri-",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0100-f007.png",
+      "table": ""
+    },
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 100,
+      "fig_id": "a4-p0100-f008",
+      "type": "figure",
+      "bbox": [
+        340.9842529296875,
+        177.75331115722656,
+        353.8342590332031,
+        190.6033172607422
+      ],
+      "caption": "baltare lo schienale all’indietro fino a che scatta\nin posizione e il contrassegno rosso 2 non è\npiù visibile.\n►Una volta terminato il trasporto di oggetti, ri-\nBloccaggio dello schienale esterno",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0100-f008.png",
+      "table": ""
+    },
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 100,
+      "fig_id": "a4-p0100-f009",
+      "type": "figure",
+      "bbox": [
+        299.1896667480469,
+        263.0283203125,
+        312.0396728515625,
+        275.8783264160156
+      ],
+      "caption": "Per evitare l’accesso al bagagliaio dall’abitacolo,\nlo schienale può essere bloccato, dopo che è scattato in posizione, con la chiave di emergenza\nð \npag. 47 nella serratura 3 .\nRibaltamento dello schienale posteriore\ncentrale\nVale per: vetture con schienale centrale ribaltabile",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0100-f009.png",
+      "table": ""
+    },
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 100,
+      "fig_id": "a4-p0100-f010",
+      "type": "figure",
+      "bbox": [
+        75.09614562988281,
+        81.30332946777344,
+        87.9461441040039,
+        94.15333557128906
+      ],
+      "caption": "Quando si aziona il cofano del bagagliaio, la copertura viene azionata elettricamente e portata\nnella posizione 1 ovvero 2 .\n►Per agganciare la copertura del bagagliaio,\nestrarre la copertura. Far passare la copertura\nper la posizione 1 e agganciarla nella posizione 2 .",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0100-f010.png",
+      "table": ""
+    },
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 100,
+      "fig_id": "a4-p0100-f011",
+      "type": "figure",
+      "bbox": [
+        110.68504333496094,
+        81.30332946777344,
+        123.53504180908203,
+        94.15333557128906
+      ],
+      "caption": "Quando si aziona il cofano del bagagliaio, la copertura viene azionata elettricamente e portata\nnella posizione 1 ovvero 2 .\n►Per agganciare la copertura del bagagliaio,\nestrarre la copertura. Far passare la copertura\nper la posizione 1 e agganciarla nella posizione 2 .",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0100-f011.png",
+      "table": ""
+    },
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 100,
+      "fig_id": "a4-p0100-f012",
+      "type": "figure",
+      "bbox": [
+        83.86114501953125,
+        118.92832946777344,
+        96.71114349365234,
+        131.77833557128906
+      ],
+      "caption": "estrarre la copertura. Far passare la copertura\nper la posizione 1 e agganciarla nella posizione 2 .\n►Per smontare la copertura del bagagliaio, sgan-\n►Per agganciare la copertura del bagagliaio,",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0100-f012.png",
+      "table": ""
+    },
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 100,
+      "fig_id": "a4-p0100-f013",
+      "type": "figure",
+      "bbox": [
+        37.3907470703125,
+        129.80332946777344,
+        50.240745544433594,
+        142.65333557128906
+      ],
+      "caption": "estrarre la copertura. Far passare la copertura\nper la posizione 1 e agganciarla nella posizione 2 .\n►Per smontare la copertura del bagagliaio, sgan-\nciarla e lasciare che si riavvolga.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0100-f013.png",
+      "table": ""
+    },
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 100,
+      "fig_id": "a4-p0100-f014",
+      "type": "figure",
+      "bbox": [
+        73.49364471435547,
+        162.42832946777344,
+        86.34364318847656,
+        175.27833557128906
+      ],
+      "caption": "►Tirare la leva 3 con decisione in direzione della\nfreccia ed estrarre la copertura verso l'alto.\nciarla e lasciare che si riavvolga.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0100-f014.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

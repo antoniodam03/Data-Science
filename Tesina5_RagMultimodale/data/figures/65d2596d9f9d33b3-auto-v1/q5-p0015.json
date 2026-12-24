@@ -1,0 +1,50 @@
+{
+  "doc_id": "q5",
+  "doc_title": "Audi Q5",
+  "brand": "Audi",
+  "category": "SUV",
+  "edition": "65d2596d9f9d33b3",
+  "page": 15,
+  "text": "Accesso rapido\n\nAssistenza alle emergenze\nð \npag. 205\n\nSpie gialle\n\n\n\nSpia centrale\nð \npag. 12\n\n\n\nAssistenza anteriore attiva\nð \npag. 208\n\n\n\nLimitazione del numero di giri\nð \npag. 21,\nsistema di trazione\nð \npag. 110,\nrete di bordo ad alto voltaggio\nð \npag. 132,\nsistema di carica\nð \npag. 139,\nsistema di raffreddamento\nð \npag. 311,\nð \npag. 314,\nð \npag. 315\n\nSistema di assistenza per lo scarto degli ostacoli\nð \npag. 208\n\n\n\nInformazione sul traffico trasversale\nð \npag. 208\n\n\n\n\n\nProtezione proattiva dei passeggeri\nð \npag. 216\n\n\n\nParcheggio assistito (anomalia)\nð \npag. 243,\nparcheggio telecomandato (anomalia)\nð \npag. 248\n\nChiusura centralizzata\nð \npag. 39\n\n\n\n\n\nAnomalia del rilevamento occupanti\nð \npag. 43\n\n\n\nAssistenza alla retromarcia (anomalia)\nð \npag. 250\n\n\n\nBatteria della chiave con telecomando\nð \npag. 46\n\n\n\nManovra di parcheggio memorizzata (anomalia)\nð \npag. 253\n\n\n\nControllo lampade\nð \npag. 62\n\n\n\nUpdate del software\nð \npag. 290\n\n\n\nAdaptive light\nð \npag. 62\n\n\n\nAdBlue\nð \npag. 300\n\n\n\nRegolazione della profondità dei\nfari\nð \npag. 62\n\n\n\nAdBlue\nð \npag. 301\n\n\n\nSensore luminosità e pioggia\nð \npag. 62\n\n\n\nCofano del vano motore\nð \npag. 306\n\n\n\nImpianto tergicristalli\nð \npag. 68\n\n\n\nPressione dell'olio motore\nð \npag. 310\n\n\n\nSistemi di sicurezza\nð \npag. 80\n\n\n\nLivello dell'olio motore (MIN)\nð \npag. 310\n\n\n\nSistema di avviamento della vettura\nð \npag. 105\n\nSistema di raffreddamento\nð \npag. 311,\nð \npag. 314,\nð \npag. 315\n\n\n\n\n\nChiave comfort\nð \npag. 105\n\n\n\nRete di bordo\nð \npag. 317\n\n\n\n8MA012750AE\n\nSistema di trazione\nð \npag. 110\n\n\n\n\n13",
+  "figures": [
+    {
+      "doc_id": "q5",
+      "doc_title": "Audi Q5",
+      "brand": "Audi",
+      "category": "SUV",
+      "edition": "65d2596d9f9d33b3",
+      "page": 15,
+      "fig_id": "q5-p0015-f000",
+      "type": "figure",
+      "bbox": [
+        32.01573944091797,
+        32.015716552734375,
+        210.34674072265625,
+        541.1846923828125
+      ],
+      "caption": "Assistenza alle emergenze\nð \npag. 205\n\nAssistenza anteriore attiva\nð \npag. 208",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\65d2596d9f9d33b3-auto-v1\\q5-p0015-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "q5",
+      "doc_title": "Audi Q5",
+      "brand": "Audi",
+      "category": "SUV",
+      "edition": "65d2596d9f9d33b3",
+      "page": 15,
+      "fig_id": "q5-p0015-f001",
+      "type": "figure",
+      "bbox": [
+        220.51974487304688,
+        45.265716552734375,
+        398.8507385253906,
+        549.9027099609375
+      ],
+      "caption": "Spia centrale\nð \npag. 12\n\nLimitazione del numero di giri\nð \npag. 21,\nsistema di trazione\nð \npag. 110,\nrete di bordo ad alto voltaggio\nð \npag. 132,\nsistema di carica\nð \npag. 139,\nsistema di raffreddamento\nð \npag. 311,\nð \npag. 314,\nð \npag. 315",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\65d2596d9f9d33b3-auto-v1\\q5-p0015-f001.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

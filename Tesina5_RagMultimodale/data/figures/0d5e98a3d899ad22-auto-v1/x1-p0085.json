@@ -1,0 +1,107 @@
+{
+  "doc_id": "x1",
+  "doc_title": "BMW X1",
+  "brand": "BMW",
+  "category": "SUV",
+  "edition": "0d5e98a3d899ad22",
+  "page": 85,
+  "text": "Apertura e chiusura\nAzionamento\n\nSe il veicolo è senza corrente:\n\n4. Estrarre la chiave della vettura e rilasciare\nla maniglia della portiera.\n\n1. La posizione della chiave laterale nella serratura della portiera dipende dal veicolo.\n\n5. Chiudere la portiera del guidatore.\n\n6. Tirare le maniglie delle portiere per controllare il bloccaggio. Se necessario, ripetere\nl'operazione.\n\nBloccare e chiudere tutte le portiere tranne\nla portiera del guidatore con la chiave integrata tramite la serratura della porta laterale.\n\nRiconoscimento di emergenza della\nchiave della vettura\n\nPrincipio\n\nSe la chiave della vettura non viene riconosciuta, la predisposizione alla marcia può essere azionata con il riconoscimento di emergenza della chiave della vettura.\n\nAzionamento della predisposizione\nalla marcia\n\n2. Tirare verso l'esterno la maniglia della portiera del guidatore con una mano e tenerla\nferma.\n\n1. Per attivare la predisposizione alla marcia tramite il riconoscimento di emergenza\ndella chiave della vettura, tenere il lato posteriore della chiave della vettura sulla marcatura del piantone dello sterzo.\n\n3. La posizione della chiave integrata nella\nserratura della portiera dipende dal veicolo.\n\nBloccare la serratura della portiera con la\nchiave integrata girandola in senso orario.\nRuotare la chiave oltre la resistenza di circa\n50° fino alla battuta di arresto.\n\n2. Fare attenzione all'indicazione nella strumentazione combinata.\n\n▷\nSe la chiave della vettura viene riconosciuta:\n\nInserire entro dieci secondi la predisposizione alla marcia.\n\n▷\nSe la chiave della vettura non viene riconosciuta:\n\nModificare leggermente la posizione\ndella chiave della vettura.\n\n85\nOnline Edition for Part no. 01405B9DCA5 - VI/26",
+  "figures": [
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 85,
+      "fig_id": "x1-p0085-f000",
+      "type": "figure",
+      "bbox": [
+        24.362211227416992,
+        136.20431518554688,
+        209.80221557617188,
+        236.684326171875
+      ],
+      "caption": "2. Tirare verso l'esterno la maniglia della portiera del guidatore con una mano e tenerla\nferma.\nBloccare e chiudere tutte le portiere tranne\nla portiera del guidatore con la chiave integrata tramite la serratura della porta laterale.\nRiconoscimento di emergenza della\nchiave della vettura",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0085-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 85,
+      "fig_id": "x1-p0085-f001",
+      "type": "figure",
+      "bbox": [
+        24.362211227416992,
+        278.26568603515625,
+        209.80221557617188,
+        378.7456970214844
+      ],
+      "caption": "3. La posizione della chiave integrata nella\nserratura della portiera dipende dal veicolo.\n2. Tirare verso l'esterno la maniglia della portiera del guidatore con una mano e tenerla\nferma.\n1. Per attivare la predisposizione alla marcia tramite il riconoscimento di emergenza\ndella chiave della vettura, tenere il lato posteriore della chiave della vettura sulla marcatura del piantone dello sterzo.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0085-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 85,
+      "fig_id": "x1-p0085-f002",
+      "type": "figure",
+      "bbox": [
+        24.362211227416992,
+        456.3269958496094,
+        209.80221557617188,
+        556.8070068359375
+      ],
+      "caption": "Bloccare la serratura della portiera con la\nchiave integrata girandola in senso orario.\nRuotare la chiave oltre la resistenza di circa\n50° fino alla battuta di arresto.\n85\nOnline Edition for Part no. 01405B9DCA5 - VI/26\n▷\nSe la chiave della vettura viene riconosciuta:",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0085-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 85,
+      "fig_id": "x1-p0085-f003",
+      "type": "figure",
+      "bbox": [
+        221.93702697753906,
+        264.204345703125,
+        407.37701416015625,
+        364.6843566894531
+      ],
+      "caption": "1. Per attivare la predisposizione alla marcia tramite il riconoscimento di emergenza\ndella chiave della vettura, tenere il lato posteriore della chiave della vettura sulla marcatura del piantone dello sterzo.\nAzionamento della predisposizione\nalla marcia\n2. Tirare verso l'esterno la maniglia della portiera del guidatore con una mano e tenerla\nferma.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0085-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 85,
+      "fig_id": "x1-p0085-f004",
+      "type": "figure",
+      "bbox": [
+        389.5067138671875,
+        10.314493179321289,
+        403.0194091796875,
+        25.618492126464844
+      ],
+      "caption": "Apertura e chiusura\nAzionamento\n4. Estrarre la chiave della vettura e rilasciare\nla maniglia della portiera.\n6. Tirare le maniglie delle portiere per controllare il bloccaggio. Se necessario, ripetere\nl'operazione.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0085-f004.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

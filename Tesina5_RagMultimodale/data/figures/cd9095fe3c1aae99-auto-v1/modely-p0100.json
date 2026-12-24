@@ -1,0 +1,50 @@
+{
+  "doc_id": "modely",
+  "doc_title": "Tesla Model Y",
+  "brand": "Tesla",
+  "category": "SUV",
+  "edition": "cd9095fe3c1aae99",
+  "page": 100,
+  "text": "Tergicristalli e lavacristalli\n\nAVVERTENZA: Nei climi freddi, assicurarsi che le \nspazzole dei tergicristalli non siano congelate o \naderiscano al parabrezza.\n\n98\nMODEL Y Manuale d'uso",
+  "figures": [
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 100,
+      "fig_id": "modely-p0100-f000",
+      "type": "figure",
+      "bbox": [
+        38.5,
+        26.80000114440918,
+        64.0999984741211,
+        52.400001525878906
+      ],
+      "caption": "AVVERTENZA: Nei climi freddi, assicurarsi che le \nspazzole dei tergicristalli non siano congelate o \naderiscano al parabrezza.\nTergicristalli e lavacristalli",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0100-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 100,
+      "fig_id": "modely-p0100-f001",
+      "type": "figure",
+      "bbox": [
+        34.0,
+        60.0,
+        56.0,
+        77.5
+      ],
+      "caption": "AVVERTENZA: Nei climi freddi, assicurarsi che le \nspazzole dei tergicristalli non siano congelate o \naderiscano al parabrezza.\nTergicristalli e lavacristalli",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0100-f001.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

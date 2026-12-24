@@ -1,0 +1,126 @@
+{
+  "doc_id": "x1",
+  "doc_title": "BMW X1",
+  "brand": "BMW",
+  "category": "SUV",
+  "edition": "0d5e98a3d899ad22",
+  "page": 120,
+  "text": "Azionamento\nSedili, specchietti e volante\n\nAvvertenze di sicurezza\n\nLe cinture di sicurezza in caso di incidente\npossono subire danni non visibili. Sussiste il\npericolo d'infortunio e di morte. Non modificare e mantenere puliti le cinture di sicurezza,\nle fibbie, i pretensionatori, gli arrotolatori automatici e gli ancoraggi. In seguito a un incidente far controllare le cinture di sicurezza\nda un Centro Assistenza autorizzato, un altro Centro Assistenza qualificato o un'officina\nspecializzata.\n\nAVVERTENZA\n\nSe la stessa cintura di sicurezza è allacciata a\npiù persone, l'effetto protettivo della cintura\ndi sicurezza non è più garantito. Sussiste\nil pericolo d'infortunio e di morte. Allacciare\nsolo una persona per cintura di sicurezza.\nMai prendere in braccio lattanti o bambini ma\ntrasportarli con l'apposito sistema di ritenuta\nper bambini e assicurarli adeguatamente.\n\nUtilizzo corretto delle cinture di sicurezza\n\nPer un corretto utilizzo delle cinture di sicurezza, osservare quanto segue:\n\nAVVERTENZA\n\nL'effetto protettivo delle cinture di sicurezza\npuò risultare limitato o del tutto assente se\nqueste ultime non vengono allacciate correttamente. Una cintura di sicurezza allacciata\nin maniera errata può causare ulteriori lesioni, per es. in caso di incidente, frenata\no nelle sterzate brusche. Sussiste il pericolo\nd'infortunio e di morte. Accertarsi che le\ncinture di sicurezza siano allacciate correttamente per tutti i passeggeri.\n\n▷\nFar passare la cintura di sicurezza sul bacino e sulla spalla verificando che non sia\nattorcigliata, che risulti ben tesa e che aderisca al corpo.\n\n▷\nNella zona del bacino fare aderire bene la\ncintura di sicurezza ai fianchi. La cintura di\nsicurezza non deve premere sullo stomaco.\n\n▷\nNon sfregare la cintura di sicurezza su spigoli affilati, non farla passare o bloccarla\nsopra oggetti rigidi o fragili.\n\n▷\nEvitare vestiti troppo voluminosi.\n\nAVVERTENZA\n\n▷\nRegolare di frequente la tensione della cintura di sicurezza nella zona busto.\n\nSe lo schienale posteriore non è bloccato non\nè garantito l'effetto protettivo della cintura di\nsicurezza centrale. Sussiste il pericolo d'infortunio e di morte. Se si utilizza la cintura di\nsicurezza centrale, bloccare lo schienale posteriore più largo.\n\nAVVERTENZA\n\nNelle seguenti situazioni, l'effetto protettivo\ndella cintura può essere limitato o assente:\n\n▷\nSe le cinture di sicurezza o le fibbie sono\ndanneggiate, sporche o modificate in altro modo.\n\n▷\nIl pretensionatore o l'arrotolatore automatico sono stati modificati.\n\n120\nOnline Edition for Part no. 01405B9DCA5 - VI/26",
+  "figures": [
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 120,
+      "fig_id": "x1-p0120-f000",
+      "type": "figure",
+      "bbox": [
+        12.17323112487793,
+        191.34024047851562,
+        197.59056091308594,
+        339.3261413574219
+      ],
+      "caption": "AVVERTENZA\nL'effetto protettivo delle cinture di sicurezza\npuò risultare limitato o del tutto assente se\nqueste ultime non vengono allacciate correttamente. Una cintura di sicurezza allacciata\nin maniera errata può causare ulteriori lesioni, per es. in caso di incidente, frenata\no nelle sterzate brusche. Sussiste il pericolo\nd'infortunio e di morte. Accertarsi che le\ncinture di sicurezza siano allacciate correttamente per tutti i passeggeri.\nPer un corretto utilizzo delle cinture di sicurezza, osservare quanto segue:",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0120-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 120,
+      "fig_id": "x1-p0120-f001",
+      "type": "figure",
+      "bbox": [
+        12.173230171203613,
+        62.85432434082031,
+        197.59056091308594,
+        188.8402557373047
+      ],
+      "caption": "AVVERTENZA\nSe la stessa cintura di sicurezza è allacciata a\npiù persone, l'effetto protettivo della cintura\ndi sicurezza non è più garantito. Sussiste\nil pericolo d'infortunio e di morte. Allacciare\nsolo una persona per cintura di sicurezza.\nMai prendere in braccio lattanti o bambini ma\ntrasportarli con l'apposito sistema di ritenuta\nper bambini e assicurarli adeguatamente.\nAvvertenze di sicurezza",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0120-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 120,
+      "fig_id": "x1-p0120-f002",
+      "type": "figure",
+      "bbox": [
+        207.7637939453125,
+        43.354339599609375,
+        393.1811218261719,
+        166.02362060546875
+      ],
+      "caption": "Le cinture di sicurezza in caso di incidente\npossono subire danni non visibili. Sussiste il\npericolo d'infortunio e di morte. Non modificare e mantenere puliti le cinture di sicurezza,\nle fibbie, i pretensionatori, gli arrotolatori automatici e gli ancoraggi. In seguito a un incidente far controllare le cinture di sicurezza\nda un Centro Assistenza autorizzato, un altro Centro Assistenza qualificato o un'officina\nspecializzata.\nUtilizzo corretto delle cinture di sicurezza\nSe la stessa cintura di sicurezza è allacciata a\npiù persone, l'effetto protettivo della cintura\ndi sicurezza non è più garantito. Sussiste\nil pericolo d'infortunio e di morte. Allacciare\nsolo una persona per cintura di sicurezza.\nMai prendere in braccio lattanti o bambini ma\ntrasportarli con l'apposito sistema di ritenuta\nper bambini e assicurarli adeguatamente.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0120-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 120,
+      "fig_id": "x1-p0120-f003",
+      "type": "figure",
+      "bbox": [
+        12.17323112487793,
+        448.3120422363281,
+        197.59056091308594,
+        560.6286010742188
+      ],
+      "caption": "AVVERTENZA\nNelle seguenti situazioni, l'effetto protettivo\ndella cintura può essere limitato o assente:\n▷\nSe le cinture di sicurezza o le fibbie sono\ndanneggiate, sporche o modificate in altro modo.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0120-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 120,
+      "fig_id": "x1-p0120-f004",
+      "type": "figure",
+      "bbox": [
+        12.17323112487793,
+        341.82611083984375,
+        197.59056091308594,
+        445.81201171875
+      ],
+      "caption": "AVVERTENZA\nSe lo schienale posteriore non è bloccato non\nè garantito l'effetto protettivo della cintura di\nsicurezza centrale. Sussiste il pericolo d'infortunio e di morte. Se si utilizza la cintura di\nsicurezza centrale, bloccare lo schienale posteriore più largo.\n▷\nNon sfregare la cintura di sicurezza su spigoli affilati, non farla passare o bloccarla\nsopra oggetti rigidi o fragili.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0120-f004.png",
+      "table": ""
+    },
+    {
+      "doc_id": "x1",
+      "doc_title": "BMW X1",
+      "brand": "BMW",
+      "category": "SUV",
+      "edition": "0d5e98a3d899ad22",
+      "page": 120,
+      "fig_id": "x1-p0120-f005",
+      "type": "figure",
+      "bbox": [
+        15.833532333374023,
+        10.314493179321289,
+        29.34623146057129,
+        25.618492126464844
+      ],
+      "caption": "Azionamento\nSedili, specchietti e volante\nAvvertenze di sicurezza\nSe la stessa cintura di sicurezza è allacciata a\npiù persone, l'effetto protettivo della cintura\ndi sicurezza non è più garantito. Sussiste\nil pericolo d'infortunio e di morte. Allacciare\nsolo una persona per cintura di sicurezza.\nMai prendere in braccio lattanti o bambini ma\ntrasportarli con l'apposito sistema di ritenuta\nper bambini e assicurarli adeguatamente.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\0d5e98a3d899ad22-auto-v1\\x1-p0120-f005.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

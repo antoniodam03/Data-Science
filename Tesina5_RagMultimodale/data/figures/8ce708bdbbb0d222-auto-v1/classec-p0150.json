@@ -1,0 +1,126 @@
+{
+  "doc_id": "classec",
+  "doc_title": "Mercedes Classe C",
+  "brand": "Mercedes",
+  "category": "Berlina",
+  "edition": "8ce708bdbbb0d222",
+  "page": 150,
+  "text": "Classe C Berlina - Istruzioni d'uso\n\nProtezione degli occupanti\nInformazioni importanti in breve\n\nR\nAssicurarsi che non siano presenti altre persone, animali e oggetti tra\nl'occupante del veicolo e l'airbag\n\n&\nAVVERTENZA\nPericolo di lesioni o di morte in caso di cintura di sicurezza non\nallacciata in modo corretto\n\nR\nIl conducente deve attenersi alle informazioni relative alla corretta posizione di seduta del conducente (/ pagina 246).\n\nSe non è allacciata in modo corretto, la cintura di sicurezza non è in\ngrado di svolgere la funzione protettiva prevista.\n\nAfferrare il volante solo dalla corona del volante. In questo modo l'airbag\nlato guida può aprirsi senza ostacoli.\n\nR\nAssumere una postura quasi eretta, con le natiche il più indietro possibile nello spazio tra il cuscino del sedile e lo schienale.\n\nInoltre una cintura di sicurezza non allacciata correttamente può causare lesioni, adesempio in caso di incidente, brusche frenate o improvvisi cambi di direzione.\n\nIn questo modo la schiena aderisce il più possibile all'intera superficie\ndello schienale del sedile.\n\n#\nAssicurarsi sempre che tutti gli occupanti del veicolo abbiano\nallacciato correttamente la cintura di sicurezza e siano seduti\ncorrettamente.\n\nR\nDurante la marcia non piegarsi in avanti né appoggiarsi alla porta o al\nfinestrino laterale. In caso contrario ci si trova nella zona di apertura\ndegli airbag.\n\nR\nSedersi possibilmente in modo che i piedi poggino a terra. Le cosce\ndevono essere sostenute facilmente dal cuscino del sedile.\n\n&\nAVVERTENZA\nPericolo di lesioni o di morte senza sistemi di ritenuta supplementari per persone di bassa statura\n\nNon appoggiare adesempio i piedi sulla plancia. In caso contrario i piedi\nsi trovano nella zona di apertura dell'airbag.\n\nR\nAllacciare correttamente la cintura di sicurezza (/ pagina 150).\n\nLe persone di statura inferiore a 1,50 m non sono in grado di allacciare\ncorrettamente la cintura di sicurezza senza idonei sistemi di ritenuta\nsupplementari.\n\nAvvertenze relative al corretto posizionamento della cintura di sicurezza\n\n#\nLe persone di statura inferiore a 1,50 m devono essere sempre\nassicurate mediante idonei sistemi di ritenuta supplementari.\n\nAllacciare sempre correttamente la cintura di sicurezza prima di iniziare la\nmarcia. Solo se allacciata correttamente, la cintura di sicurezza è in grado di\ngarantire la protezione supplementare prevista.\n\nPrestare attenzione alle informazioni relative alla corretta posizione di seduta e\npostura (/ pagina 149).\n\nOGNI OCCUPANTE DEVE ACCERTARSI IN PARTICOLARE DI PRESTARE \nATTENZIONE ALLE SEGUENTI AVVERTENZE:\n\nR\nLa cintura di sicurezza deve essere non attorcigliata.\n\nF206 0176 06",
+  "figures": [
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 150,
+      "fig_id": "classec-p0150-f000",
+      "type": "figure",
+      "bbox": [
+        426.44390869140625,
+        88.0,
+        783.8887939453125,
+        289.3891296386719
+      ],
+      "caption": "&\nAVVERTENZA\nPericolo di lesioni o di morte in caso di cintura di sicurezza non\nallacciata in modo corretto\nSe non è allacciata in modo corretto, la cintura di sicurezza non è in\ngrado di svolgere la funzione protettiva prevista.\nInoltre una cintura di sicurezza non allacciata correttamente può causare lesioni, adesempio in caso di incidente, brusche frenate o improvvisi cambi di direzione.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0150-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 150,
+      "fig_id": "classec-p0150-f001",
+      "type": "figure",
+      "bbox": [
+        426.44390869140625,
+        295.3897705078125,
+        783.8887939453125,
+        446.45831298828125
+      ],
+      "caption": "&\nAVVERTENZA\nPericolo di lesioni o di morte senza sistemi di ritenuta supplementari per persone di bassa statura\nLe persone di statura inferiore a 1,50 m non sono in grado di allacciare\ncorrettamente la cintura di sicurezza senza idonei sistemi di ritenuta\nsupplementari.\n#\nLe persone di statura inferiore a 1,50 m devono essere sempre\nassicurate mediante idonei sistemi di ritenuta supplementari.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0150-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 150,
+      "fig_id": "classec-p0150-f002",
+      "type": "figure",
+      "bbox": [
+        0.0,
+        0.0,
+        621.2269897460938,
+        66.84612274169922
+      ],
+      "caption": "Classe C Berlina - Istruzioni d'uso\nProtezione degli occupanti\nInformazioni importanti in breve\nR\nAssicurarsi che non siano presenti altre persone, animali e oggetti tra\nl'occupante del veicolo e l'airbag",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0150-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 150,
+      "fig_id": "classec-p0150-f003",
+      "type": "figure",
+      "bbox": [
+        782.0,
+        18.0,
+        820.0,
+        56.0
+      ],
+      "caption": "&\nAVVERTENZA\nPericolo di lesioni o di morte in caso di cintura di sicurezza non\nallacciata in modo corretto",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0150-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 150,
+      "fig_id": "classec-p0150-f004",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        512.740478515625,
+        824.94580078125,
+        538.672119140625
+      ],
+      "caption": "OGNI OCCUPANTE DEVE ACCERTARSI IN PARTICOLARE DI PRESTARE \nATTENZIONE ALLE SEGUENTI AVVERTENZE:\nPrestare attenzione alle informazioni relative alla corretta posizione di seduta e\npostura (/ pagina 149).",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0150-f004.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 150,
+      "fig_id": "classec-p0150-f005",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        552.7401733398438,
+        824.94580078125,
+        578.6718139648438
+      ],
+      "caption": "OGNI OCCUPANTE DEVE ACCERTARSI IN PARTICOLARE DI PRESTARE \nATTENZIONE ALLE SEGUENTI AVVERTENZE:\nPrestare attenzione alle informazioni relative alla corretta posizione di seduta e\npostura (/ pagina 149).",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0150-f005.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

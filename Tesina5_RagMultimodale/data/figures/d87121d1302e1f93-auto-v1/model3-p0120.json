@@ -1,0 +1,107 @@
+{
+  "doc_id": "model3",
+  "doc_title": "Tesla Model 3",
+  "brand": "Tesla",
+  "category": "Berlina",
+  "edition": "d87121d1302e1f93",
+  "page": 120,
+  "text": "Traino e accessori\n\nNOTA: Se il gancio non si blocca nell'alloggiamento, \ntirandolo verso il basso cade.\n\n7. Ruotare la chiave in modo tale che le frecce siano allineate \nall'icona di \"blocco\" sul cilindro di bloccaggio.\n\n8. Rimuovere la chiave e conservarla in un posto sicuro \n(preferibilmente all'interno del veicolo).\n\nNOTA: La chiave può essere rimossa solo se il gancio è \nbloccato. Ciò indica che il collegamento è stato eseguito \ncorrettamente. Non utilizzare il gancio senza rimuovere la \nchiave.\n\nNOTA: Tesla raccomanda di prendere nota del codice \ndella chiave. Tale codice è indispensabile in caso di \nsmarrimento della chiave, per poterne ordinare una nuova.\n\nNOTA: Il gancio di traino è fissato alla scocca del veicolo \nmediante 6 bulloni.\n\nAVVERTENZA: Per trainare un rimorchio utilizzare il \ngancio di traino della Model 3. Non tentare mai di \napplicare un tipo diverso di gancio di traino.\n\nNOTA: Quando si attraversa l'acqua alta, il coperchio \nparapolvere potrebbe aprirsi per evitare l'accumulo di \npressione. Quando il veicolo è parcheggiato in un'area sicura, \nrichiudere il coperchio parapolvere.\n\nNOTA: Collegare sempre catene di sicurezza durante il traino. \nIncrociare la catene sotto il timone di traino e agganciarle agli \nappositi occhielli per garantire che il carico del rimorchio sia \nfissato in sicurezza.\n\nScollegamento del gancio di traino\n\nNOTA: Lo sbalzo posteriore massimo consentito per il punto \ndi accoppiamento è di 1.053 mm.\n\nDopo il traino, rimuovere il gancio:\n\nPer montare il gancio di traino:\n\n1. Inserire la chiave e ruotarla per allinearne il lato superiore \nalla posizione di \"sblocco\".\n\n1. Model 3 dispone di due clip a pressione che fissano il \ncoperchio parapolvere al veicolo. Utilizzare un oggetto \nsottile, come un cacciavite a lama piatta, per ruotare e far \nleva per aprire le clip. Rimuovere il coperchio parapolvere \ne riporlo in un luogo sicuro.\n\n2. Mantenendo fermo il lato inferiore del gancio, per evitare \nche cada a terra, estrarre il cilindro di bloccaggio di \ncirca 0,5 cm e ruotarlo in senso orario finché l'icona di \n\"blocco\" non si trova in alto. A questo punto, il cilindro \ndi bloccaggio è bloccato in posizione \"aperta\" e il gancio \nfuoriesce dall'alloggiamento.\n\n2. Inserire la chiave nel cilindro di bloccaggio del gancio e \nruotare il cilindro in modo tale da allineare il lato superiore \ndella chiave alla posizione \"aperta\".\n\nAVVERTENZA: Prestare particolare attenzione \nmentre si ruota il cilindro di bloccaggio. Se \nnon si blocca in posizione \"aperta\", si ritrae \nautomaticamente nella posizione \"chiusa\" originaria \ne può intrappolare le dita.\n\n3. Estrarre il cilindro di bloccaggio dall'adattatore di circa \n0,5 cm, quindi ruotare in senso orario finché l'icona di \n\"sblocco\" non si trova sulla parte superiore del cilindro di \nbloccaggio.\n\n3. Rimontare il coperchio parapolvere sull'alloggiamento del \ngancio per evitare che vi si accumuli sporcizia facendo \nscattare in posizione le clip a pressione.\n\nAVVERTENZA: Prestare particolare attenzione \nmentre si ruota il cilindro di bloccaggio. Se \nnon si blocca in posizione \"aperta\", si ritrae \nautomaticamente nella posizione \"chiusa\" originaria \ne può intrappolare le dita.\n\n4. Chiudere il coperchio parapolvere sul cilindro di \nbloccaggio del gancio e riporre il gancio in un luogo \nsicuro.\n\n4. Afferrare saldamente il gancio dalla parte \ninferiore e allinearlo alle sfinestrature corrispondenti \nsull'alloggiamento.\n\nNOTA: Per proteggere il gancio, ingrassarne la superficie \na intervalli regolari con grasso privo di resina.\n\nNOTA: Non tenere fermo il cilindro di bloccaggio ma \nlasciarlo ruotare liberamente.\n\nCollegamenti elettrici\n\n5. Premere il gancio nel relativo alloggiamento finché il \ncilindro di bloccaggio non ruota in senso antiorario \nbloccandosi automaticamente in posizione \"chiusa\".\n\nIn base alle normative, tutti i rimorchi devono essere \nequipaggiati con luci posteriori, luci dei freni, luci laterali e \nindicatori di direzione. Per alimentare le luci del rimorchio, \nsulla maggior parte dei rimorchi è presente un connettore \na 13 pin incorporato accanto ai connettori del supporto del \ngancio di traino. È responsabilità del conducente garantire\n\n6. Verificare che il gancio sia inserito a fondo \nnell'alloggiamento tirandolo verso il basso. Il gancio non \ndeve cadere mentre si tira verso il basso.\n\n118\nMODEL 3 Manuale d'uso",
+  "figures": [
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 120,
+      "fig_id": "model3-p0120-f000",
+      "type": "figure",
+      "bbox": [
+        34.0,
+        60.0,
+        292.0,
+        250.48947143554688
+      ],
+      "caption": "Traino e accessori\nAVVERTENZA: Per trainare un rimorchio utilizzare il \ngancio di traino della Model 3. Non tentare mai di \napplicare un tipo diverso di gancio di traino.\n7. Ruotare la chiave in modo tale che le frecce siano allineate \nall'icona di \"blocco\" sul cilindro di bloccaggio.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0120-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 120,
+      "fig_id": "model3-p0120-f001",
+      "type": "figure",
+      "bbox": [
+        38.5,
+        26.80000114440918,
+        64.0999984741211,
+        52.400001525878906
+      ],
+      "caption": "Traino e accessori",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0120-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 120,
+      "fig_id": "model3-p0120-f002",
+      "type": "figure",
+      "bbox": [
+        34.0,
+        253.69464111328125,
+        56.0,
+        271.19464111328125
+      ],
+      "caption": "AVVERTENZA: Per trainare un rimorchio utilizzare il \ngancio di traino della Model 3. Non tentare mai di \napplicare un tipo diverso di gancio di traino.\nNOTA: Collegare sempre catene di sicurezza durante il traino. \nIncrociare la catene sotto il timone di traino e agganciarle agli \nappositi occhielli per garantire che il carico del rimorchio sia \nfissato in sicurezza.\nNOTA: Lo sbalzo posteriore massimo consentito per il punto \ndi accoppiamento è di 1.053 mm.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0120-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 120,
+      "fig_id": "model3-p0120-f003",
+      "type": "figure",
+      "bbox": [
+        47.5,
+        538.4544067382812,
+        69.5,
+        555.9544067382812
+      ],
+      "caption": "3. Estrarre il cilindro di bloccaggio dall'adattatore di circa \n0,5 cm, quindi ruotare in senso orario finché l'icona di \n\"sblocco\" non si trova sulla parte superiore del cilindro di \nbloccaggio.\nAVVERTENZA: Prestare particolare attenzione \nmentre si ruota il cilindro di bloccaggio. Se \nnon si blocca in posizione \"aperta\", si ritrae \nautomaticamente nella posizione \"chiusa\" originaria \ne può intrappolare le dita.\n4. Afferrare saldamente il gancio dalla parte \ninferiore e allinearlo alle sfinestrature corrispondenti \nsull'alloggiamento.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0120-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 120,
+      "fig_id": "model3-p0120-f004",
+      "type": "figure",
+      "bbox": [
+        315.5,
+        472.59991455078125,
+        337.5,
+        490.09991455078125
+      ],
+      "caption": "2. Mantenendo fermo il lato inferiore del gancio, per evitare \nche cada a terra, estrarre il cilindro di bloccaggio di \ncirca 0,5 cm e ruotarlo in senso orario finché l'icona di \n\"blocco\" non si trova in alto. A questo punto, il cilindro \ndi bloccaggio è bloccato in posizione \"aperta\" e il gancio \nfuoriesce dall'alloggiamento.\nAVVERTENZA: Prestare particolare attenzione \nmentre si ruota il cilindro di bloccaggio. Se \nnon si blocca in posizione \"aperta\", si ritrae \nautomaticamente nella posizione \"chiusa\" originaria \ne può intrappolare le dita.\n2. Inserire la chiave nel cilindro di bloccaggio del gancio e \nruotare il cilindro in modo tale da allineare il lato superiore \ndella chiave alla posizione \"aperta\".",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0120-f004.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

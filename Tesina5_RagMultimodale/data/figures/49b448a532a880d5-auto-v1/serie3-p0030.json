@@ -1,0 +1,126 @@
+{
+  "doc_id": "serie3",
+  "doc_title": "BMW Serie 3",
+  "brand": "BMW",
+  "category": "Berlina",
+  "edition": "49b448a532a880d5",
+  "page": 30,
+  "text": "Guida rapida\nIn viaggio\n\nLuci e visibilità\n\nFrecce, abbaglianti, lampeggio fari\n\nFrecce\n\nPremere il tasto P.\n\nFreno di parcheggio\n\nAzionamento del freno di parcheggio\n\nTirare l'interruttore.\n\n▷\nLampeggio lento: premere la leva oltre il\npunto di resistenza.\n\nIl LED nell'interruttore e la spia di controllo nel quadro strumenti sono accesi.\n\n▷\nLampeggio ripetuto: spostare la leva leggermente verso l'alto o verso il basso.\n\nRilascio del freno di parcheggio\n\n▷\nLampeggio breve: spingere la leva fino al\npunto di resistenza e tenerla premuta per la\ndurata desiderata del lampeggio.\n\nCon la predisposizione alla marcia inserita:\n\nCon il freno premuto o la posizione P\ndella leva selettrice innestata, premere l'interruttore.\n\nAbbaglianti, lampeggio abbaglianti\n\nIl LED e la spia di controllo si spengono.\n\nIl freno di parcheggio viene rilasciato.\n\nParcheggio\n\nAssicurarsi che il freno di parcheggio sia inserito.\n\nSpingere la leva in avanti o tirarla indietro.\n\n▷\nAbbaglianti ON, freccia 1.\n\nGli abbaglianti si accendono se la luce\nanabbagliante è accesa.\n\n▷\nAbbaglianti OFF/lampeggio abbaglianti,\nfreccia 2.\n\n30\nOnline Edition for Part no. 01405B73896 - VI/25",
+  "figures": [
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 30,
+      "fig_id": "serie3-p0030-f000",
+      "type": "figure",
+      "bbox": [
+        207.7637939453125,
+        336.05462646484375,
+        393.20379638671875,
+        436.5346374511719
+      ],
+      "caption": "Spingere la leva in avanti o tirarla indietro.\nAbbaglianti, lampeggio abbaglianti\n▷\nAbbaglianti ON, freccia 1.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0030-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 30,
+      "fig_id": "serie3-p0030-f001",
+      "type": "figure",
+      "bbox": [
+        12.173230171203613,
+        44.204322814941406,
+        197.6132354736328,
+        144.684326171875
+      ],
+      "caption": "Premere il tasto P.\nLuci e visibilità\nFrecce",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0030-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 30,
+      "fig_id": "serie3-p0030-f002",
+      "type": "figure",
+      "bbox": [
+        207.7637939453125,
+        115.9720230102539,
+        393.20379638671875,
+        216.4520263671875
+      ],
+      "caption": "▷\nLampeggio lento: premere la leva oltre il\npunto di resistenza.\nFrecce\nAzionamento del freno di parcheggio",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0030-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 30,
+      "fig_id": "serie3-p0030-f003",
+      "type": "figure",
+      "bbox": [
+        12.173230171203613,
+        216.62156677246094,
+        40.1732292175293,
+        244.62156677246094
+      ],
+      "caption": "Tirare l'interruttore.\nIl LED nell'interruttore e la spia di controllo nel quadro strumenti sono accesi.\nAzionamento del freno di parcheggio",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0030-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 30,
+      "fig_id": "serie3-p0030-f004",
+      "type": "figure",
+      "bbox": [
+        12.173230171203613,
+        285.6215515136719,
+        40.1732292175293,
+        313.6215515136719
+      ],
+      "caption": "Con il freno premuto o la posizione P\ndella leva selettrice innestata, premere l'interruttore.\nCon la predisposizione alla marcia inserita:\nRilascio del freno di parcheggio",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0030-f004.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 30,
+      "fig_id": "serie3-p0030-f005",
+      "type": "figure",
+      "bbox": [
+        16.177431106567383,
+        11.216060638427734,
+        29.677230834960938,
+        24.71636199951172
+      ],
+      "caption": "Guida rapida\nIn viaggio",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0030-f005.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

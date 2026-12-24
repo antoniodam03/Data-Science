@@ -1,0 +1,126 @@
+{
+  "doc_id": "classec",
+  "doc_title": "Mercedes Classe C",
+  "brand": "Mercedes",
+  "category": "Berlina",
+  "edition": "8ce708bdbbb0d222",
+  "page": 85,
+  "text": "Classe C Berlina - Istruzioni d'uso\n\nAvviamento rapido e suggerimenti\nSoccorso in caso di guasto\n\nAvvertenze relative ai pneumatici danneggiati\n\n*\nAVVERTENZA\nDanneggiamento o anomalie di funzionamento causati dall'umidità\n\n&\nAVVERTENZA\nPericolo di incidenti a causa di ruote sgonfie\n\nL'umidità può provocare anomalie di funzionamento o danni all'impianto\nelettrico.\n\nUna ruota sgonfia compromette sensibilmente le caratteristiche di marcia nonché la manovrabilità‑ ed il comportamento di frenata.\n\n#\nSe la scatola fusibili è aperta, assicurarsi che al suo interno\nnon possa penetrare umidità.\n\nPneumatici senza caratteristiche \"run-flat\":\n\n#\nDurante la chiusura della scatola fusibili assicurarsi che la\nguarnizione di tenuta del coperchio aderisca correttamente\nalla scatola fusibili.\n\n#\nNon viaggiare con una ruota sgonfia.\n\n#\nSostituire immediatamente la ruota sgonfia con il ruotino‑ o\ncon la ruota di scorta oppure recarsi presso un'officina specializzata qualificata.\n\nSe il fusibile impiegato si brucia nuovamente, far accertare ed eliminare la\ncausa in un'officina qualificata.\n\nPneumatici run flat:\n\nPRIMA DI ESEGUIRE LA SOSTITUZIONE DEI FUSIBILI VERIFICARE \nQUANTO SEGUE:\n\n#\nAttenersi alle informazioni e alle avvertenze sui pneumatici\nMOExtended (pneumatici run flat).\n\nR\nIl veicolo è assicurato contro gli spostamenti accidentali.\n\nR\nTutte le utenze elettriche sono disattivate.\n\nR\nIl veicolo è spento.\n\nA SECONDA DELLA DOTAZIONE DEL VEICOLO, IN CASO DI PNEUMATICO \nDANNEGGIATO SONO DISPONIBILI LE SEGUENTI OPZIONI:\n\nI FUSIBILI SONO DISTRIBUITI IN VARIE SCATOLE FUSIBILI:\n\nR\nVeicoli con pneumatici MOExtended: è possibile proseguire limitatamente la marcia. Attenersi alle avvertenze relative ai pneumatici\nMOExtended (pneumatici run flat) (/ pagina 803).\n\nR\nscatola fusibili nel vano motore, lato guida (/ pagina 827)\n\nR\nscatola fusibili sulla plancia, lato guida (/ pagina 828)\n\nR\nVeicoli con kit TIREFIT: i pneumatici possono essere sigillati in modo\nda proseguire limitatamente la marcia. A tal fine utilizzare il kit TIREFIT\n(/ pagina 804).\n\nR\nscatola fusibili nel vano piedi lato passeggero (/ pagina 828)\n\nR\nscatola fusibili nel bagagliaio (/ pagina 829)\n\nR\nVeicoli con Mercedes me connect: in caso di pneumatico danneggiato\nè possibile effettuare una chiamata per il soccorso stradale tramite il\ngruppo di comandi sul tetto (/ pagina 732).\n\nF206 0176 06",
+  "figures": [
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 85,
+      "fig_id": "classec-p0085-f000",
+      "type": "figure",
+      "bbox": [
+        426.44390869140625,
+        117.98064422607422,
+        783.8887939453125,
+        372.81231689453125
+      ],
+      "caption": "&\nAVVERTENZA\nPericolo di incidenti a causa di ruote sgonfie\nUna ruota sgonfia compromette sensibilmente le caratteristiche di marcia nonché la manovrabilità‑ ed il comportamento di frenata.\nPneumatici senza caratteristiche \"run-flat\":",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0085-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 85,
+      "fig_id": "classec-p0085-f001",
+      "type": "figure",
+      "bbox": [
+        43.000003814697266,
+        88.0,
+        400.4448547363281,
+        262.5091247558594
+      ],
+      "caption": "*\nAVVERTENZA\nDanneggiamento o anomalie di funzionamento causati dall'umidità\nL'umidità può provocare anomalie di funzionamento o danni all'impianto\nelettrico.\n#\nSe la scatola fusibili è aperta, assicurarsi che al suo interno\nnon possa penetrare umidità.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0085-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 85,
+      "fig_id": "classec-p0085-f002",
+      "type": "figure",
+      "bbox": [
+        0.0,
+        0.0,
+        621.2269897460938,
+        66.84610748291016
+      ],
+      "caption": "Classe C Berlina - Istruzioni d'uso\nAvviamento rapido e suggerimenti\nSoccorso in caso di guasto\nAvvertenze relative ai pneumatici danneggiati",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0085-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 85,
+      "fig_id": "classec-p0085-f003",
+      "type": "figure",
+      "bbox": [
+        782.0,
+        18.0,
+        820.0,
+        56.0
+      ],
+      "caption": "Avvertenze relative ai pneumatici danneggiati",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0085-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 85,
+      "fig_id": "classec-p0085-f004",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        512.740478515625,
+        824.94580078125,
+        538.672119140625
+      ],
+      "caption": "R\nVeicoli con Mercedes me connect: in caso di pneumatico danneggiato\nè possibile effettuare una chiamata per il soccorso stradale tramite il\ngruppo di comandi sul tetto (/ pagina 732).\nR\nVeicoli con kit TIREFIT: i pneumatici possono essere sigillati in modo\nda proseguire limitatamente la marcia. A tal fine utilizzare il kit TIREFIT\n(/ pagina 804).\nR\nVeicoli con pneumatici MOExtended: è possibile proseguire limitatamente la marcia. Attenersi alle avvertenze relative ai pneumatici\nMOExtended (pneumatici run flat) (/ pagina 803).",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0085-f004.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 85,
+      "fig_id": "classec-p0085-f005",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        552.7401733398438,
+        824.94580078125,
+        578.6718139648438
+      ],
+      "caption": "R\nVeicoli con Mercedes me connect: in caso di pneumatico danneggiato\nè possibile effettuare una chiamata per il soccorso stradale tramite il\ngruppo di comandi sul tetto (/ pagina 732).\nR\nVeicoli con kit TIREFIT: i pneumatici possono essere sigillati in modo\nda proseguire limitatamente la marcia. A tal fine utilizzare il kit TIREFIT\n(/ pagina 804).",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0085-f005.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

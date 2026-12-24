@@ -1,0 +1,126 @@
+{
+  "doc_id": "classec",
+  "doc_title": "Mercedes Classe C",
+  "brand": "Mercedes",
+  "category": "Berlina",
+  "edition": "8ce708bdbbb0d222",
+  "page": 120,
+  "text": "Classe C Berlina - Istruzioni d'uso\n\nAvvertenze generali\nComponenti originali Mercedes-Benz\n\nComponenti originali Mercedes-Benz\n\n+\nAVVERTENZA PER LA TUTELA AMBIENTALE\nDanni ambientali a causa del mancato utilizzo di gruppi costruttivi\ndi rotazione\n\n*\nAVVERTENZA\nCompromissione della funzionalità dei sistemi di ritenuta a seguito\ndell'installazione di accessori, interventi di riparazione o di saldatura\n\nLa Mercedes‑Benz AG offre gruppi e componenti di rotazione riciclati\ndella stessa qualità dei ricambi nuovi. A tale riguardo si applica lo\nstesso diritto alla garanzia legale dei ricambi nuovi.\n\nNELLE SEGUENTI ZONE DEL VEICOLO POSSONO ESSERE INTE‐\nGRATI AIRBAG, PRETENSIONATORI O CENTRALINE DI COMANDO \nE SENSORI PER I SISTEMI DI RITENUTA:\n\n#\nUtilizzare gruppi e componenti di rotazione riciclati della\nMercedes‑Benz AG.\n\nR\nPorte\n\nR\nMontanti delle porte\n\nR\nLongheroni\n\nR\nSedili\n\nR\nPlancia\n\nR\nDisplay del conducente\n\nR\nConsolle centrale\n\nR\nTelaio laterale del tetto\n\n#\nIn tali zone non installare accessori, adesempio un sistema\naudio.\n\n#\nNon eseguire riparazioni o interventi di saldatura.\n\n#\nFar eseguire il montaggio a posteriori di accessori in un'officina\nqualificata.\n\nF206 0176 06",
+  "figures": [
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 120,
+      "fig_id": "classec-p0120-f000",
+      "type": "figure",
+      "bbox": [
+        426.44390869140625,
+        163.50363159179688,
+        783.8887939453125,
+        527.4766845703125
+      ],
+      "caption": "*\nAVVERTENZA\nCompromissione della funzionalità dei sistemi di ritenuta a seguito\ndell'installazione di accessori, interventi di riparazione o di saldatura\nNELLE SEGUENTI ZONE DEL VEICOLO POSSONO ESSERE INTE‐\nGRATI AIRBAG, PRETENSIONATORI O CENTRALINE DI COMANDO \nE SENSORI PER I SISTEMI DI RITENUTA:\nR\nPorte",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0120-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 120,
+      "fig_id": "classec-p0120-f001",
+      "type": "figure",
+      "bbox": [
+        43.000003814697266,
+        163.50363159179688,
+        400.4448547363281,
+        314.5721435546875
+      ],
+      "caption": "+\nAVVERTENZA PER LA TUTELA AMBIENTALE\nDanni ambientali a causa del mancato utilizzo di gruppi costruttivi\ndi rotazione\nLa Mercedes‑Benz AG offre gruppi e componenti di rotazione riciclati\ndella stessa qualità dei ricambi nuovi. A tale riguardo si applica lo\nstesso diritto alla garanzia legale dei ricambi nuovi.\n#\nUtilizzare gruppi e componenti di rotazione riciclati della\nMercedes‑Benz AG.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0120-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 120,
+      "fig_id": "classec-p0120-f002",
+      "type": "figure",
+      "bbox": [
+        0.0,
+        0.0,
+        621.2269897460938,
+        66.84610748291016
+      ],
+      "caption": "Classe C Berlina - Istruzioni d'uso\nAvvertenze generali\nComponenti originali Mercedes-Benz\nComponenti originali Mercedes-Benz",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0120-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 120,
+      "fig_id": "classec-p0120-f003",
+      "type": "figure",
+      "bbox": [
+        782.0,
+        18.0,
+        820.0,
+        56.0
+      ],
+      "caption": "",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0120-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 120,
+      "fig_id": "classec-p0120-f004",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        512.740478515625,
+        824.94580078125,
+        538.672119140625
+      ],
+      "caption": "#\nFar eseguire il montaggio a posteriori di accessori in un'officina\nqualificata.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0120-f004.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 120,
+      "fig_id": "classec-p0120-f005",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        552.7401733398438,
+        824.94580078125,
+        578.6718139648438
+      ],
+      "caption": "#\nFar eseguire il montaggio a posteriori di accessori in un'officina\nqualificata.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0120-f005.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

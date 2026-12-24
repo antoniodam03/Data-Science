@@ -1,0 +1,69 @@
+{
+  "doc_id": "a4",
+  "doc_title": "Audi A4",
+  "brand": "Audi",
+  "category": "Berlina",
+  "edition": "b962902274b5c43a",
+  "page": 120,
+  "text": "Alla guida\n\nPosizione di marcia P (blocco parcheggio)\n\n– R (reverse): retromarcia\n\n– N (neutral): folle\n\nPresupposto: il quadro strumenti è acceso.\n\n– D (drive): marcia in avanti\n\nNella posizione di marcia P il blocco parcheggio\nimpedisce la messa in moto involontaria della\nvettura. Il blocco parcheggio è un dispositivo che\nblocca meccanicamente il cambio.\n\nProgrammi di guida\n\nLa posizione di marcia D comprende diversi programmi di guida. Essi influenzano per es. i passaggi di marcia del cambio e il comportamento\ndel pedale dell’acceleratore.\n\n– Fermarsi e premere il pedale del freno.\n\n– Premere il tasto P 2 sulla leva selettrice.\n\n– La posizione di marcia P si evidenzia, illuminan-\n\nIl programma di guida selezionato viene visualizzato sul quadro strumenti.\n\ndosi, accanto alla leva selettrice.\n\nQuando si spegne il motore con il cambio in D o\nR, si inserisce automaticamente la posizione P. Se\nsi spegne il motore nella posizione N, dopo circa\n30 minuti viene inserita automaticamente la posizione di marcia P.\n\n– D (drive): marcia normale\n\n– E (efficiency*): marcia volta al contenimento\n\ndei consumi\n\n– S (sport): guida sportiva\n\nSelezione di una posizione di marcia\n\nSe si vuole passare dalla posizione di marcia P a D\no R, il motore deve essere in funzione.\n\nPresupposto: il quadro strumenti è acceso.\n\n– Fermarsi e premere il pedale del freno.\n\nSe non è possibile uscire da P, perché ad esempio\nla vettura è priva di corrente, potrebbe essere necessario effettuare lo sbloccaggio di emergenza\ndel blocco parcheggio ð \npag. 121.\n\n– Tenere premuto il tasto di sbloccaggio 1 sulla\n\nleva selettrice.\n\n– Per inserire la posizione di marcia immediata-\n\nmente successiva, muovere la leva selettrice in\navanti o indietro fino al primo punto di resistenza.\n\nSelezione del programma di guida\n\nPer passare dal programma di guida attuale a S e\nviceversa, spingere all’indietro la leva selettrice.\n\n– Per saltare una posizione di marcia (passando\n\nper esempio da D a R), muovere la leva selettrice oltre il punto di resistenza nella direzione\ncorrispondente.\n\nSelezionando nell’Audi drive select* la modalità\ndynamic o efficiency si attiva, rispettivamente, il\nprogramma di guida S o E. Il programma di guida\ntorna eventualmente a D una volta spento il quadro strumenti.\n\n– La posizione di marcia selezionata si evidenzia,\n\nilluminandosi, accanto alla leva selettrice.\n\nPosizione di marcia N (folle)\n\nSe nell’Audi drive select* è selezionata la modalità offroad, è possibile che il programma di guida\nS non possa essere selezionato.\n\nNella posizione di marcia N non viene trasferita\nforza alle ruote motrici. Inserire la posizione di\nmarcia N per esempio in un autolavaggio con catena trasportatrice.\n\nATTENZIONE\n\n– Prima di partire, controllare se la posizione\n\nSe durante la marcia (a una velocità superiore a 2\nkm/h) si inserisce inavvertitamente la posizione\nN, è possibile ritornare a D anche senza premere\nil pedale del freno.\n\ndi marcia desiderata è evidenziata (illuminata) accanto alla leva selettrice.\n\n– Prima di lasciarla, assicurare la vettura in\n\nmodo che non possa mettersi in movimento\nð \npag. 116.\n\nPer motivi di sicurezza, le porte della vettura non\npossono essere bloccate se il cambio è in posizione N.\n\n– Anche con il motore al minimo (con il cam-\n\nbio in una qualunque posizione diversa da P\n\n\n118",
+  "figures": [
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 120,
+      "fig_id": "a4-p0120-f000",
+      "type": "figure",
+      "bbox": [
+        209.1812286376953,
+        435.2157287597656,
+        387.96221923828125,
+        547.8187255859375
+      ],
+      "caption": "ATTENZIONE\n– Prima di partire, controllare se la posizione\ndi marcia desiderata è evidenziata (illuminata) accanto alla leva selettrice.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0120-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 120,
+      "fig_id": "a4-p0120-f001",
+      "type": "figure",
+      "bbox": [
+        163.5262451171875,
+        256.6283264160156,
+        176.37625122070312,
+        269.47833251953125
+      ],
+      "caption": "– Tenere premuto il tasto di sbloccaggio 1 sulla\n– Per inserire la posizione di marcia immediata-\nPresupposto: il quadro strumenti è acceso.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0120-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "a4",
+      "doc_title": "Audi A4",
+      "brand": "Audi",
+      "category": "Berlina",
+      "edition": "b962902274b5c43a",
+      "page": 120,
+      "fig_id": "a4-p0120-f002",
+      "type": "figure",
+      "bbox": [
+        279.8779296875,
+        123.15332794189453,
+        292.7279357910156,
+        136.00332641601562
+      ],
+      "caption": "– Premere il tasto P 2 sulla leva selettrice.\n– La posizione di marcia P si evidenzia, illuminan-\n– Fermarsi e premere il pedale del freno.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\b962902274b5c43a-auto-v1\\a4-p0120-f002.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

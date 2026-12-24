@@ -1,0 +1,50 @@
+{
+  "doc_id": "model3",
+  "doc_title": "Tesla Model 3",
+  "brand": "Tesla",
+  "category": "Berlina",
+  "edition": "d87121d1302e1f93",
+  "page": 85,
+  "text": "Retrovisori\n\nSe non si desidera il ripiegamento automatico degli \nspecchietti, toccare Comandi > Aprire specchietti quando si \nripiegano nella posizione salvata e toccare Rimuovi posizione.\n\nQuando ci si allontana dalla posizione salvata, i retrovisori \npossono aprirsi quando la velocità di guida raggiunge 6 km/h\no quando si tocca Comandi > Aprire specchietti.\n\nNOTA: I retrovisori possono ripiegarsi automaticamente se il \nveicolo torna a una posizione salvata a una velocità inferiore a \n50 km/h.\n\nNOTA: È possibile escludere la chiusura/l'apertura \nautomatica degli specchietti in qualsiasi momento (ad \nesempio, quando la Model 3 non è alimentata) allontanando \nil gruppo specchietto da sé per aprirlo o tirandolo a sé per \nchiuderlo.\n\nNOTA: Se si prevede un accumulo di ghiaccio quando \nla Model 3 è parcheggiata, disattivare il Ripiegamento \nautomatico. L'accumulo di ghiaccio può impedire l'apertura e \nla chiusura dei retrovisori esterni. Vedere Buone pratiche nei \nclimi freddi a pagina 196 per informazioni su come assicurare \nil corretto funzionamento dei retrovisori nei climi freddi.\n\nÈ possibile integrare la funzione di ripiegamento automatico \ndei retrovisori con HomeLink (vedere Garage smart a pagina \n72). Per attivarla, accedere a HomeLink > Ripiegamento \nautomatico dei retrovisori quando nelle vicinanze.\n\nSpecchietti interni\n\nSpecchietto retrovisore\n\nRegolare manualmente lo specchietto retrovisore. Quando il \nveicolo ha la marcia avanti innestata o è in folle, i retrovisori \nsi regolano automaticamente sull'impostazione di scarsa \nilluminazione in base all'ora del giorno (ad esempio, per la \nguida notturna).\n\nSpecchietti di cortesia\n\nPer mostrare e illuminare lo specchietto di cortesia, \nabbassare l'aletta parasole, quindi usare la linguetta per \nabbassare la copertura dello specchietto. Dopo aver chiuso \nla copertura dello specchietto, la luce si spegne.\n\nGuida\n83",
+  "figures": [
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 85,
+      "fig_id": "model3-p0085-f000",
+      "type": "figure",
+      "bbox": [
+        52.0,
+        577.6998291015625,
+        310.0,
+        702.6840209960938
+      ],
+      "caption": "Per mostrare e illuminare lo specchietto di cortesia, \nabbassare l'aletta parasole, quindi usare la linguetta per \nabbassare la copertura dello specchietto. Dopo aver chiuso \nla copertura dello specchietto, la luce si spegne.\nSpecchietti di cortesia\nGuida\n83",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0085-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 85,
+      "fig_id": "model3-p0085-f001",
+      "type": "figure",
+      "bbox": [
+        547.9000244140625,
+        26.80000114440918,
+        573.5,
+        52.400001525878906
+      ],
+      "caption": "Retrovisori",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0085-f001.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

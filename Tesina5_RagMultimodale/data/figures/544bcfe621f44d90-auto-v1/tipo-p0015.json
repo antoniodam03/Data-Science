@@ -1,0 +1,316 @@
+{
+  "doc_id": "tipo",
+  "doc_title": "Fiat Tipo",
+  "brand": "Fiat",
+  "category": "Berlina",
+  "edition": "544bcfe621f44d90",
+  "page": 15,
+  "text": "PORTE\n\nAVVERTENZA L'azionamento della\nmaniglia delle porte anteriori provoca lo\nsblocco di tutte le porte e del portellone\nposteriore.\n\nse il blocco persiste, riprovare con le\naltre chiavi in dotazione. Se non fosse\ncomunque possibile avviare il motore,\nrivolgersi alla Rete Assistenziale Fiat.\n\nBLOCCO / SBLOCCO\nPORTE DALL'INTERNO\n\nAccensione della spia durante la\nmarcia\n\nBLOCCO / SBLOCCO\nPORTE DALL'ESTERNO\n\nBlocco automatico in movimento\n(ove presente)\nSe tutte le porte sono correttamente\nchiuse verranno bloccate\nautomaticamente al superamento della\nvelocità di 20 km/h (funzione\n\"Autoclose\").\n\nSe il simbolo\nviene visualizzato\ndurante la marcia, significa che il\nsistema sta effettuando un'autodiagnosi\n(dovuto ad esempio ad un calo di\ntensione).\n\nBlocco porte dall’esterno\nCon porte chiuse premere il pulsante\n\n\" FIAT\" sulla chiave, oppure inserire\ne ruotare l’inserto metallico della stessa\nnella serratura della porta lato\nguidatore.\n\nSe la visualizzazione permane,\nrivolgersi alla Rete Assistenziale Fiat.\n\nBlocco/sblocco manuale\nPremere il pulsante mostrato in\nfig. 7 sulla mostrina centrale plancia.\n\n7)\n\n2) 3)\n\nSblocco porte dall’esterno\nPremere il pulsante\nsulla chiave\noppure inserire e ruotare l’inserto\nmetallico della stessa nella serratura\ndella porta lato guidatore.\n\nDISPOSITIVO SICUREZZA\nBAMBINI\n\n8) 9)\n\nImpedisce l'apertura delle porte\nposteriori dall'interno.\nIl dispositivo 2 fig. 8 è inseribile solo a\nporte aperte:\n\n7\nP2000022-000-000\n\nLED sul pulsante acceso: porte\nbloccate.\nLED sul pulsante spento: porte\nsbloccate.\n\n13",
+  "figures": [
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 15,
+      "fig_id": "tipo-p0015-f000",
+      "type": "figure",
+      "bbox": [
+        195.9040069580078,
+        197.1640167236328,
+        354.7760009765625,
+        304.85601806640625
+      ],
+      "caption": "7\nP2000022-000-000\nBlocco/sblocco manuale\nPremere il pulsante mostrato in\nfig. 7 sulla mostrina centrale plancia.\nSblocco porte dall’esterno\nPremere il pulsante\nsulla chiave\noppure inserire e ruotare l’inserto\nmetallico della stessa nella serratura\ndella porta lato guidatore.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0015-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 15,
+      "fig_id": "tipo-p0015-f001",
+      "type": "figure",
+      "bbox": [
+        531.5910034179688,
+        190.60400390625,
+        578.9409790039062,
+        220.6439971923828
+      ],
+      "caption": "Sblocco porte dall’esterno\nPremere il pulsante\nsulla chiave\noppure inserire e ruotare l’inserto\nmetallico della stessa nella serratura\ndella porta lato guidatore.\nDISPOSITIVO SICUREZZA\nBAMBINI\n\" FIAT\" sulla chiave, oppure inserire\ne ruotare l’inserto metallico della stessa\nnella serratura della porta lato\nguidatore.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0015-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 15,
+      "fig_id": "tipo-p0015-f002",
+      "type": "figure",
+      "bbox": [
+        541.6199951171875,
+        350.3789978027344,
+        576.35400390625,
+        390.1449890136719
+      ],
+      "caption": "13\nImpedisce l'apertura delle porte\nposteriori dall'interno.\nIl dispositivo 2 fig. 8 è inseribile solo a\nporte aperte:",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0015-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 15,
+      "fig_id": "tipo-p0015-f003",
+      "type": "figure",
+      "bbox": [
+        533.677978515625,
+        272.51898193359375,
+        576.5970458984375,
+        303.4210205078125
+      ],
+      "caption": "Impedisce l'apertura delle porte\nposteriori dall'interno.\nIl dispositivo 2 fig. 8 è inseribile solo a\nporte aperte:\nDISPOSITIVO SICUREZZA\nBAMBINI\nSblocco porte dall’esterno\nPremere il pulsante\nsulla chiave\noppure inserire e ruotare l’inserto\nmetallico della stessa nella serratura\ndella porta lato guidatore.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0015-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 15,
+      "fig_id": "tipo-p0015-f004",
+      "type": "figure",
+      "bbox": [
+        533.8040161132812,
+        67.22801208496094,
+        575.3179931640625,
+        98.71200561523438
+      ],
+      "caption": "Blocco porte dall’esterno\nCon porte chiuse premere il pulsante\nBLOCCO / SBLOCCO\nPORTE DALL'ESTERNO\nAVVERTENZA L'azionamento della\nmaniglia delle porte anteriori provoca lo\nsblocco di tutte le porte e del portellone\nposteriore.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0015-f004.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 15,
+      "fig_id": "tipo-p0015-f005",
+      "type": "figure",
+      "bbox": [
+        532.9500122070312,
+        27.16201400756836,
+        576.3580322265625,
+        54.98699188232422
+      ],
+      "caption": "AVVERTENZA L'azionamento della\nmaniglia delle porte anteriori provoca lo\nsblocco di tutte le porte e del portellone\nposteriore.\nBLOCCO / SBLOCCO\nPORTE DALL'ESTERNO\nBlocco porte dall’esterno\nCon porte chiuse premere il pulsante",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0015-f005.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 15,
+      "fig_id": "tipo-p0015-f006",
+      "type": "figure",
+      "bbox": [
+        532.9500122070312,
+        232.92298889160156,
+        574.260986328125,
+        261.5220031738281
+      ],
+      "caption": "DISPOSITIVO SICUREZZA\nBAMBINI\nSblocco porte dall’esterno\nPremere il pulsante\nsulla chiave\noppure inserire e ruotare l’inserto\nmetallico della stessa nella serratura\ndella porta lato guidatore.\nImpedisce l'apertura delle porte\nposteriori dall'interno.\nIl dispositivo 2 fig. 8 è inseribile solo a\nporte aperte:",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0015-f006.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 15,
+      "fig_id": "tipo-p0015-f007",
+      "type": "figure",
+      "bbox": [
+        534.780029296875,
+        150.6599884033203,
+        575.7510375976562,
+        179.11399841308594
+      ],
+      "caption": "\" FIAT\" sulla chiave, oppure inserire\ne ruotare l’inserto metallico della stessa\nnella serratura della porta lato\nguidatore.\nSblocco porte dall’esterno\nPremere il pulsante\nsulla chiave\noppure inserire e ruotare l’inserto\nmetallico della stessa nella serratura\ndella porta lato guidatore.\nBlocco porte dall’esterno\nCon porte chiuse premere il pulsante",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0015-f007.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 15,
+      "fig_id": "tipo-p0015-f008",
+      "type": "figure",
+      "bbox": [
+        536.5719604492188,
+        313.427001953125,
+        568.9940185546875,
+        344.9750061035156
+      ],
+      "caption": "Impedisce l'apertura delle porte\nposteriori dall'interno.\nIl dispositivo 2 fig. 8 è inseribile solo a\nporte aperte:\n13\nDISPOSITIVO SICUREZZA\nBAMBINI",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0015-f008.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 15,
+      "fig_id": "tipo-p0015-f009",
+      "type": "figure",
+      "bbox": [
+        539.0350341796875,
+        108.48499298095703,
+        572.2330322265625,
+        139.20199584960938
+      ],
+      "caption": "\" FIAT\" sulla chiave, oppure inserire\ne ruotare l’inserto metallico della stessa\nnella serratura della porta lato\nguidatore.\nBlocco porte dall’esterno\nCon porte chiuse premere il pulsante\nBLOCCO / SBLOCCO\nPORTE DALL'ESTERNO",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0015-f009.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 15,
+      "fig_id": "tipo-p0015-f010",
+      "type": "figure",
+      "bbox": [
+        196.5909881591797,
+        37.52200698852539,
+        225.24600219726562,
+        49.567012786865234
+      ],
+      "caption": "BLOCCO / SBLOCCO\nPORTE DALL'INTERNO\nPORTE\nse il blocco persiste, riprovare con le\naltre chiavi in dotazione. Se non fosse\ncomunque possibile avviare il motore,\nrivolgersi alla Rete Assistenziale Fiat.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0015-f010.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 15,
+      "fig_id": "tipo-p0015-f011",
+      "type": "figure",
+      "bbox": [
+        88.9959945678711,
+        85.0999984741211,
+        107.87699890136719,
+        100.00299835205078
+      ],
+      "caption": "Accensione della spia durante la\nmarcia\nSe il simbolo\nviene visualizzato\ndurante la marcia, significa che il\nsistema sta effettuando un'autodiagnosi\n(dovuto ad esempio ad un calo di\ntensione).\nse il blocco persiste, riprovare con le\naltre chiavi in dotazione. Se non fosse\ncomunque possibile avviare il motore,\nrivolgersi alla Rete Assistenziale Fiat.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0015-f011.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 15,
+      "fig_id": "tipo-p0015-f012",
+      "type": "figure",
+      "bbox": [
+        529.7350463867188,
+        365.4029846191406,
+        542.1260375976562,
+        386.67498779296875
+      ],
+      "caption": "13\nImpedisce l'apertura delle porte\nposteriori dall'interno.\nIl dispositivo 2 fig. 8 è inseribile solo a\nporte aperte:",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0015-f012.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 15,
+      "fig_id": "tipo-p0015-f013",
+      "type": "figure",
+      "bbox": [
+        364.0840148925781,
+        171.364013671875,
+        378.885009765625,
+        185.87600708007812
+      ],
+      "caption": "2) 3)\nSblocco porte dall’esterno\nPremere il pulsante\nsulla chiave\noppure inserire e ruotare l’inserto\nmetallico della stessa nella serratura\ndella porta lato guidatore.\n\" FIAT\" sulla chiave, oppure inserire\ne ruotare l’inserto metallico della stessa\nnella serratura della porta lato\nguidatore.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0015-f013.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 15,
+      "fig_id": "tipo-p0015-f014",
+      "type": "figure",
+      "bbox": [
+        364.0840148925781,
+        157.44400024414062,
+        378.885009765625,
+        171.89599609375
+      ],
+      "caption": "7)\n\" FIAT\" sulla chiave, oppure inserire\ne ruotare l’inserto metallico della stessa\nnella serratura della porta lato\nguidatore.\nSblocco porte dall’esterno\nPremere il pulsante\nsulla chiave\noppure inserire e ruotare l’inserto\nmetallico della stessa nella serratura\ndella porta lato guidatore.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0015-f014.png",
+      "table": ""
+    },
+    {
+      "doc_id": "tipo",
+      "doc_title": "Fiat Tipo",
+      "brand": "Fiat",
+      "category": "Berlina",
+      "edition": "544bcfe621f44d90",
+      "page": 15,
+      "fig_id": "tipo-p0015-f015",
+      "type": "figure",
+      "bbox": [
+        364.0840148925781,
+        269.04400634765625,
+        378.885009765625,
+        283.4960021972656
+      ],
+      "caption": "DISPOSITIVO SICUREZZA\nBAMBINI\n8) 9)\nImpedisce l'apertura delle porte\nposteriori dall'interno.\nIl dispositivo 2 fig. 8 è inseribile solo a\nporte aperte:",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\544bcfe621f44d90-auto-v1\\tipo-p0015-f015.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

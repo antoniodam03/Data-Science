@@ -1,0 +1,164 @@
+{
+  "doc_id": "q5",
+  "doc_title": "Audi Q5",
+  "brand": "Audi",
+  "category": "SUV",
+  "edition": "65d2596d9f9d33b3",
+  "page": 120,
+  "text": "Alla guida\n\nza frenante non funzionano. Se il servofreno non\nfunziona, è necessaria molta più forza per frenare.\n\nVale per: vetture con trazione ibrida plug-in: per\nfare ciò, selezionare la posizione N affinché per\nfrenare non venga utilizzato il recupero.\n\nNon proseguire la marcia. Richiedere l’intervento\ndi personale qualificato. Osservare le ulteriori avvertenze sulla sicurezza.\n\nPastiglie dei freni\n\nLe pastiglie nuove necessitano di un periodo di\n“rodaggio” di circa 800 km prima di esercitare\nun’azione frenante ottimale. Si può compensare\nl’effetto frenante leggermente ridotto esercitando una maggiore pressione sul pedale del freno.\nDurante il rodaggio delle pastiglie, evitare di sollecitare eccessivamente i freni.\n\n Freno: funzionamento con limitazioni. È\npossibile proseguire la marcia con cautela. Contattare officina\n\nÈ presente un’anomalia al sistema frenante. Sussiste il rischio che la forza frenante sia applicata\nin ritardo. Raggiungere immediatamente un’officina specializzata e far eliminare l’anomalia.\n\nL’usura delle pastiglie dei freni è strettamente legata alle condizioni di impiego della vettura e allo stile di guida individuale. Quando si viaggia\nmolto in città, su tragitti brevi o con uno stile di\nguida molto sportivo, le pastiglie dei freni si consumano maggiormente.\n\n Pastiglie dei freni: limite di usura raggiunto.\nÈ possibile proseguire. Contattare officina\n\nLe pastiglie dei freni sono usurate. Raggiungere\nprossimamente un’officina specializzata e far\ncontrollare le pastiglie dei freni.\n\nAssistenza alla frenata contro collisioni\nsuccessive\n\n Servofreno: funzionamento con limitazioni.\nÈ possibile proseguire. Contattare officina\n\nL’assistenza alla frenata contro collisioni successive può aiutare il conducente a contenere il rischio di sbandamento e di ulteriori collisioni in\ncaso di incidente. Quando la centralina dell’airbag registra una collisione, la vettura viene frenata mediante l’ESC.\n\nSussiste un’anomalia al servofreno. Il servofreno\ncontinua ad essere disponibile, ma con limitazioni. In questo caso il comportamento della vettura\nin frenata può rivelarsi diverso dal solito. Raggiungere immediatamente un’officina specializzata e far eliminare l’anomalia.\n\nLa frenatura automatica della vettura non avviene se:\n\nServofreno: disattivazione in corso. Vedi libretto\n\n– si preme il pedale dell’acceleratore, oppure\n\n– la pressione esercitata sul pedale del freno è\n\nDopo lo spegnimento della vettura, l’ausilio alla\nforza frenante dura ancora per un breve tempo.\nAssicurare la vettura in modo che non possa mettersi in movimento.\n\nmaggiore di quella applicata dal sistema, oppure\n\n– l’ESC, l’impianto freni o la rete di bordo non\n\nfunzionano.\n\nFunzione pulizia freni attiva\n\nAvvertenze per il conducente relative al\nsistema frenante\n\nIl recupero energia viene bloccato a seconda delle\ncondizioni atmosferiche o se sono state sostituite\nparti dell’impianto freni. In questo modo si può\ncontare sull’intera forza frenante.\n\nA seconda dell’equipaggiamento della vettura\npossono comparire le seguenti avvertenze per il\nconducente:\n\n Freno: caldo. Adattare la guida. Vedi libretto\n\n Freno: anomalia! Fermare la vettura in modo\nsicuro\n\nI freni sono stati sottoposti a forti sollecitazioni,\nad esempio appoggiando il piede sul pedale del\nfreno o guidando sportivamente. È possibile proseguire la marcia. Adeguare lo stile di guida per\nridurre la sollecitazione sui freni.\n\n\nÈ presente un’anomalia al sistema frenante. Se\nsono anche accese anche le spie  e , significa che ABS, ESC e ripartitore elettronico della for-\n\n118",
+  "figures": [
+    {
+      "doc_id": "q5",
+      "doc_title": "Audi Q5",
+      "brand": "Audi",
+      "category": "SUV",
+      "edition": "65d2596d9f9d33b3",
+      "page": 120,
+      "fig_id": "q5-p0120-f000",
+      "type": "figure",
+      "bbox": [
+        20.67724609375,
+        439.0657653808594,
+        199.00823974609375,
+        464.7657775878906
+      ],
+      "caption": "Avvertenze per il conducente relative al\nsistema frenante\nA seconda dell’equipaggiamento della vettura\npossono comparire le seguenti avvertenze per il\nconducente:\nfunzionano.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\65d2596d9f9d33b3-auto-v1\\q5-p0120-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "q5",
+      "doc_title": "Audi Q5",
+      "brand": "Audi",
+      "category": "SUV",
+      "edition": "65d2596d9f9d33b3",
+      "page": 120,
+      "fig_id": "q5-p0120-f001",
+      "type": "figure",
+      "bbox": [
+        152.5572509765625,
+        542.3037109375,
+        167.35723876953125,
+        556.2037353515625
+      ],
+      "caption": "È presente un’anomalia al sistema frenante. Se\nsono anche accese anche le spie  e , significa che ABS, ESC e ripartitore elettronico della for-\n Freno: anomalia! Fermare la vettura in modo\nsicuro\nA seconda dell’equipaggiamento della vettura\npossono comparire le seguenti avvertenze per il\nconducente:",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\65d2596d9f9d33b3-auto-v1\\q5-p0120-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "q5",
+      "doc_title": "Audi Q5",
+      "brand": "Audi",
+      "category": "SUV",
+      "edition": "65d2596d9f9d33b3",
+      "page": 120,
+      "fig_id": "q5-p0120-f002",
+      "type": "figure",
+      "bbox": [
+        133.94224548339844,
+        542.3037719726562,
+        148.74224853515625,
+        556.2037353515625
+      ],
+      "caption": "È presente un’anomalia al sistema frenante. Se\nsono anche accese anche le spie  e , significa che ABS, ESC e ripartitore elettronico della for-\n Freno: anomalia! Fermare la vettura in modo\nsicuro\nA seconda dell’equipaggiamento della vettura\npossono comparire le seguenti avvertenze per il\nconducente:",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\65d2596d9f9d33b3-auto-v1\\q5-p0120-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "q5",
+      "doc_title": "Audi Q5",
+      "brand": "Audi",
+      "category": "SUV",
+      "edition": "65d2596d9f9d33b3",
+      "page": 120,
+      "fig_id": "q5-p0120-f003",
+      "type": "figure",
+      "bbox": [
+        209.18124389648438,
+        257.05426025390625,
+        223.97947692871094,
+        270.9533996582031
+      ],
+      "caption": " Servofreno: funzionamento con limitazioni.\nÈ possibile proseguire. Contattare officina\nLe pastiglie dei freni sono usurate. Raggiungere\nprossimamente un’officina specializzata e far\ncontrollare le pastiglie dei freni.\nL’assistenza alla frenata contro collisioni successive può aiutare il conducente a contenere il rischio di sbandamento e di ulteriori collisioni in\ncaso di incidente. Quando la centralina dell’airbag registra una collisione, la vettura viene frenata mediante l’ESC.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\65d2596d9f9d33b3-auto-v1\\q5-p0120-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "q5",
+      "doc_title": "Audi Q5",
+      "brand": "Audi",
+      "category": "SUV",
+      "edition": "65d2596d9f9d33b3",
+      "page": 120,
+      "fig_id": "q5-p0120-f004",
+      "type": "figure",
+      "bbox": [
+        209.18124389648438,
+        106.5541763305664,
+        223.97947692871094,
+        120.45329284667969
+      ],
+      "caption": " Freno: funzionamento con limitazioni. È\npossibile proseguire la marcia con cautela. Contattare officina\nNon proseguire la marcia. Richiedere l’intervento\ndi personale qualificato. Osservare le ulteriori avvertenze sulla sicurezza.\nLe pastiglie nuove necessitano di un periodo di\n“rodaggio” di circa 800 km prima di esercitare\nun’azione frenante ottimale. Si può compensare\nl’effetto frenante leggermente ridotto esercitando una maggiore pressione sul pedale del freno.\nDurante il rodaggio delle pastiglie, evitare di sollecitare eccessivamente i freni.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\65d2596d9f9d33b3-auto-v1\\q5-p0120-f004.png",
+      "table": ""
+    },
+    {
+      "doc_id": "q5",
+      "doc_title": "Audi Q5",
+      "brand": "Audi",
+      "category": "SUV",
+      "edition": "65d2596d9f9d33b3",
+      "page": 120,
+      "fig_id": "q5-p0120-f005",
+      "type": "figure",
+      "bbox": [
+        20.67724609375,
+        504.6793212890625,
+        35.475486755371094,
+        518.5784301757812
+      ],
+      "caption": " Freno: anomalia! Fermare la vettura in modo\nsicuro\nA seconda dell’equipaggiamento della vettura\npossono comparire le seguenti avvertenze per il\nconducente:\nÈ presente un’anomalia al sistema frenante. Se\nsono anche accese anche le spie  e , significa che ABS, ESC e ripartitore elettronico della for-",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\65d2596d9f9d33b3-auto-v1\\q5-p0120-f005.png",
+      "table": ""
+    },
+    {
+      "doc_id": "q5",
+      "doc_title": "Audi Q5",
+      "brand": "Audi",
+      "category": "SUV",
+      "edition": "65d2596d9f9d33b3",
+      "page": 120,
+      "fig_id": "q5-p0120-f006",
+      "type": "figure",
+      "bbox": [
+        209.18124389648438,
+        493.6792907714844,
+        223.97947692871094,
+        507.5783996582031
+      ],
+      "caption": " Freno: caldo. Adattare la guida. Vedi libretto\nIl recupero energia viene bloccato a seconda delle\ncondizioni atmosferiche o se sono state sostituite\nparti dell’impianto freni. In questo modo si può\ncontare sull’intera forza frenante.\nI freni sono stati sottoposti a forti sollecitazioni,\nad esempio appoggiando il piede sul pedale del\nfreno o guidando sportivamente. È possibile proseguire la marcia. Adeguare lo stile di guida per\nridurre la sollecitazione sui freni.\n",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\65d2596d9f9d33b3-auto-v1\\q5-p0120-f006.png",
+      "table": ""
+    },
+    {
+      "doc_id": "q5",
+      "doc_title": "Audi Q5",
+      "brand": "Audi",
+      "category": "SUV",
+      "edition": "65d2596d9f9d33b3",
+      "page": 120,
+      "fig_id": "q5-p0120-f007",
+      "type": "figure",
+      "bbox": [
+        209.18124389648438,
+        192.67967224121094,
+        223.97816467285156,
+        206.57814025878906
+      ],
+      "caption": " Pastiglie dei freni: limite di usura raggiunto.\nÈ possibile proseguire. Contattare officina\nÈ presente un’anomalia al sistema frenante. Sussiste il rischio che la forza frenante sia applicata\nin ritardo. Raggiungere immediatamente un’officina specializzata e far eliminare l’anomalia.\nL’usura delle pastiglie dei freni è strettamente legata alle condizioni di impiego della vettura e allo stile di guida individuale. Quando si viaggia\nmolto in città, su tragitti brevi o con uno stile di\nguida molto sportivo, le pastiglie dei freni si consumano maggiormente.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\65d2596d9f9d33b3-auto-v1\\q5-p0120-f007.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

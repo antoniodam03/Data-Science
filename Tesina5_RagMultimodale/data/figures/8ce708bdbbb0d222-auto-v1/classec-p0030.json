@@ -1,0 +1,69 @@
+{
+  "doc_id": "classec",
+  "doc_title": "Mercedes Classe C",
+  "brand": "Mercedes",
+  "category": "Berlina",
+  "edition": "8ce708bdbbb0d222",
+  "page": 30,
+  "text": "Classe C Berlina - Istruzioni d'uso\n\nAvviamento rapido e suggerimenti\nPacchetto parcheggio\n\nPacchetto parcheggio\n\nFunzioni dei pacchetti parcheggio\n\n#\nSistema di assistenza al parcheggio Memory: è in grado di eseguire\nla manovra di ingresso e uscita del veicolo da uno spazio di parcheggio\nprecedentemente registrato e memorizzato (/ pagina 547).\n\nA seconda della disponibilità specifica del Paese, il veicolo può essere dotato\ndi varie funzioni per assistere il conducente nel parcheggio e nelle manovre. A\nquesto scopo il veicolo monitora l'area circostante con telecamere e sensori ad\nultrasuoni.\n\n#\nSistema di assistenza per manovra con rimorchio: il sistema di assistenza per manovra con rimorchio assiste il conducente nella retromarcia con rimorchio. Con l'aiuto della telecamera per la retromarcia assistita, il sistema tiene sotto controllo l'angolo di snodo tra il veicolo e\nil rimorchio e lo regola su un valore prestabilito. Durante questa fase\nil sistema di assistenza per manovra con rimorchio limita la velocità\n(/ pagina 552).\n\nA seconda del tipo di equipaggiamento fanno parte del pacchetto parcheggio i\nseguenti sistemi e funzioni:\n\n#\nTelecamera per la retromarcia assistita: tiene sotto controllo l'area dietro il veicolo e la visualizza sul display del conducente\n(/ pagina 525).\n\n#\nTelecamera a 360°: un sistema composto da quattro telecamere che\nacquisiscono la diretta area circostante il veicolo e la visualizzano sul\ndisplay del conducente (/ pagina 527).\n\n#\nSistema di assistenza al parcheggio PARKTRONIC: un sistema elettronico di ausilio al parcheggio che monitora con ultrasuoni l'area circostante il veicolo e la distanza da ostacoli situati nelle immediate vicinanze (/ pagina 532).\n\n#\nSistema di assistenza al parcheggio attivo: un sistema elettronico\ndi ausilio al parcheggio che supporta la manovra di ingresso e uscita\ndal parcheggio accelerando, frenando, sterzando e cambiando marcia\n(/ pagina 536).\n\nF206 0176 06",
+  "figures": [
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 30,
+      "fig_id": "classec-p0030-f000",
+      "type": "figure",
+      "bbox": [
+        782.0,
+        18.0,
+        820.0,
+        56.0
+      ],
+      "caption": "",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0030-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 30,
+      "fig_id": "classec-p0030-f001",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        512.740478515625,
+        824.94580078125,
+        538.672119140625
+      ],
+      "caption": "",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0030-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "classec",
+      "doc_title": "Mercedes Classe C",
+      "brand": "Mercedes",
+      "category": "Berlina",
+      "edition": "8ce708bdbbb0d222",
+      "page": 30,
+      "fig_id": "classec-p0030-f002",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        552.7401733398438,
+        824.94580078125,
+        578.6718139648438
+      ],
+      "caption": "",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\8ce708bdbbb0d222-auto-v1\\classec-p0030-f002.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

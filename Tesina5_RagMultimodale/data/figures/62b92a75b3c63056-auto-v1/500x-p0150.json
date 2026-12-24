@@ -1,0 +1,183 @@
+{
+  "doc_id": "500x",
+  "doc_title": "Fiat 500X",
+  "brand": "Fiat",
+  "category": "SUV",
+  "edition": "62b92a75b3c63056",
+  "page": 150,
+  "text": "INSERIMENTO/\nDISINSERIMENTO\nSISTEMA\n\nuna delle linee di delimitazione della\ncorsia è perfettamente visibile;\n\nAVVIAMENTO E GUIDA\n\n60) Non manomettere né effettuare alcun\nintervento sulla telecamera. Non ostruire le\naperture presenti nel ricoprimento estetico\nubicato sotto allo specchio retrovisore\ninterno. In caso di guasto della telecamera\noccorre rivolgersi alla Rete Assistenziale\nFiat.\n61) Non coprire il campo d'azione della\ntelecamera con adesivi o altri oggetti.\nPrestare attenzione anche ad oggetti\npresenti sul cofano della vettura (ad es.\nstrato di neve) ed assicurarsi che non\ninterferiscano con la telecamera.\n62) La telecamera potrebbe avere\nfunzionalità limitata od assente a causa\ndelle condizioni atmosferiche, come pioggia\nbattente, grandine, presenza di nebbia fitta,\nneve abbondante, formazione di strati di\nghiaccio sul parabrezza.\n63) La funzionalità della telecamera può\ninoltre essere compromessa dalla presenza\ndi polvere, condensa, sporcizia o ghiaccio\nsul parabrezza, dalle condizioni del traffico\n(ad es. veicoli marcianti non allineati alla\npropria vettura, veicoli marcianti in senso\ntrasversale o in direzione opposta sulla\nstessa corsia, curva con piccolo raggio di\ncurvatura), dalle condizioni del fondo\nstradale e dalle condizioni di guida (ad es.\nguida fuoristrada). Assicurarsi pertanto di\nmantenere sempre pulito il parabrezza. Per\nevitare di rigare il parabrezza utilizzare\ndetergenti specifici e panni ben puliti. Inoltre\nla funzionalità della telecamera può essere\nlimitata oppure assente in alcune condizioni\ndi guida, traffico e fondo stradale.\n\nle condizioni di visibilità sono\nadeguate;\n\nIl sistema Lane Assist può essere\nabilitato / disabilitato mediante pulsante\nA fig. 106, ubicato sulla leva sinistra.\n\nla strada è rettilinea o presenta curve\nad ampio raggio;\n\nsi mantiene un'adeguata distanza di\nsicurezza dal veicolo che precede;\n\nl'indicatore di direzione (di\nabbandono corsia) non risulta attivato;\nNOTA Il sistema non applica la\nvibrazione al volante ogni volta che\nviene attivato un sistema di sicurezza\n(freni, sistema ABS, sistema ASR,\nsistema ESC, sistema Full Brake\nControl, ecc.).\n\n106\nF1B0334C\n\nAd ogni avviamento del motore, il\nsistema mantiene lo stato di\ninserimento presente al precedente\narresto.\nSu alcune versioni, sul display viene\nvisualizzato un messaggio dedicato\nall'inserimento e al disinserimento.\n\nAVVERTENZA\n\n58) Carichi sporgenti posizionati sul tetto\ndella vettura potrebbero interferire con il\ncorretto funzionamento della telecamera.\nPrima di partire assicurarsi pertanto di\nsistemare bene il carico in modo da non\ncoprire il campo d’azione della telecamera.\n59) Se in seguito a graffi, scheggiature,\nrottura del parabrezza fosse necessario\neffettuarne la sostituzione, occorre rivolgersi\nesclusivamente alla Rete Assistenziale Fiat.\nNon effettuare la sostituzione del\nparabrezza autonomamente, pericolo di\nmalfunzionamento! Si raccomanda\ncomunque di effettuare la sostituzione del\nparabrezza nel caso in cui esso sia\ndanneggiato nella zona della telecamera.\n\nCondizioni di attivazione\nDopo essere stato inserito, il sistema\ndiventa attivo esclusivamente al\nverificarsi delle seguenti condizioni:\n\nil guidatore mantiene almeno una\nmano sul volante;\n\nla velocità vettura è compresa tra\n60 km/h e 180 km/h;\n\n148",
+  "figures": [
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 150,
+      "fig_id": "500x-p0150-f000",
+      "type": "figure",
+      "bbox": [
+        64.56400299072266,
+        89.7040023803711,
+        223.40899658203125,
+        197.2760009765625
+      ],
+      "caption": "106\nF1B0334C\nIl sistema Lane Assist può essere\nabilitato / disabilitato mediante pulsante\nA fig. 106, ubicato sulla leva sinistra.\nsi mantiene un'adeguata distanza di\nsicurezza dal veicolo che precede;",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0150-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 150,
+      "fig_id": "500x-p0150-f001",
+      "type": "figure",
+      "bbox": [
+        232.79400634765625,
+        211.95199584960938,
+        390.80902099609375,
+        237.9029998779297
+      ],
+      "caption": "AVVERTENZA\n58) Carichi sporgenti posizionati sul tetto\ndella vettura potrebbero interferire con il\ncorretto funzionamento della telecamera.\nPrima di partire assicurarsi pertanto di\nsistemare bene il carico in modo da non\ncoprire il campo d’azione della telecamera.\n59) Se in seguito a graffi, scheggiature,\nrottura del parabrezza fosse necessario\neffettuarne la sostituzione, occorre rivolgersi\nesclusivamente alla Rete Assistenziale Fiat.\nNon effettuare la sostituzione del\nparabrezza autonomamente, pericolo di\nmalfunzionamento! Si raccomanda\ncomunque di effettuare la sostituzione del\nparabrezza nel caso in cui esso sia\ndanneggiato nella zona della telecamera.\n60) Non manomettere né effettuare alcun\nintervento sulla telecamera. Non ostruire le\naperture presenti nel ricoprimento estetico\nubicato sotto allo specchio retrovisore\ninterno. In caso di guasto della telecamera\noccorre rivolgersi alla Rete Assistenziale\nFiat.\n61) Non coprire il campo d'azione della\ntelecamera con adesivi o altri og",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0150-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 150,
+      "fig_id": "500x-p0150-f002",
+      "type": "figure",
+      "bbox": [
+        232.74400329589844,
+        40.92400360107422,
+        245.37460327148438,
+        53.156005859375
+      ],
+      "caption": "le condizioni di visibilità sono\nadeguate;\nuna delle linee di delimitazione della\ncorsia è perfettamente visibile;\nla strada è rettilinea o presenta curve\nad ampio raggio;",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0150-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 150,
+      "fig_id": "500x-p0150-f003",
+      "type": "figure",
+      "bbox": [
+        232.74400329589844,
+        106.6839828491211,
+        245.37460327148438,
+        118.91598510742188
+      ],
+      "caption": "l'indicatore di direzione (di\nabbandono corsia) non risulta attivato;\nNOTA Il sistema non applica la\nvibrazione al volante ogni volta che\nviene attivato un sistema di sicurezza\n(freni, sistema ABS, sistema ASR,\nsistema ESC, sistema Full Brake\nControl, ecc.).\nsi mantiene un'adeguata distanza di\nsicurezza dal veicolo che precede;\nla strada è rettilinea o presenta curve\nad ampio raggio;",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0150-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 150,
+      "fig_id": "500x-p0150-f004",
+      "type": "figure",
+      "bbox": [
+        232.74400329589844,
+        19.024011611938477,
+        245.37460327148438,
+        31.256011962890625
+      ],
+      "caption": "una delle linee di delimitazione della\ncorsia è perfettamente visibile;\nle condizioni di visibilità sono\nadeguate;\nla strada è rettilinea o presenta curve\nad ampio raggio;",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0150-f004.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 150,
+      "fig_id": "500x-p0150-f005",
+      "type": "figure",
+      "bbox": [
+        64.56400299072266,
+        368.6440124511719,
+        77.1946029663086,
+        380.8760070800781
+      ],
+      "caption": "la velocità vettura è compresa tra\n60 km/h e 180 km/h;\nil guidatore mantiene almeno una\nmano sul volante;\nCondizioni di attivazione\nDopo essere stato inserito, il sistema\ndiventa attivo esclusivamente al\nverificarsi delle seguenti condizioni:",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0150-f005.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 150,
+      "fig_id": "500x-p0150-f006",
+      "type": "figure",
+      "bbox": [
+        64.56400299072266,
+        346.7440185546875,
+        77.1946029663086,
+        358.916015625
+      ],
+      "caption": "il guidatore mantiene almeno una\nmano sul volante;\nCondizioni di attivazione\nDopo essere stato inserito, il sistema\ndiventa attivo esclusivamente al\nverificarsi delle seguenti condizioni:\nla velocità vettura è compresa tra\n60 km/h e 180 km/h;",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0150-f006.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 150,
+      "fig_id": "500x-p0150-f007",
+      "type": "figure",
+      "bbox": [
+        232.74400329589844,
+        62.884002685546875,
+        245.37460327148438,
+        75.05599975585938
+      ],
+      "caption": "la strada è rettilinea o presenta curve\nad ampio raggio;\nle condizioni di visibilità sono\nadeguate;\nsi mantiene un'adeguata distanza di\nsicurezza dal veicolo che precede;",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0150-f007.png",
+      "table": ""
+    },
+    {
+      "doc_id": "500x",
+      "doc_title": "Fiat 500X",
+      "brand": "Fiat",
+      "category": "SUV",
+      "edition": "62b92a75b3c63056",
+      "page": 150,
+      "fig_id": "500x-p0150-f008",
+      "type": "figure",
+      "bbox": [
+        232.74400329589844,
+        84.78399658203125,
+        245.37460327148438,
+        96.95599365234375
+      ],
+      "caption": "si mantiene un'adeguata distanza di\nsicurezza dal veicolo che precede;\nla strada è rettilinea o presenta curve\nad ampio raggio;\nl'indicatore di direzione (di\nabbandono corsia) non risulta attivato;\nNOTA Il sistema non applica la\nvibrazione al volante ogni volta che\nviene attivato un sistema di sicurezza\n(freni, sistema ABS, sistema ASR,\nsistema ESC, sistema Full Brake\nControl, ecc.).",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\62b92a75b3c63056-auto-v1\\500x-p0150-f008.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

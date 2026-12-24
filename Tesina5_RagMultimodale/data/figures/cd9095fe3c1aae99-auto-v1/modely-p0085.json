@@ -1,0 +1,50 @@
+{
+  "doc_id": "modely",
+  "doc_title": "Tesla Model Y",
+  "brand": "Tesla",
+  "category": "SUV",
+  "edition": "cd9095fe3c1aae99",
+  "page": 85,
+  "text": "Accensione e spegnimento\n\nAccensione\n\nAll'apertura della portiera per entrare nella Model Y, il \ntouchscreen si accende ed è possibile azionare tutti i \ncomandi. Per cambiare marcia Model Y, premere il pedale \ndel freno e scorrere verso l'alto per la marcia avanti o verso il \nbasso per la retromarcia la striscia delle modalità di guida del \ntouchscreen (vedere Innesto marcia a pagina 91).\n\nSe la funzione Marcia auto in uscita parcheggio è attivata, \nla Model Y seleziona automaticamente la marcia avanti \no la retromarcia in base a quanto rilevato dall'ambiente \ncircostante. Premendo il pedale del freno viene innestata \nla modalità di guida selezionata, visualizzata sulla striscia \ndella modalità di guida del touchscreen (a condizione \nche la portiera del conducente sia chiusa e la cintura di \nsicurezza del conducente sia allacciata), mentre premendo \nl'acceleratore il veicolo procede nella direzione indicata.\n\nNOTA: Per attivare o disattivare la funzione Marcia auto in \nuscita parcheggio, toccare Comandi > Dinamica > Marcia auto \nin uscita parcheggio.\n\nLa capacità della Model Y di rilevare una chiave sul telefono \nè influenzata da diversi fattori (ad esempio, la batteria del \ntelefono è parzialmente o completamente scarica e non è più \nin grado di comunicare tramite Bluetooth).\n\nQuando la funzione Marcia auto in uscita parcheggio è \nattivata, prima di accelerare controllare il touchscreen per \nverificare che la Model Y abbia selezionato la modalità \ndi guida desiderata (marcia avanti o retromarcia). Se la \nselezione non è corretta, o se la funzione Marcia auto in uscita \nparcheggio non è attivata, scorrere verso l'alto per la marcia \navanti o verso il basso per la retromarcia la striscia delle \nmodalità di guida del touchscreen per scegliere una nuova \nmodalità di guida. vedere Innesto marcia a pagina 91.\n\nTenere sempre con sé la chiave sul telefono o una chiave \na scheda. Al termine della guida, è necessaria la chiave \nper riavviare la Model Y. Quando si esce dal veicolo, è \nnecessario portare la chiave con sé per bloccare la Model \nY, sia manualmente che automaticamente.\n\nNOTA: Se la funzione PIN per guidare è attivata (vedere PIN \nper guidare a pagina 181), è necessario inserire un PIN valido \nsul touchscreen prima di poter guidare la Model Y.\n\nSpegnimento\n\nAl termine della guida e dopo aver selezionato la marcia Park, \nè sufficiente uscire dal veicolo. Quando si esce dalla Model \nY con la chiave sul telefono e la chiave, il veicolo si spegne \nautomaticamente, disattivando il touchscreen.\n\nNOTA: Se il sistema Passive Entry è disattivato e non si preme \nil pedale del freno per avviare la Model Y entro circa cinque \nminuti, sul touchscreen viene visualizzato un messaggio ed è \nnecessario utilizzare la chiave per bloccare e quindi sbloccare \nnuovamente la Model Y prima di poter guidare il veicolo.\n\nSe il veicolo resta nella marcia di stazionamento per 30 \nminuti, si spegne automaticamente, anche se il sedile del \nconducente è occupato.\n\nTutte le informazioni necessarie per guidare la Model Y sono \nvisualizzate sul touchscreen.\n\nNonostante generalmente non sia necessario, è possibile \nspegnere Model Y mentre si è seduti al posto di guida, \na condizione che il veicolo non sia in movimento. Toccare \nComandi > Sicurezza > Spegnimento. Il veicolo si riaccende \nautomaticamente dopo un breve periodo di tempo se si \npreme il pedale del freno o si apre la portiera del conducente. \nSe necessario, uscire e rientrare nel veicolo.\n\nGuida disabilitata - Richiesta autenticazione\n\nSe la Model Y non rileva la chiave quando si preme il \npedale del freno (non viene rilevata una chiave sul telefono \no sono trascorsi due minuti dall'ultimo utilizzo della chiave a \nscheda), sul touchscreen viene visualizzato un messaggio per \nsegnalare all'utente che è richiesta un'autenticazione.\n\nNOTA: Model Y passa automaticamente alla marcia di \nstazionamento ogni volta che determina l'uscita del \nconducente dal veicolo (ad esempio, la cintura del \nconducente è slacciata e il veicolo è quasi fermo). Se si \npassa in folle, il veicolo innesta la marcia di stazionamento \nquando si apre la portiera per uscire. Per mantenere il veicolo \ncon la marcia in folle, è necessario attivare la Modalità traino \n(vedere Istruzioni per i trasportatori a pagina 272).\n\nSe viene visualizzato questo messaggio, posizionare la chiave \na scheda in uno dei supporti per telefoni dove il trasmettitore \nRFID può leggerla. Il periodo di autenticazione di due minuti \nsi riavvia ed è possibile avviare la Model Y premendo il pedale \ndel freno.\n\nGuida\n83",
+  "figures": [
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 85,
+      "fig_id": "modely-p0085-f000",
+      "type": "figure",
+      "bbox": [
+        320.0,
+        60.0,
+        578.0,
+        296.61053466796875
+      ],
+      "caption": "Accensione e spegnimento\nLa capacità della Model Y di rilevare una chiave sul telefono \nè influenzata da diversi fattori (ad esempio, la batteria del \ntelefono è parzialmente o completamente scarica e non è più \nin grado di comunicare tramite Bluetooth).\nNOTA: Per attivare o disattivare la funzione Marcia auto in \nuscita parcheggio, toccare Comandi > Dinamica > Marcia auto \nin uscita parcheggio.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0085-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 85,
+      "fig_id": "modely-p0085-f001",
+      "type": "figure",
+      "bbox": [
+        547.9000244140625,
+        26.80000114440918,
+        573.5,
+        52.400001525878906
+      ],
+      "caption": "Accensione e spegnimento",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0085-f001.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,145 @@
+{
+  "doc_id": "model3",
+  "doc_title": "Tesla Model 3",
+  "brand": "Tesla",
+  "category": "Berlina",
+  "edition": "d87121d1302e1f93",
+  "page": 15,
+  "text": "Componenti elettronici dell'abitacolo\n\nAVVERTENZA: Prima di effettuare la ricarica, rimuovere \neventuali oggetti (monete, chiavi, oggetti metallici \necc.) presenti tra il telefono e il caricabatterie, nonché \neventuali schede NFC (ad esempio, la chiave a scheda \ndel veicolo, carte di credito o chiavi di hotel) poste \nsu o dietro il telefono (nelle custodie integrate). Se \nsi ricarica il telefono senza prima rimuovere eventuali \nschede NFC, queste ultime potrebbero riportare dei \ndanni.\n\nBassa tensione Presa di alimentazione\n\nLa presa di alimentazione della Model 3 è situata nel vano \ndella console centrale. Per accedere alla presa da bassa \ntensione, aprire il vano anteriore della console centrale.\n\nUna volta posizionato sul caricabatterie wireless, il telefono si \nricarica se il veicolo è acceso (il touchscreen è acceso e si \nè all'interno del veicolo). Se si esce dal veicolo, il telefono \nnon si ricarica a meno che non sia attiva una funzione \ncome Tenere acceso il climatizzatore, la Modalità Animale \ndomestico, la Modalità camp o la Modalità sentinella.\n\nLa presa di alimentazione è adatta per accessori con un \nassorbimento continuo fino a 12 A (con potenza di picco pari\na 16 A).\n\nAVVERTENZA: La presa di alimentazione e il connettore \ndi un accessorio potrebbero surriscaldarsi.\n\nAVVERTENZA: Per evitare interferenze eccessive con i \ncomponenti elettronici del veicolo, Tesla raccomanda \ndi non collegare accessori non Tesla, inclusi \ninverter di alimentazione, nella presa di alimentazione \nda bassa tensione. Tuttavia, se si utilizzano \naccessori non Tesla e si notano malfunzionamenti \no comportamenti imprevisti, ad esempio spie, \nmessaggi di avviso o calore eccessivo dall'accessorio, \nscollegare immediatamente quest'ultimo dalla presa di \nalimentazione da bassa tensione.\n\nNOTA: Il caricabatterie wireless per telefono potrebbe non \nfunzionare se la custodia del telefono è troppo spessa o \nrealizzata in metallo. Provare a estrarre il telefono dalla \ncustodia prima di posizionarlo sul caricabatterie.\n\nAlimentazione accessori\n\nL'alimentazione è disponibile quando il veicolo è in uso o \nrileva la presenza di un utente. Perché venga riconosciuta la \npresenza di un utente:\n\nAVVERTENZA: Non tentare di avviare la Model 3 \ncon l'ausilio di cavi tramite la presa di alimentazione \nda bassa tensione. Il mancato rispetto di questa \nraccomandazione può causare danni.\n\n• Il sedile del conducente deve essere occupato da una \npersona.\n\n• Qualcuno deve interagire con il touchscreen.\n\n• Il veicolo è in Modalità camp.\n\nLasciare un accessorio collegato non determina lo \nscaricamento della batteria a bassa tensione.\n\nSe si desidera continuare ad alimentare o ricaricare i propri \ndispositivi quando non è presente nessuno a bordo del \nveicolo, abilitare l'opzione Tenere accesa l'alimentazione \naccessori toccando Comandi > Ricarica > Tenere accesa \nl'alimentazione accessori. Disponibile solo quando la Model \n3 non è in Modalità bassa alimentazione (vedere Modalità \nbassa alimentazione a pagina 229).\n\nNOTA: Se si abilita l'opzione Tenere accesa l'alimentazione \naccessori, si aumenta il consumo di energia del veicolo anche \nse non viene alimentato o ricaricato alcun dispositivo.\n\nPanoramica\n13",
+  "figures": [
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 15,
+      "fig_id": "model3-p0015-f000",
+      "type": "figure",
+      "bbox": [
+        320.0,
+        130.90000915527344,
+        578.0,
+        312.0315856933594
+      ],
+      "caption": "La presa di alimentazione della Model 3 è situata nel vano \ndella console centrale. Per accedere alla presa da bassa \ntensione, aprire il vano anteriore della console centrale.\nAVVERTENZA: Prima di effettuare la ricarica, rimuovere \neventuali oggetti (monete, chiavi, oggetti metallici \necc.) presenti tra il telefono e il caricabatterie, nonché \neventuali schede NFC (ad esempio, la chiave a scheda \ndel veicolo, carte di credito o chiavi di hotel) poste \nsu o dietro il telefono (nelle custodie integrate). Se \nsi ricarica il telefono senza prima rimuovere eventuali \nschede NFC, queste ultime potrebbero riportare dei \ndanni.\nLa presa di alimentazione è adatta per accessori con un \nassorbimento continuo fino a 12 A (con potenza di picco pari\na 16 A).",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0015-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 15,
+      "fig_id": "model3-p0015-f001",
+      "type": "figure",
+      "bbox": [
+        52.0,
+        162.20001220703125,
+        310.0,
+        309.24212646484375
+      ],
+      "caption": "AVVERTENZA: Prima di effettuare la ricarica, rimuovere \neventuali oggetti (monete, chiavi, oggetti metallici \necc.) presenti tra il telefono e il caricabatterie, nonché \neventuali schede NFC (ad esempio, la chiave a scheda \ndel veicolo, carte di credito o chiavi di hotel) poste \nsu o dietro il telefono (nelle custodie integrate). Se \nsi ricarica il telefono senza prima rimuovere eventuali \nschede NFC, queste ultime potrebbero riportare dei \ndanni.\nUna volta posizionato sul caricabatterie wireless, il telefono si \nricarica se il veicolo è acceso (il touchscreen è acceso e si \nè all'interno del veicolo). Se si esce dal veicolo, il telefono \nnon si ricarica a meno che non sia attiva una funzione \ncome Tenere acceso il climatizzatore, la Modalità Animale \ndomestico, la Modalità camp o la Modalità sentinella.\nLa presa di alimentazione è adatta per accessori con un \nassorbimento continuo fino a 12 A (con potenza di picco pari\na 16 A).",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0015-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 15,
+      "fig_id": "model3-p0015-f002",
+      "type": "figure",
+      "bbox": [
+        547.9000244140625,
+        26.80000114440918,
+        573.5,
+        52.400001525878906
+      ],
+      "caption": "Bassa tensione Presa di alimentazione\nComponenti elettronici dell'abitacolo\nLa presa di alimentazione della Model 3 è situata nel vano \ndella console centrale. Per accedere alla presa da bassa \ntensione, aprire il vano anteriore della console centrale.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0015-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 15,
+      "fig_id": "model3-p0015-f003",
+      "type": "figure",
+      "bbox": [
+        52.0,
+        60.0,
+        74.0,
+        77.5
+      ],
+      "caption": "AVVERTENZA: Prima di effettuare la ricarica, rimuovere \neventuali oggetti (monete, chiavi, oggetti metallici \necc.) presenti tra il telefono e il caricabatterie, nonché \neventuali schede NFC (ad esempio, la chiave a scheda \ndel veicolo, carte di credito o chiavi di hotel) poste \nsu o dietro il telefono (nelle custodie integrate). Se \nsi ricarica il telefono senza prima rimuovere eventuali \nschede NFC, queste ultime potrebbero riportare dei \ndanni.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0015-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 15,
+      "fig_id": "model3-p0015-f004",
+      "type": "figure",
+      "bbox": [
+        320.0,
+        362.79669189453125,
+        342.0,
+        380.29669189453125
+      ],
+      "caption": "AVVERTENZA: La presa di alimentazione e il connettore \ndi un accessorio potrebbero surriscaldarsi.\nLa presa di alimentazione è adatta per accessori con un \nassorbimento continuo fino a 12 A (con potenza di picco pari\na 16 A).\nUna volta posizionato sul caricabatterie wireless, il telefono si \nricarica se il veicolo è acceso (il touchscreen è acceso e si \nè all'interno del veicolo). Se si esce dal veicolo, il telefono \nnon si ricarica a meno che non sia attiva una funzione \ncome Tenere acceso il climatizzatore, la Modalità Animale \ndomestico, la Modalità camp o la Modalità sentinella.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0015-f004.png",
+      "table": ""
+    },
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 15,
+      "fig_id": "model3-p0015-f005",
+      "type": "figure",
+      "bbox": [
+        320.0,
+        389.3966979980469,
+        342.0,
+        406.8966979980469
+      ],
+      "caption": "AVVERTENZA: Per evitare interferenze eccessive con i \ncomponenti elettronici del veicolo, Tesla raccomanda \ndi non collegare accessori non Tesla, inclusi \ninverter di alimentazione, nella presa di alimentazione \nda bassa tensione. Tuttavia, se si utilizzano \naccessori non Tesla e si notano malfunzionamenti \no comportamenti imprevisti, ad esempio spie, \nmessaggi di avviso o calore eccessivo dall'accessorio, \nscollegare immediatamente quest'ultimo dalla presa di \nalimentazione da bassa tensione.\nNOTA: Il caricabatterie wireless per telefono potrebbe non \nfunzionare se la custodia del telefono è troppo spessa o \nrealizzata in metallo. Provare a estrarre il telefono dalla \ncustodia prima di posizionarlo sul caricabatterie.\nAVVERTENZA: La presa di alimentazione e il connettore \ndi un accessorio potrebbero surriscaldarsi.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0015-f005.png",
+      "table": ""
+    },
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 15,
+      "fig_id": "model3-p0015-f006",
+      "type": "figure",
+      "bbox": [
+        320.0,
+        502.396728515625,
+        342.0,
+        519.896728515625
+      ],
+      "caption": "AVVERTENZA: Non tentare di avviare la Model 3 \ncon l'ausilio di cavi tramite la presa di alimentazione \nda bassa tensione. Il mancato rispetto di questa \nraccomandazione può causare danni.\nL'alimentazione è disponibile quando il veicolo è in uso o \nrileva la presenza di un utente. Perché venga riconosciuta la \npresenza di un utente:\nAVVERTENZA: Per evitare interferenze eccessive con i \ncomponenti elettronici del veicolo, Tesla raccomanda \ndi non collegare accessori non Tesla, inclusi \ninverter di alimentazione, nella presa di alimentazione \nda bassa tensione. Tuttavia, se si utilizzano \naccessori non Tesla e si notano malfunzionamenti \no comportamenti imprevisti, ad esempio spie, \nmessaggi di avviso o calore eccessivo dall'accessorio, \nscollegare immediatamente quest'ultimo dalla presa di \nalimentazione da bassa tensione.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0015-f006.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

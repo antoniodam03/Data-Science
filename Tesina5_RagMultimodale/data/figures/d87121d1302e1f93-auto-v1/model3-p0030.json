@@ -1,0 +1,50 @@
+{
+  "doc_id": "model3",
+  "doc_title": "Tesla Model 3",
+  "brand": "Tesla",
+  "category": "Berlina",
+  "edition": "d87121d1302e1f93",
+  "page": 30,
+  "text": "Chiavi\n\nAVVERTENZA: le batterie del telecomando contengono \nuna sostanza che può causare ustioni chimiche e non \ndevono essere ingerite. Il telecomando con chiave \nintegrata contiene una batteria a bottone. Se la batteria \na bottone viene ingerita può causare gravi ustioni entro \ndue ore e determinare la morte. Tenere le batterie \nnuove e usate fuori dalla portata dei bambini. Se il vano \nbatterie non è chiuso saldamente, interrompere l'uso \ndel prodotto e riporlo fuori dalla portata dei bambini. \nSe si suppone che le batterie possano essere state \ningerite o poste a contatto con una qualsiasi parte del \ncorpo, rivolgersi immediatamente a un medico.\n\nSostituzione di chiavi a scheda e chiavi\n\nSe si perde una chiave a scheda o una chiave, è possibile \nacquistarne una di ricambio tramite il Tesla Shop. Quando \nsi è pronti per l'abbinamento, seguire semplicemente la \nprocedura in Gestione delle chiavi a pagina 25. Per motivi di \nsicurezza, ricordarsi di rimuovere le vecchie chiavi a scheda \nda Comandi > Blocchi > Chiavi.\n\n28\nMODEL 3 Manuale d'uso",
+  "figures": [
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 30,
+      "fig_id": "model3-p0030-f000",
+      "type": "figure",
+      "bbox": [
+        38.5,
+        26.80000114440918,
+        64.0999984741211,
+        52.400001525878906
+      ],
+      "caption": "AVVERTENZA: le batterie del telecomando contengono \nuna sostanza che può causare ustioni chimiche e non \ndevono essere ingerite. Il telecomando con chiave \nintegrata contiene una batteria a bottone. Se la batteria \na bottone viene ingerita può causare gravi ustioni entro \ndue ore e determinare la morte. Tenere le batterie \nnuove e usate fuori dalla portata dei bambini. Se il vano \nbatterie non è chiuso saldamente, interrompere l'uso \ndel prodotto e riporlo fuori dalla portata dei bambini. \nSe si suppone che le batterie possano essere state \ningerite o poste a contatto con una qualsiasi parte del \ncorpo, rivolgersi immediatamente a un medico.\nChiavi",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0030-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "model3",
+      "doc_title": "Tesla Model 3",
+      "brand": "Tesla",
+      "category": "Berlina",
+      "edition": "d87121d1302e1f93",
+      "page": 30,
+      "fig_id": "model3-p0030-f001",
+      "type": "figure",
+      "bbox": [
+        34.0,
+        60.0,
+        56.0,
+        77.5
+      ],
+      "caption": "AVVERTENZA: le batterie del telecomando contengono \nuna sostanza che può causare ustioni chimiche e non \ndevono essere ingerite. Il telecomando con chiave \nintegrata contiene una batteria a bottone. Se la batteria \na bottone viene ingerita può causare gravi ustioni entro \ndue ore e determinare la morte. Tenere le batterie \nnuove e usate fuori dalla portata dei bambini. Se il vano \nbatterie non è chiuso saldamente, interrompere l'uso \ndel prodotto e riporlo fuori dalla portata dei bambini. \nSe si suppone che le batterie possano essere state \ningerite o poste a contatto con una qualsiasi parte del \ncorpo, rivolgersi immediatamente a un medico.\nChiavi",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\d87121d1302e1f93-auto-v1\\model3-p0030-f001.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

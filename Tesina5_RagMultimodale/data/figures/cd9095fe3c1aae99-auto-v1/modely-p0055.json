@@ -1,0 +1,164 @@
+{
+  "doc_id": "modely",
+  "doc_title": "Tesla Model Y",
+  "brand": "Tesla",
+  "category": "SUV",
+  "edition": "cd9095fe3c1aae99",
+  "page": 55,
+  "text": "Seggiolini di sicurezza per bambini\n\nL'airbag anteriore del passeggero deve essere disattivato\n\nAVVERTENZA: Se nel proprio paese è consentito far sedere un bambino sul sedile del passeggero anteriore, non si deve \nmai fare ciò se è attivo l'airbag di tale sedile. Assicurarsi che sia sempre disattivato (vedere Spia di stato dell'airbag a \npagina 66).\n\nFare riferimento all'etichetta riportata di seguito applicata sulle alette parasole:\n\nQuando sul sedile del passeggero anteriore è presente un neonato o un bambino (anche se seduto su un sistema di ritenuta \nper bambini o un seggiolino elevatore), l'airbag anteriore del passeggero deve essere disattivato. Se si dovesse verificare una \ncollisione, l'attivazione dell'airbag causerebbe serie lesioni o la morte, in particolare quando si utilizza un sistema di ritenuta \nper bambini rivolto all'indietro.\n\nPer disattivare l'airbag anteriore del passeggero, accertarsi innanzitutto che il cambio sia in posizione di stazionamento. Quindi \ntoccare Comandi > Sicurezza > Airbag anteriore passeggero (vedere Controllo dell'airbag anteriore del passeggero a pagina \n67).\n\nAVVERTENZA: Quando l'airbag anteriore del passeggero viene disattivato, ricordarsi di riattivarlo quando il sedile viene \noccupato da una persona adulta.\n\nLo stato dell'airbag anteriore del passeggero viene visualizzato sul touchscreen. È inoltre possibile toccare quest'icona di stato \nper disattivare e attivare l'airbag anteriore del passeggero:\n\nPrima di guidare con un seggiolino per bambini sul sedile del passeggero anteriore, controllare attentamente \nlo stato dell'airbag del passeggero anteriore per verificare che sia disattivato.\n\nPer garantire la protezione di un adulto che successivamente occupa il sedile passeggero anteriore, \nricordarsi di riattivare il relativo airbag.\n\nAVVERTENZA: È responsabilità del conducente verificare che l'airbag passeggero anteriore sia disattivato (OFF) quando \nsi viaggia con un bambino sul sedile anteriore lato passeggero.\n\nAVVERTENZA: Se l'airbag anteriore del passeggero risulta attivo anche se è stato disattivato (o viceversa), utilizzare \nl'app mobile per fissare immediatamente un appuntamento per l'assistenza.\n\nAdattabilità e montaggio dei sistemi di ritenuta per bambini\n\nTutte le cinture di sicurezza della Model Y sono progettate per gli adulti. Per neonati o bambini è necessario:\n\n• Utilizzare un sistema di ritenuta per bambini appropriato all'età, al peso e all'altezza del bambino (vedere Sistemi di ritenuta \nper bambini consigliati in base alla statura a pagina 54).\n\n• Utilizzare un sistema di ritenuta per bambini adeguato alla posizione del sedile specifico nella Model Y. Ogni sedile del \npasseggero supporta un'ampia gamma di opzioni. Per dettagli specifici sul tipo di sistema di ritenuta per bambini da \nutilizzare su ciascun sedile, vedere Sedile del passeggero anteriore a pagina 56 e Sedili della seconda fila a pagina 57.\n\n• Montare correttamente il sistema di ritenuta per bambini attenendosi alle istruzioni del produttore (vedere Montaggio dei \nsistemi di ritenuta per bambini con cinture di sicurezza a pagina 59 e Montaggio dei sistemi di ritenuta per bambini \nISOFIX/i-Size a pagina 59 per le linee guida generiche).\n\nVani portaoggetti\n53",
+  "figures": [
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 55,
+      "fig_id": "modely-p0055-f000",
+      "type": "figure",
+      "bbox": [
+        52.0,
+        163.39999389648438,
+        578.0,
+        277.29473876953125
+      ],
+      "caption": "Fare riferimento all'etichetta riportata di seguito applicata sulle alette parasole:\nQuando sul sedile del passeggero anteriore è presente un neonato o un bambino (anche se seduto su un sistema di ritenuta \nper bambini o un seggiolino elevatore), l'airbag anteriore del passeggero deve essere disattivato. Se si dovesse verificare una \ncollisione, l'attivazione dell'airbag causerebbe serie lesioni o la morte, in particolare quando si utilizza un sistema di ritenuta \nper bambini rivolto all'indietro.\nAVVERTENZA: Se nel proprio paese è consentito far sedere un bambino sul sedile del passeggero anteriore, non si deve \nmai fare ciò se è attivo l'airbag di tale sedile. Assicurarsi che sia sempre disattivato (vedere Spia di stato dell'airbag a \npagina 66).",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0055-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 55,
+      "fig_id": "modely-p0055-f001",
+      "type": "figure",
+      "bbox": [
+        52.0,
+        484.405029296875,
+        119.75,
+        516.155029296875
+      ],
+      "caption": "Per garantire la protezione di un adulto che successivamente occupa il sedile passeggero anteriore, \nricordarsi di riattivare il relativo airbag.\nAVVERTENZA: È responsabilità del conducente verificare che l'airbag passeggero anteriore sia disattivato (OFF) quando \nsi viaggia con un bambino sul sedile anteriore lato passeggero.\nAVVERTENZA: Se l'airbag anteriore del passeggero risulta attivo anche se è stato disattivato (o viceversa), utilizzare \nl'app mobile per fissare immediatamente un appuntamento per l'assistenza.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0055-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 55,
+      "fig_id": "modely-p0055-f002",
+      "type": "figure",
+      "bbox": [
+        52.0,
+        447.6998291015625,
+        118.25,
+        479.4498291015625
+      ],
+      "caption": "Prima di guidare con un seggiolino per bambini sul sedile del passeggero anteriore, controllare attentamente \nlo stato dell'airbag del passeggero anteriore per verificare che sia disattivato.\nLo stato dell'airbag anteriore del passeggero viene visualizzato sul touchscreen. È inoltre possibile toccare quest'icona di stato \nper disattivare e attivare l'airbag anteriore del passeggero:\nPer garantire la protezione di un adulto che successivamente occupa il sedile passeggero anteriore, \nricordarsi di riattivare il relativo airbag.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0055-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 55,
+      "fig_id": "modely-p0055-f003",
+      "type": "figure",
+      "bbox": [
+        547.9000244140625,
+        26.80000114440918,
+        573.5,
+        52.400001525878906
+      ],
+      "caption": "Seggiolini di sicurezza per bambini\nAVVERTENZA: Se nel proprio paese è consentito far sedere un bambino sul sedile del passeggero anteriore, non si deve \nmai fare ciò se è attivo l'airbag di tale sedile. Assicurarsi che sia sempre disattivato (vedere Spia di stato dell'airbag a \npagina 66).",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0055-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 55,
+      "fig_id": "modely-p0055-f004",
+      "type": "figure",
+      "bbox": [
+        52.0,
+        100.04000091552734,
+        74.0,
+        117.54000091552734
+      ],
+      "caption": "AVVERTENZA: Se nel proprio paese è consentito far sedere un bambino sul sedile del passeggero anteriore, non si deve \nmai fare ciò se è attivo l'airbag di tale sedile. Assicurarsi che sia sempre disattivato (vedere Spia di stato dell'airbag a \npagina 66).\nL'airbag anteriore del passeggero deve essere disattivato\nFare riferimento all'etichetta riportata di seguito applicata sulle alette parasole:",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0055-f004.png",
+      "table": ""
+    },
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 55,
+      "fig_id": "modely-p0055-f005",
+      "type": "figure",
+      "bbox": [
+        52.0,
+        381.3398742675781,
+        74.0,
+        398.8398742675781
+      ],
+      "caption": "AVVERTENZA: Quando l'airbag anteriore del passeggero viene disattivato, ricordarsi di riattivarlo quando il sedile viene \noccupato da una persona adulta.\nPer disattivare l'airbag anteriore del passeggero, accertarsi innanzitutto che il cambio sia in posizione di stazionamento. Quindi \ntoccare Comandi > Sicurezza > Airbag anteriore passeggero (vedere Controllo dell'airbag anteriore del passeggero a pagina \n67).\nLo stato dell'airbag anteriore del passeggero viene visualizzato sul touchscreen. È inoltre possibile toccare quest'icona di stato \nper disattivare e attivare l'airbag anteriore del passeggero:",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0055-f005.png",
+      "table": ""
+    },
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 55,
+      "fig_id": "modely-p0055-f006",
+      "type": "figure",
+      "bbox": [
+        52.0,
+        523.1101684570312,
+        74.0,
+        540.6101684570312
+      ],
+      "caption": "AVVERTENZA: È responsabilità del conducente verificare che l'airbag passeggero anteriore sia disattivato (OFF) quando \nsi viaggia con un bambino sul sedile anteriore lato passeggero.\nAVVERTENZA: Se l'airbag anteriore del passeggero risulta attivo anche se è stato disattivato (o viceversa), utilizzare \nl'app mobile per fissare immediatamente un appuntamento per l'assistenza.\nAdattabilità e montaggio dei sistemi di ritenuta per bambini",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0055-f006.png",
+      "table": ""
+    },
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 55,
+      "fig_id": "modely-p0055-f007",
+      "type": "figure",
+      "bbox": [
+        52.0,
+        549.710205078125,
+        74.0,
+        567.210205078125
+      ],
+      "caption": "AVVERTENZA: Se l'airbag anteriore del passeggero risulta attivo anche se è stato disattivato (o viceversa), utilizzare \nl'app mobile per fissare immediatamente un appuntamento per l'assistenza.\nAdattabilità e montaggio dei sistemi di ritenuta per bambini\nAVVERTENZA: È responsabilità del conducente verificare che l'airbag passeggero anteriore sia disattivato (OFF) quando \nsi viaggia con un bambino sul sedile anteriore lato passeggero.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0055-f007.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

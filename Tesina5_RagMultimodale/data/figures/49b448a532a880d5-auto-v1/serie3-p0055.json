@@ -1,0 +1,259 @@
+{
+  "doc_id": "serie3",
+  "doc_title": "BMW Serie 3",
+  "brand": "BMW",
+  "category": "Berlina",
+  "edition": "49b448a532a880d5",
+  "page": 55,
+  "text": "BMW iDrive\nAzionamento\n\nTasti sul Controller\n\nRegolazione della luminosità\n\n1.\n  Menu App\n\nTasto Funzione\n\n2. « Vettura »\n\nRichiamo del menu principale.\n\n3. « Illuminazione abitacolo »\n\n4. « Luminosità cockpit notturna »\n\n5. Eseguire l'impostazione desiderata.\n\nRichiamare il menu Media.\n\nA seconda delle condizioni di luce, la regolazione della luminosità può non essere immediatamente riconoscibile.\n\nRichiamo del menu Telefono.\n\nLimiti del sistema\n\nRichiamo della mappa di navigazione.\n\nL'esposizione del control display a temperature molto alte, per es. per effetto di un'irradiazione solare intensa, può provocare una riduzione della luminosità fino alla sua totale\ndisattivazione. Alla riduzione della temperatura, per es. dovuta all'ombra o all'impianto di\nclimatizzazione, vengono ripristinate le normali\nfunzioni.\n\nRichiamo del menu d'inserimento\ndella destinazione di navigazione.\n\nRichiamare il menu precedente.\n\nRichiamo del menu Opzioni.\n\nController\n\nPrincipio\n\nAzionamento\n\nCon il Controller è possibile selezionare le voci\ndi menu ed effettuare le regolazioni. Con i tasti\nè possibile richiamare direttamente i menu.\n\n▷\nRuotare il controller, per es. per passare da\nuna voce di menu a un'altra.\n\nPanoramica\n\n▷\nPremere il controller, per es. per selezionare una voce di menu.\n\nController.\n\n55\nOnline Edition for Part no. 01405B73896 - VI/25",
+  "figures": [
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 55,
+      "fig_id": "serie3-p0055-f000",
+      "type": "table",
+      "bbox": [
+        224.93702697753906,
+        69.30799865722656,
+        389.17498779296875,
+        301.7032165527344
+      ],
+      "caption": "Tasto Funzione\nRichiamo del menu principale.\nRichiamare il menu Media.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0055-f000.png",
+      "table": "|Tasto|Funzione|\n|---|---|\n||Richiamo del menu principale.|\n||Richiamare il menu Media.|\n||Richiamo del menu Telefono.|\n||Richiamo della mappa di naviga-|\n||zione.|\n||Richiamo del menu d'inserimento|\n||della destinazione di navigazione.|\n||Richiamare il menu precedente.|\n||Richiamo del menu Opzioni.|\n\n"
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 55,
+      "fig_id": "serie3-p0055-f001",
+      "type": "figure",
+      "bbox": [
+        26.34646224975586,
+        403.97991943359375,
+        211.78646850585938,
+        504.4599304199219
+      ],
+      "caption": "Controller.\nPanoramica\n▷\nPremere il controller, per es. per selezionare una voce di menu.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0055-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 55,
+      "fig_id": "serie3-p0055-f002",
+      "type": "figure",
+      "bbox": [
+        219.95277404785156,
+        374.7881774902344,
+        405.39276123046875,
+        475.2681884765625
+      ],
+      "caption": "▷\nPremere il controller, per es. per selezionare una voce di menu.\n▷\nRuotare il controller, per es. per passare da\nuna voce di menu a un'altra.\nAzionamento",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0055-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 55,
+      "fig_id": "serie3-p0055-f003",
+      "type": "figure",
+      "bbox": [
+        221.93702697753906,
+        64.85824584960938,
+        407.3543701171875,
+        85.98324584960938
+      ],
+      "caption": "Tasto Funzione\nRichiamo del menu principale.\nTasti sul Controller",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0055-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 55,
+      "fig_id": "serie3-p0055-f004",
+      "type": "figure",
+      "bbox": [
+        224.93702697753906,
+        85.95824432373047,
+        252.93702697753906,
+        113.95824432373047
+      ],
+      "caption": "Richiamo del menu principale.\nTasto Funzione\nTasti sul Controller",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0055-f004.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 55,
+      "fig_id": "serie3-p0055-f005",
+      "type": "figure",
+      "bbox": [
+        224.93702697753906,
+        119.80894470214844,
+        252.93702697753906,
+        147.80894470214844
+      ],
+      "caption": "Richiamare il menu Media.\nA seconda delle condizioni di luce, la regolazione della luminosità può non essere immediatamente riconoscibile.\nRichiamo del menu Telefono.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0055-f005.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 55,
+      "fig_id": "serie3-p0055-f006",
+      "type": "figure",
+      "bbox": [
+        224.93702697753906,
+        153.65965270996094,
+        252.93702697753906,
+        181.65965270996094
+      ],
+      "caption": "Richiamo del menu Telefono.\nA seconda delle condizioni di luce, la regolazione della luminosità può non essere immediatamente riconoscibile.\nRichiamo della mappa di navigazione.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0055-f006.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 55,
+      "fig_id": "serie3-p0055-f007",
+      "type": "figure",
+      "bbox": [
+        224.93702697753906,
+        187.51034545898438,
+        252.93702697753906,
+        215.51034545898438
+      ],
+      "caption": "Richiamo della mappa di navigazione.\nL'esposizione del control display a temperature molto alte, per es. per effetto di un'irradiazione solare intensa, può provocare una riduzione della luminosità fino alla sua totale\ndisattivazione. Alla riduzione della temperatura, per es. dovuta all'ombra o all'impianto di\nclimatizzazione, vengono ripristinate le normali\nfunzioni.\nRichiamo del menu d'inserimento\ndella destinazione di navigazione.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0055-f007.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 55,
+      "fig_id": "serie3-p0055-f008",
+      "type": "figure",
+      "bbox": [
+        224.93702697753906,
+        221.36105346679688,
+        252.93702697753906,
+        249.36105346679688
+      ],
+      "caption": "Richiamo del menu d'inserimento\ndella destinazione di navigazione.\nL'esposizione del control display a temperature molto alte, per es. per effetto di un'irradiazione solare intensa, può provocare una riduzione della luminosità fino alla sua totale\ndisattivazione. Alla riduzione della temperatura, per es. dovuta all'ombra o all'impianto di\nclimatizzazione, vengono ripristinate le normali\nfunzioni.\nRichiamare il menu precedente.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0055-f008.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 55,
+      "fig_id": "serie3-p0055-f009",
+      "type": "figure",
+      "bbox": [
+        224.93702697753906,
+        255.21176147460938,
+        252.93702697753906,
+        283.2117614746094
+      ],
+      "caption": "Richiamare il menu precedente.\nL'esposizione del control display a temperature molto alte, per es. per effetto di un'irradiazione solare intensa, può provocare una riduzione della luminosità fino alla sua totale\ndisattivazione. Alla riduzione della temperatura, per es. dovuta all'ombra o all'impianto di\nclimatizzazione, vengono ripristinate le normali\nfunzioni.\nRichiamo del menu Opzioni.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0055-f009.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 55,
+      "fig_id": "serie3-p0055-f010",
+      "type": "figure",
+      "bbox": [
+        224.93702697753906,
+        289.0624694824219,
+        252.93702697753906,
+        317.0624694824219
+      ],
+      "caption": "Richiamo del menu Opzioni.\nAzionamento\n▷\nRuotare il controller, per es. per passare da\nuna voce di menu a un'altra.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0055-f010.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 55,
+      "fig_id": "serie3-p0055-f011",
+      "type": "figure",
+      "bbox": [
+        389.5067138671875,
+        10.314462661743164,
+        403.0194091796875,
+        25.61846160888672
+      ],
+      "caption": "BMW iDrive\nAzionamento\nRichiamo del menu principale.\nTasti sul Controller",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0055-f011.png",
+      "table": ""
+    },
+    {
+      "doc_id": "serie3",
+      "doc_title": "BMW Serie 3",
+      "brand": "BMW",
+      "category": "Berlina",
+      "edition": "49b448a532a880d5",
+      "page": 55,
+      "fig_id": "serie3-p0055-f012",
+      "type": "figure",
+      "bbox": [
+        39.10237121582031,
+        60.713775634765625,
+        51.74237060546875,
+        73.11377716064453
+      ],
+      "caption": "1.\n  Menu App\n2. « Vettura »\nRegolazione della luminosità",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\49b448a532a880d5-auto-v1\\serie3-p0055-f012.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

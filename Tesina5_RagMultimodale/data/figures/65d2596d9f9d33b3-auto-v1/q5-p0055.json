@@ -1,0 +1,88 @@
+{
+  "doc_id": "q5",
+  "doc_title": "Audi Q5",
+  "brand": "Audi",
+  "category": "SUV",
+  "edition": "65d2596d9f9d33b3",
+  "page": 55,
+  "text": "Apertura e chiusura\n\nSe si aziona nuovamente il tasto  o la maniglia\nnel cofano del bagagliaio, quest’ultimo si riapre.\n\nche possono causare un’apertura/chiusura involontaria.\n\nCon il cofano del bagagliaio completamente\naperto, la chiusura avviene in ritardo non appena\nci si allontana dalla vettura e non c'è alcuna chiave nell'area attorno al cofano del bagagliaio. Viene emesso un segnale acustico fino all'inizio della\nchiusura. Se si ritorna mentre il movimento automatico è in corso, è possibile che il cofano del bagagliaio si riapra.\n\nLimite di sistema del cofano del bagagliaio\ncon azionamento mediante movimento del\npiede\n\nIl cofano del bagagliaio con azionamento mediante movimento del piede si apre e si chiude\nsoltanto se il movimento viene eseguito nel modo descritto. In tal modo si evita che il cofano del\nbagagliaio si apra o chiuda quando il sistema riconosce movimenti simili, per esempio quando si\npassa tra il retro della vettura e la porta del garage. In alcune situazioni il sistema non funziona\ntemporaneamente o funziona solo con limitazioni. Ciò può accadere, per esempio, se:\n\nSe, dopo aver avviato la chiusura del cofano del\nbagagliaio mediante il movimento del piede, si\npermane nelle sue immediate vicinanze, il processo di chiusura automatica ritardato si interrompe. In questo caso si sente un segnale acustico.\n\n– ci si trova troppo vicini o troppo lontani dal pa-\n\nAzionamento involontario del cofano del\nbagagliaio con azionamento mediante\nmovimento del piede\n\nraurti.\n\n– il cofano del bagagliaio è stato appena chiuso/\n\naperto.\n\n– si parcheggia vicino a una siepe i cui rami si\n\nIl cofano del bagagliaio può aprirsi/chiudersi involontariamente se si ha con sé la chiave comfort\no la chiave digitale, per esempio nei seguenti casi:\n\nmuovono in continuazione sotto la vettura.\n\n– la vettura, per esempio, viene lavata mediante\n\nun’idropulitrice ad alta pressione o in un impianto di autolavaggio.\n\n– Durante processi di ricarica in cui un cavo di ri-\n\n– piove copiosamente.\n\ncarica passi sotto la parte posteriore della vettura.\n\n– il paraurti è molto sporco, per esempio dopo la\n\nmarcia su strade cosparse di sale antineve.\n\n– Quando si passa una scopa sotto il paraurti po-\n\n– il segnale radio della chiave comfort ovvero del-\n\nsteriore.\n\nla chiave digitale è disturbato da altri trasmettitori, come per esempio telefoni cellulari o telecomandi.\n\n– A causa di un forte getto di acqua o di vapore,\n\nper esempio durante il lavaggio della vettura.\n\n– Durante lavori di manutenzione e riparazione\n\n– la chiave comfort ovvero la chiave digitale si\n\nnella zona del paraurti posteriore.\n\ntrova nel vano passeggeri o nel bagagliaio,\nmentre il cofano di quest’ultimo è aperto. In\nquesto caso non è possibile chiudere il cofano\ndel bagagliaio mediante movimento del piede.\n\n– In caso di cancelli o portoni in movimento in\n\nprossimità del paraurti.\n\n– Quando si monta un portabiciclette.\n\n– Quando si aggancia un rimorchio.\n\nATTENZIONE\n\nTenere presente che, portando con sé la chiave comfort o la chiave digitale, eventualmente\nil cofano del bagagliaio comandato tramite\nsensore si apre/si chiude inavvertitamente in\ncaso di attività nei pressi della coda della vettura: pericolo di danneggiamento e d’incidente! Disattivare la funzione prima di situazioni\n\n8MA012750AE\n\n53",
+  "figures": [
+    {
+      "doc_id": "q5",
+      "doc_title": "Audi Q5",
+      "brand": "Audi",
+      "category": "SUV",
+      "edition": "65d2596d9f9d33b3",
+      "page": 55,
+      "fig_id": "q5-p0055-f000",
+      "type": "figure",
+      "bbox": [
+        32.0157470703125,
+        463.94073486328125,
+        210.7967529296875,
+        564.6683349609375
+      ],
+      "caption": "ATTENZIONE\nTenere presente che, portando con sé la chiave comfort o la chiave digitale, eventualmente\nil cofano del bagagliaio comandato tramite\nsensore si apre/si chiude inavvertitamente in\ncaso di attività nei pressi della coda della vettura: pericolo di danneggiamento e d’incidente! Disattivare la funzione prima di situazioni\n– Quando si aggancia un rimorchio.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\65d2596d9f9d33b3-auto-v1\\q5-p0055-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "q5",
+      "doc_title": "Audi Q5",
+      "brand": "Audi",
+      "category": "SUV",
+      "edition": "65d2596d9f9d33b3",
+      "page": 55,
+      "fig_id": "q5-p0055-f001",
+      "type": "figure",
+      "bbox": [
+        220.51974487304688,
+        68.96574401855469,
+        398.8507385253906,
+        104.2657470703125
+      ],
+      "caption": "Limite di sistema del cofano del bagagliaio\ncon azionamento mediante movimento del\npiede\nIl cofano del bagagliaio con azionamento mediante movimento del piede si apre e si chiude\nsoltanto se il movimento viene eseguito nel modo descritto. In tal modo si evita che il cofano del\nbagagliaio si apra o chiuda quando il sistema riconosce movimenti simili, per esempio quando si\npassa tra il retro della vettura e la porta del garage. In alcune situazioni il sistema non funziona\ntemporaneamente o funziona solo con limitazioni. Ciò può accadere, per esempio, se:\nCon il cofano del bagagliaio completamente\naperto, la chiusura avviene in ritardo non appena\nci si allontana dalla vettura e non c'è alcuna chiave nell'area attorno al cofano del bagagliaio. Viene emesso un segnale acustico fino all'inizio della\nchiusura. Se si ritorna mentre il movimento automatico è in corso, è possibile che il cofano del bagagliaio si riapra.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\65d2596d9f9d33b3-auto-v1\\q5-p0055-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "q5",
+      "doc_title": "Audi Q5",
+      "brand": "Audi",
+      "category": "SUV",
+      "edition": "65d2596d9f9d33b3",
+      "page": 55,
+      "fig_id": "q5-p0055-f002",
+      "type": "figure",
+      "bbox": [
+        32.0157470703125,
+        228.01576232910156,
+        210.34674072265625,
+        263.3157653808594
+      ],
+      "caption": "Azionamento involontario del cofano del\nbagagliaio con azionamento mediante\nmovimento del piede\nIl cofano del bagagliaio può aprirsi/chiudersi involontariamente se si ha con sé la chiave comfort\no la chiave digitale, per esempio nei seguenti casi:\nSe, dopo aver avviato la chiusura del cofano del\nbagagliaio mediante il movimento del piede, si\npermane nelle sue immediate vicinanze, il processo di chiusura automatica ritardato si interrompe. In questo caso si sente un segnale acustico.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\65d2596d9f9d33b3-auto-v1\\q5-p0055-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "q5",
+      "doc_title": "Audi Q5",
+      "brand": "Audi",
+      "category": "SUV",
+      "edition": "65d2596d9f9d33b3",
+      "page": 55,
+      "fig_id": "q5-p0055-f003",
+      "type": "figure",
+      "bbox": [
+        220.51974487304688,
+        31.7657470703125,
+        399.3007507324219,
+        61.21574783325195
+      ],
+      "caption": "che possono causare un’apertura/chiusura involontaria.\nLimite di sistema del cofano del bagagliaio\ncon azionamento mediante movimento del\npiede\nApertura e chiusura",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\65d2596d9f9d33b3-auto-v1\\q5-p0055-f003.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

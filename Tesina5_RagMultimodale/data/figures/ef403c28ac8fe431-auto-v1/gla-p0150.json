@@ -1,0 +1,88 @@
+{
+  "doc_id": "gla",
+  "doc_title": "Mercedes GLA",
+  "brand": "Mercedes",
+  "category": "SUV",
+  "edition": "ef403c28ac8fe431",
+  "page": 150,
+  "text": "GLA - Istruzioni d'uso\n\nProtezione degli occupanti\nScopo e funzionamento del sistema di ritenuta\n\nScopo e funzionamento del sistema di ritenuta\n\nPanoramica delle situazioni di attivazione\n(sistema di ritenuta)\n\nR\nKneebag: impatto frontale\n\nR\nSidebag: impatto laterale\n\nR\nWindowbag: impatto laterale, cappottamento, impatto frontale\n\nIN PARTICOLARE, ASSICURARSI DI SODDISFARE I SEGUENTI REQUISITI \nAFFINCHÉ I COMPONENTI DEL SISTEMA DI RITENUTA POSSANO SVILUP‐\nPARE IL LORO POTENZIALE DI PROTEZIONE:\n\nLa sede di montaggio di un airbag è contrassegnata dalla dicitura AIRBAG\n(/ pagina 158).\n\nR\nAssumere una posizione di seduta corretta (/ pagina 139).\n\nOsservare le informazioni sulla modalità di intervento del sistema di ritenuta\n(/ pagina 150).\n\nR\nAllacciare correttamente la cintura di sicurezza (/ pagina 140).\n\n-\nFunzionamento della spia di avvertimento della cintura di sicurezza\n(/ pagina 142).\n\nInformazioni sulla modalità di intervento del\nsistema di ritenuta\n\n-\nFunzionamento dell'indicazione di stato delle cinture di sicurezza\ndel vano posteriore (/ pagina 143).\n\nR\nLa spia di avvertimento del sistema di ritenuta 6 non si accende dopo\nl'autotest (/ pagina 142).\n\nIl funzionamento del sistema di ritenuta è determinato dalla gravità dell'impatto e dalla specifica tipologia di incidente.\n\nR\nLe spie di controllo PASSENGER AIR BAG indicano il corretto stato dell'airbag lato passeggero anteriore (/ pagina 143).\n\nUlteriori informazioni sulla tipologia di incidente sono riportate al paragrafo\n\"Panoramica e azionamento del computer di bordo\" (/ pagina 150).\n\nA SECONDA DELLA SITUAZIONE DI ATTIVAZIONE RICONOSCIUTA I COM‐\nPONENTI DEL SISTEMA DI RITENUTA POSSONO ESSERE ATTIVATI O \nINTERVENIRE IN MODO INDIPENDENTE TRA LORO:\n\nLa determinazione delle soglie di attivazione per i componenti del sistema di\nritenuta avviene tramite la valutazione dei valori del sensore misurati in vari\npunti del veicolo. Tale processo ha scopo preventivo. L'attivazione dei componenti del sistema di ritenuta deve avvenire per tempo, nella fase iniziale dell'impatto.\n\nR\nPretensionatori: impatto frontale, tamponamento, impatto laterale, cappottamento\n\nR\nAirbag lato guida, airbag lato passeggero anteriore: impatto frontale\n\nF247 0112 06",
+  "figures": [
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 150,
+      "fig_id": "gla-p0150-f000",
+      "type": "figure",
+      "bbox": [
+        0.0,
+        0.0,
+        621.2269897460938,
+        66.8460922241211
+      ],
+      "caption": "GLA - Istruzioni d'uso\nProtezione degli occupanti\nScopo e funzionamento del sistema di ritenuta\nScopo e funzionamento del sistema di ritenuta",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0150-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 150,
+      "fig_id": "gla-p0150-f001",
+      "type": "figure",
+      "bbox": [
+        782.0,
+        18.0,
+        820.0,
+        56.0
+      ],
+      "caption": "",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0150-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 150,
+      "fig_id": "gla-p0150-f002",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        512.740478515625,
+        824.94580078125,
+        538.672119140625
+      ],
+      "caption": "La determinazione delle soglie di attivazione per i componenti del sistema di\nritenuta avviene tramite la valutazione dei valori del sensore misurati in vari\npunti del veicolo. Tale processo ha scopo preventivo. L'attivazione dei componenti del sistema di ritenuta deve avvenire per tempo, nella fase iniziale dell'impatto.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0150-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 150,
+      "fig_id": "gla-p0150-f003",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        552.7401733398438,
+        824.94580078125,
+        578.6718139648438
+      ],
+      "caption": "La determinazione delle soglie di attivazione per i componenti del sistema di\nritenuta avviene tramite la valutazione dei valori del sensore misurati in vari\npunti del veicolo. Tale processo ha scopo preventivo. L'attivazione dei componenti del sistema di ritenuta deve avvenire per tempo, nella fase iniziale dell'impatto.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0150-f003.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

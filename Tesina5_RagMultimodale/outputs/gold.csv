@@ -1,0 +1,21 @@
+qid,doc_id,page,question,gold_answer,anchor,split
+Q01,a4,30,Dove si trova il tasto per accendere o spegnere il display centrale?,"Nella console centrale, sopra la leva selettrice.",leva selettrice,dev
+Q02,serie3,30,Come si comanda il lampeggio ripetuto delle frecce?,Spostando leggermente la leva verso l’alto o verso il basso.,lampeggio ripetuto,dev
+Q03,tipo,30,Che cosa illustra la figura 35 nella sezione climatizzazione?,I comandi del climatizzatore manuale.,climatizzatore manuale,dev
+Q04,classec,30,Con quali dispositivi il pacchetto parcheggio monitora l’area circostante?,"Con telecamere e sensori a ultrasuoni, secondo l’equipaggiamento.",ultrasuoni,dev
+Q05,model3,30,Che tipo di batteria contiene il telecomando con chiave integrata?,Una batteria a bottone. Il manuale avverte del rischio di ustioni chimiche in caso di ingestione.,batteria a bottone,dev
+Q06,q5,30,Quanto devo tenere premuto il comando MMI per spegnere il display centrale e quale voce scelgo?,"Almeno due secondi, poi Spegni il display.",Spegni il display,dev
+Q07,x1,30,A quale scopo lo start/stop automatico spegne il motore quando la vettura si arresta?,Per risparmiare carburante.,carburante,dev
+Q08,500x,30,Quali ritardi di spegnimento fari posso scegliere dal menu con display riconfigurabile o Uconnect 7 pollici?,"0, 30, 60 o 90 secondi.",90 secondi,dev
+Q09,gla,30,A quali accelerazioni si riferisce la forza G mostrata nei dati del veicolo?,All’accelerazione longitudinale e trasversale.,forza G,dev
+Q10,modely,30,Quale percorso dell’app Tesla permette di aggiungere una chiave a scheda?,"Sicurezza e driver, poi Aggiungi una chiave a scheda.",Sicurezza e driver,dev
+Q11,a4,55,A quale variante si riferisce la memorizzazione dell’angolo di apertura del cofano del bagagliaio?,Alla variante Avant.,Avant,test
+Q12,serie3,85,Dove si colloca la Key Card durante la procedura descritta sul control display?,"Al centro del vano per lo smartphone, dopo averne aperto la copertura.",Key Card,test
+Q13,tipo,55,Quale funzione indica la scritta CITY e quando si spegne?,Indica l’inserimento del servosterzo elettrico Dualdrive. Si spegne premendo di nuovo il pulsante.,Dualdrive,test
+Q14,classec,85,Che cosa va controllato sulla guarnizione quando si richiude la scatola fusibili?,"Che la guarnizione del coperchio aderisca correttamente alla scatola, per evitare infiltrazioni di umidità.",guarnizione,test
+Q15,model3,55,Quali sistemi di ritenuta vengono menzionati per i sedili posteriori esterni?,"Sistemi con cinture di sicurezza oppure ISOFIX e i-Size, secondo le condizioni del manuale.",ISOFIX,test
+Q16,q5,85,Quale divieto riporta il manuale per i seggiolini rivolti all’indietro e l’airbag frontale attivo?,Non usarli mai su un sedile con airbag frontale attivato.,airbag frontale,test
+Q17,x1,55,Dove si trova la strumentazione combinata?,Dietro il volante.,volante,test
+Q18,500x,85,Quale zona del paraurti non deve essere coperta con adesivi o portabiciclette?,La zona del paraurti posteriore che ospita i sensori radar.,radar,test
+Q19,gla,55,Perché il pianale aperto del vano di carico può essere pericoloso durante la marcia?,Gli oggetti possono essere proiettati nell’abitacolo e colpire gli occupanti.,pianale,test
+Q20,modely,85,Cosa accade al touchscreen quando si apre la portiera per entrare nella vettura?,Si accende e consente di azionare i comandi.,touchscreen,test

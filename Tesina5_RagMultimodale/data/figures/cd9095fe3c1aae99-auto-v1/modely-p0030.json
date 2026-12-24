@@ -1,0 +1,69 @@
+{
+  "doc_id": "modely",
+  "doc_title": "Tesla Model Y",
+  "brand": "Tesla",
+  "category": "SUV",
+  "edition": "cd9095fe3c1aae99",
+  "page": 30,
+  "text": "Chiavi\n\nNOTA: L'abbinamento di una chiave con l'app mobile è \nsupportato dalla versione 4.29.0 dell'app mobile Tesla sui \nveicoli con versione software 2022.40 o successiva.\n\n1. Mentre si è all'interno del veicolo o nelle sue vicinanze, \naprire l'app mobile Tesla sullo smartphone.\n\n2. Nell'app mobile, toccare Sicurezza e driver, quindi \nAggiungi una chiave a scheda.\n\n3. Eseguire una scansione della nuova chiave a scheda o \ndella nuova chiave sui lettori di schede posizionati sui \ncaricabatterie per telefono wireless.\n\nNOTA: Per aggiungere una chiave, assicurarsi che sia a \ntemperatura ambiente. L'abbinamento non riesce se la \nchiave è molto fredda.\n\n4. Quando la chiave è stata correttamente abbinata, l'app \nmobile mostra un messaggio di conferma. Toccare Fatto \nnell'app mobile e rimuovere la chiave a scheda o la chiave \ndal lettore.\n\n2. Rimuovere la batteria sganciandola dai fermi.\n\nAl termine della procedura, nell'elenco delle chiavi \nvisualizzato sul touchscreen del veicolo sarà inclusa la nuova \nchiave. Toccare l'icona a matita associata per personalizzare \nil nome della chiave.\n\nEliminazione delle chiavi\n\nSe non si desidera più avere accesso alla Model Y con \nuna determinata chiave (ad esempio, in caso di smarrimento \ndel telefono o di una chiave a scheda, ecc.), attenersi alla \nprocedura seguente per eliminarla.\n\n1. Sul touchscreen, toccare Comandi > Blocchi.\n\n2. Nell'elenco delle chiavi, trovare la chiave da eliminare e \ntoccare l'icona del cestino associata.\n\n3. Quando richiesto, eseguire una scansione di una chiave \nautenticata sul lettore per confermare l'eliminazione. Al \ntermine, la chiave eliminata non comparirà più nell'elenco.\n\n3. Cercando di non toccare le superfici piatte della batteria, \ninserire la batteria nuova (tipo CR2032) con il lato \"+\" \nrivolto verso l'alto.\n\nNOTA: Model Y richiede sempre almeno una chiave o chiave \na scheda autenticata. Se nell'elenco rimane solo una chiave a \nscheda, non è possibile eliminarla.\n\nNOTA: Pulire la batteria prima di inserirla ed evitare di \ntoccarne le superfici piatte. Le impronte delle dita sulle \nsuperfici piatte della batteria possono ridurne la durata.\n\nSostituzione della batteria della chiave\n\nNOTA: Le batterie CR2032 sono reperibili presso qualsiasi \nnegozio che venda batterie.\n\nIn condizioni di utilizzo normale, la chiave opzionale è \nprovvista di una batteria della durata massima di un anno, a \nseconda del tipo di chiave e delle impostazioni selezionate \nper il veicolo. Quando la batteria è quasi scarica, sul \ntouchscreen viene visualizzato un messaggio.\n\n4. Tenendo il coperchio inferiore inclinato, allineare le \nlinguette sul coperchio ai fori asolati corrispondenti sulla \nchiave, quindi premere con decisione il coperchio finché \nla chiave non scatta in posizione.\n\n5. Verificare che la chiave funzioni bloccando e sbloccando \nla Model Y.\n\nPer sostituire la batteria della chiave:\n\n1. Posizionare la chiave con i pulsanti rivolti verso il basso su \nuna superficie morbida e sganciare il coperchio inferiore \nutilizzando un piccolo utensile a lama piatta.\n\n28\nMODEL Y Manuale d'uso",
+  "figures": [
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 30,
+      "fig_id": "modely-p0030-f000",
+      "type": "figure",
+      "bbox": [
+        315.5,
+        60.0,
+        560.0,
+        265.2605285644531
+      ],
+      "caption": "2. Rimuovere la batteria sganciandola dai fermi.\n4. Quando la chiave è stata correttamente abbinata, l'app \nmobile mostra un messaggio di conferma. Toccare Fatto \nnell'app mobile e rimuovere la chiave a scheda o la chiave \ndal lettore.\n1. Mentre si è all'interno del veicolo o nelle sue vicinanze, \naprire l'app mobile Tesla sullo smartphone.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0030-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 30,
+      "fig_id": "modely-p0030-f001",
+      "type": "figure",
+      "bbox": [
+        315.5,
+        286.2657165527344,
+        560.0,
+        491.5262451171875
+      ],
+      "caption": "2. Rimuovere la batteria sganciandola dai fermi.\n3. Cercando di non toccare le superfici piatte della batteria, \ninserire la batteria nuova (tipo CR2032) con il lato \"+\" \nrivolto verso l'alto.\nAl termine della procedura, nell'elenco delle chiavi \nvisualizzato sul touchscreen del veicolo sarà inclusa la nuova \nchiave. Toccare l'icona a matita associata per personalizzare \nil nome della chiave.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0030-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "modely",
+      "doc_title": "Tesla Model Y",
+      "brand": "Tesla",
+      "category": "SUV",
+      "edition": "cd9095fe3c1aae99",
+      "page": 30,
+      "fig_id": "modely-p0030-f002",
+      "type": "figure",
+      "bbox": [
+        38.5,
+        26.80000114440918,
+        64.0999984741211,
+        52.400001525878906
+      ],
+      "caption": "NOTA: L'abbinamento di una chiave con l'app mobile è \nsupportato dalla versione 4.29.0 dell'app mobile Tesla sui \nveicoli con versione software 2022.40 o successiva.\nChiavi\n1. Mentre si è all'interno del veicolo o nelle sue vicinanze, \naprire l'app mobile Tesla sullo smartphone.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\cd9095fe3c1aae99-auto-v1\\modely-p0030-f002.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

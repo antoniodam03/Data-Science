@@ -1,0 +1,164 @@
+{
+  "doc_id": "gla",
+  "doc_title": "Mercedes GLA",
+  "brand": "Mercedes",
+  "category": "SUV",
+  "edition": "ef403c28ac8fe431",
+  "page": 55,
+  "text": "GLA - Istruzioni d'uso\n\nAvviamento rapido e suggerimenti\nBagagli e carico\n\nrossa 3. Gli schienali esterni si bloccano automaticamente se non si trovano\nin posizione ribaltata.\n\n#\nSollevare il pianale del vano di carico afferrandolo dall'impugnatura 1.\n\nCHIUSURA\n\n#\nRibaltare il pianale del vano di carico verso il basso, quindi spingerlo\nverso il basso agendo sull'impugnatura 1 finché si blocca.\n\nApertura/chiusura del vano di stivaggio sotto\nil pianale del vano di carico\n\nApertura/ripiegamento del gancio a testa sferica\n\n&\nAVVERTENZA\nPericolo di lesioni causate dal pianale del vano di carico aperto\n\nSe si viaggia con il pianale del vano di carico aperto, gli oggetti possono\nessere proiettati nell'abitacolo e colpire gli occupanti. Sussiste il pericolo di lesioni, in particolare in caso di brusche frenate o improvvisi\ncambi di direzione!\n\n&\nAVVERTENZA\nPericolo di incidenti in caso di gancio a testa sferica non bloccato\n\nSe il gancio a testa sferica non è scattato in sede il rimorchio può staccarsi.\n\n#\nPrima di iniziare la marcia chiudere sempre il pianale del vano\ndi carico.\n\n#\nFar scattare sempre il gancio a testa sferica come descritto.\n\nAPERTURA\n\n&\nAVVERTENZA\nPericolo di lesioni dovuto alla fuoriuscita del gancio a testa sferica\n\nSbloccando il gancio a testa sferica o se, effettuandone la chiusura, non\nviene correttamente bloccato, il gancio fuoriesce.\n\nNell'area di apertura del gancio a testa sferica sussiste il pericolo di\nlesioni!\n\n#\nSbloccare il gancio a testa sferica solo se l'area di apertura è\npriva di ostacoli.\n\n#\nAssicurarsi sempre che il gancio a testa sferica dopo essere\nstato chiuso scatti in sede.\n\n#\nSollevare l'impugnatura 1.\n\nF247 0112 06",
+  "figures": [
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 55,
+      "fig_id": "gla-p0055-f000",
+      "type": "figure",
+      "bbox": [
+        426.44390869140625,
+        338.52899169921875,
+        783.8887939453125,
+        536.478759765625
+      ],
+      "caption": "&\nAVVERTENZA\nPericolo di lesioni dovuto alla fuoriuscita del gancio a testa sferica\nSbloccando il gancio a testa sferica o se, effettuandone la chiusura, non\nviene correttamente bloccato, il gancio fuoriesce.\nNell'area di apertura del gancio a testa sferica sussiste il pericolo di\nlesioni!",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0055-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 55,
+      "fig_id": "gla-p0055-f001",
+      "type": "figure",
+      "bbox": [
+        43.000003814697266,
+        185.61886596679688,
+        400.4448547363281,
+        336.6873779296875
+      ],
+      "caption": "&\nAVVERTENZA\nPericolo di lesioni causate dal pianale del vano di carico aperto\nSe si viaggia con il pianale del vano di carico aperto, gli oggetti possono\nessere proiettati nell'abitacolo e colpire gli occupanti. Sussiste il pericolo di lesioni, in particolare in caso di brusche frenate o improvvisi\ncambi di direzione!\n#\nPrima di iniziare la marcia chiudere sempre il pianale del vano\ndi carico.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0055-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 55,
+      "fig_id": "gla-p0055-f002",
+      "type": "figure",
+      "bbox": [
+        0.0,
+        0.0,
+        621.2269897460938,
+        66.84612274169922
+      ],
+      "caption": "GLA - Istruzioni d'uso\nAvviamento rapido e suggerimenti\nBagagli e carico\nrossa 3. Gli schienali esterni si bloccano automaticamente se non si trovano\nin posizione ribaltata.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0055-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 55,
+      "fig_id": "gla-p0055-f003",
+      "type": "figure",
+      "bbox": [
+        426.44390869140625,
+        221.77987670898438,
+        783.8887939453125,
+        332.52838134765625
+      ],
+      "caption": "&\nAVVERTENZA\nPericolo di incidenti in caso di gancio a testa sferica non bloccato\nSe il gancio a testa sferica non è scattato in sede il rimorchio può staccarsi.\n#\nFar scattare sempre il gancio a testa sferica come descritto.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0055-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 55,
+      "fig_id": "gla-p0055-f004",
+      "type": "figure",
+      "bbox": [
+        43.000003814697266,
+        367.61865234375,
+        222.89500427246094,
+        515.11865234375
+      ],
+      "caption": "#\nSollevare l'impugnatura 1.\nAPERTURA\n#\nPrima di iniziare la marcia chiudere sempre il pianale del vano\ndi carico.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0055-f004.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 55,
+      "fig_id": "gla-p0055-f005",
+      "type": "figure",
+      "bbox": [
+        782.0,
+        18.0,
+        820.0,
+        56.0
+      ],
+      "caption": "#\nSollevare il pianale del vano di carico afferrandolo dall'impugnatura 1.\n#\nRibaltare il pianale del vano di carico verso il basso, quindi spingerlo\nverso il basso agendo sull'impugnatura 1 finché si blocca.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0055-f005.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 55,
+      "fig_id": "gla-p0055-f006",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        512.740478515625,
+        824.94580078125,
+        538.672119140625
+      ],
+      "caption": "#\nAssicurarsi sempre che il gancio a testa sferica dopo essere\nstato chiuso scatti in sede.\n#\nSbloccare il gancio a testa sferica solo se l'area di apertura è\npriva di ostacoli.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0055-f006.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 55,
+      "fig_id": "gla-p0055-f007",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        552.7401733398438,
+        824.94580078125,
+        578.6718139648438
+      ],
+      "caption": "#\nAssicurarsi sempre che il gancio a testa sferica dopo essere\nstato chiuso scatti in sede.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0055-f007.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}

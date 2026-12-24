@@ -1,0 +1,202 @@
+{
+  "doc_id": "gla",
+  "doc_title": "Mercedes GLA",
+  "brand": "Mercedes",
+  "category": "SUV",
+  "edition": "ef403c28ac8fe431",
+  "page": 120,
+  "text": "GLA - Istruzioni d'uso\n\nAvvertenze generali\nDichiarazioni di conformità e avvertenze nazionali\n\nSOLO PER IL REGNO UNITO:\n\nSOLO PER LA NIGERIA:\n\nLa seguente avvertenza è valida per tutti i componenti radio del veicolo e per i\nsistemi di informazione e gli apparecchi di comunicazione integrati all'interno\ndel veicolo.\n\nCon il presente documento i costruttori dei componenti radio dichiarano che\ntutti i componenti radio montati a bordo del veicolo sono conformi ai requisiti\ndi legge vigenti. Il testo completo della dichiarazione di conformità è disponibile al seguente indirizzo Internet:\n\nCollegamento e utilizzo dei dispositivi di radiocomunicazione presenti a bordo\ndi questo veicolo sono autorizzati dalla Commissione per la comunicazione\nnigeriana.\n\nhttps://moba.i.mercedes-benz.com/markets/ece-row/baix/cars/certificates-ofconformity/en_GB/index.html\n\nSOLO PER I PAESI APPARTENENTI ALL'UNIONE ECONOMICA EUROASIA‐\nTICA:\n\nSOLO PER IL BRASILE:\n\nCon il presente documento i costruttori dei componenti radio dichiarano che\ntutti i componenti radio montati a bordo del veicolo sono conformi alle disposizioni in materia di apparecchi ricetrasmittenti. Ulteriori informazioni sono\nreperibili presso un qualsiasi punto di assistenza Mercedes-Benz.\n\nAvvertenza relativa agli impianti di radiotrasmissione presenti nel veicolo:\n\nQuesti impianti non sono protetti dai disturbi che possono risultare nocivi e\nnon devono causare disturbi nei sistemi regolarmente approvati.\n\nSOLO PER L'UCRAINA:\n\nSOLO PER LA GIAMAICA:\nTutti i componenti radio del veicolo hanno ottenuto un'omologazione del tipo\ndalla SMA.\n\nF247 0112 06",
+  "figures": [
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 120,
+      "fig_id": "gla-p0120-f000",
+      "type": "figure",
+      "bbox": [
+        0.0,
+        0.0,
+        621.2269897460938,
+        66.8460922241211
+      ],
+      "caption": "GLA - Istruzioni d'uso\nAvvertenze generali\nDichiarazioni di conformità e avvertenze nazionali\nSOLO PER IL REGNO UNITO:",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0120-f000.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 120,
+      "fig_id": "gla-p0120-f001",
+      "type": "figure",
+      "bbox": [
+        426.44390869140625,
+        112.93063354492188,
+        606.324951171875,
+        206.43063354492188
+      ],
+      "caption": "Collegamento e utilizzo dei dispositivi di radiocomunicazione presenti a bordo\ndi questo veicolo sono autorizzati dalla Commissione per la comunicazione\nnigeriana.\nSOLO PER LA NIGERIA:\nLa seguente avvertenza è valida per tutti i componenti radio del veicolo e per i\nsistemi di informazione e gli apparecchi di comunicazione integrati all'interno\ndel veicolo.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0120-f001.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 120,
+      "fig_id": "gla-p0120-f002",
+      "type": "figure",
+      "bbox": [
+        426.44390869140625,
+        300.1091613769531,
+        606.324951171875,
+        393.6091613769531
+      ],
+      "caption": "Con il presente documento i costruttori dei componenti radio dichiarano che\ntutti i componenti radio montati a bordo del veicolo sono conformi alle disposizioni in materia di apparecchi ricetrasmittenti. Ulteriori informazioni sono\nreperibili presso un qualsiasi punto di assistenza Mercedes-Benz.\nSOLO PER I PAESI APPARTENENTI ALL'UNIONE ECONOMICA EUROASIA‐\nTICA:\nCollegamento e utilizzo dei dispositivi di radiocomunicazione presenti a bordo\ndi questo veicolo sono autorizzati dalla Commissione per la comunicazione\nnigeriana.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0120-f002.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 120,
+      "fig_id": "gla-p0120-f003",
+      "type": "figure",
+      "bbox": [
+        43.0,
+        295.8898620605469,
+        92.4000015258789,
+        345.28985595703125
+      ],
+      "caption": "SOLO PER IL BRASILE:\nhttps://moba.i.mercedes-benz.com/markets/ece-row/baix/cars/certificates-ofconformity/en_GB/index.html\nCon il presente documento i costruttori dei componenti radio dichiarano che\ntutti i componenti radio montati a bordo del veicolo sono conformi ai requisiti\ndi legge vigenti. Il testo completo della dichiarazione di conformità è disponibile al seguente indirizzo Internet:",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0120-f003.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 120,
+      "fig_id": "gla-p0120-f004",
+      "type": "figure",
+      "bbox": [
+        43.0,
+        375.1677551269531,
+        81.10000610351562,
+        413.26776123046875
+      ],
+      "caption": "Avvertenza relativa agli impianti di radiotrasmissione presenti nel veicolo:\nSOLO PER IL BRASILE:\nQuesti impianti non sono protetti dai disturbi che possono risultare nocivi e\nnon devono causare disturbi nei sistemi regolarmente approvati.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0120-f004.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 120,
+      "fig_id": "gla-p0120-f005",
+      "type": "figure",
+      "bbox": [
+        426.44390869140625,
+        487.2477111816406,
+        464.5439147949219,
+        525.3477172851562
+      ],
+      "caption": "SOLO PER L'UCRAINA:\nCon il presente documento i costruttori dei componenti radio dichiarano che\ntutti i componenti radio montati a bordo del veicolo sono conformi alle disposizioni in materia di apparecchi ricetrasmittenti. Ulteriori informazioni sono\nreperibili presso un qualsiasi punto di assistenza Mercedes-Benz.\nSOLO PER LA GIAMAICA:\nTutti i componenti radio del veicolo hanno ottenuto un'omologazione del tipo\ndalla SMA.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0120-f005.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 120,
+      "fig_id": "gla-p0120-f006",
+      "type": "figure",
+      "bbox": [
+        782.0,
+        18.0,
+        820.0,
+        56.0
+      ],
+      "caption": "",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0120-f006.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 120,
+      "fig_id": "gla-p0120-f007",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        512.740478515625,
+        824.94580078125,
+        538.672119140625
+      ],
+      "caption": "Con il presente documento i costruttori dei componenti radio dichiarano che\ntutti i componenti radio montati a bordo del veicolo sono conformi alle disposizioni in materia di apparecchi ricetrasmittenti. Ulteriori informazioni sono\nreperibili presso un qualsiasi punto di assistenza Mercedes-Benz.",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0120-f007.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 120,
+      "fig_id": "gla-p0120-f008",
+      "type": "figure",
+      "bbox": [
+        799.01416015625,
+        552.7401733398438,
+        824.94580078125,
+        578.6718139648438
+      ],
+      "caption": "",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0120-f008.png",
+      "table": ""
+    },
+    {
+      "doc_id": "gla",
+      "doc_title": "Mercedes GLA",
+      "brand": "Mercedes",
+      "category": "SUV",
+      "edition": "ef403c28ac8fe431",
+      "page": 120,
+      "fig_id": "gla-p0120-f009",
+      "type": "figure",
+      "bbox": [
+        43.0,
+        112.91063690185547,
+        68.5999984741211,
+        138.51063537597656
+      ],
+      "caption": "La seguente avvertenza è valida per tutti i componenti radio del veicolo e per i\nsistemi di informazione e gli apparecchi di comunicazione integrati all'interno\ndel veicolo.\nSOLO PER IL REGNO UNITO:\nCon il presente documento i costruttori dei componenti radio dichiarano che\ntutti i componenti radio montati a bordo del veicolo sono conformi ai requisiti\ndi legge vigenti. Il testo completo della dichiarazione di conformità è disponibile al seguente indirizzo Internet:",
+      "image_path": "c:\\Users\\giuli\\OneDrive\\Desktop\\ProgettiDS\\Data-Science\\Tesina5_RagMultimodale\\data\\figures\\ef403c28ac8fe431-auto-v1\\gla-p0120-f009.png",
+      "table": ""
+    }
+  ],
+  "issues": []
+}
