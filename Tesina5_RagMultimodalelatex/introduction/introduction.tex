@@ -1,0 +1,29 @@
+\chapter*{Introduzione}
+\phantomsection
+\addcontentsline{toc}{chapter}{Introduzione}
+\markboth{Introduzione}{Introduzione}
+
+La \textbf{Retrieval-Augmented Generation} (RAG) è una tecnica che permette di integrare le capacità generative di un modello di linguaggio con le informazioni contenute in una base di conoscenza esterna. A partire da una domanda posta dall'utente, vengono ricercati i documenti o le porzioni di documento maggiormente attinenti alla richiesta. I risultati della ricerca, unitamente alla domanda, costituiscono il contesto sulla base del quale il modello genera la risposta.
+
+Si individuano pertanto due fasi principali.
+\begin{itemize}
+    \item \textbf{Recupero delle informazioni} (\textit{Retrieval}). Consiste nell'individuazione, all'interno della base di conoscenza, dei contenuti utili a rispondere alla domanda.
+    \item \textbf{Generazione della risposta} (\textit{Generation}). Il modello di linguaggio elabora le informazioni recuperate e fornisce una risposta in linguaggio naturale, indicando le fonti da cui sono state tratte le singole informazioni.
+\end{itemize}
+
+\section*{Applicazione del RAG ai manuali d'uso delle automobili}
+
+Si supponga di voler conoscere la potenza massima complessiva che può essere assorbita dalle prese a 12 V di un'automobile. Consultando i manuali dell'Audi A4 e della BMW X1 si ottengono, rispettivamente, due valori differenti, pari a 120 W e 140 W. Pur essendo la domanda la stessa, la risposta fornita per una vettura risulterebbe errata per l'altra. È quindi necessario individuare preliminarmente il manuale a cui la domanda fa riferimento.
+
+Un'ulteriore difficoltà si presenta nel momento in cui l'utente, non conoscendo il nome del componente, è in grado di identificarlo esclusivamente attraverso un'immagine. È il caso, ad esempio, di una spia del quadro strumenti. Alla domanda \emph{«Che cosa significa questa spia gialla accesa sulla mia Fiat 500X?»} si possono associare più risposte, tutte relative allo stesso modello di automobile. A consentire di discriminare tra le diverse spie è il simbolo raffigurato nell'immagine allegata alla domanda.
+
+L'obiettivo del presente progetto è stato pertanto quello di realizzare un \textbf{sistema RAG multimodale} per la consultazione dei manuali d'uso di dieci automobili. Il sistema permette di porre domande testuali, eventualmente corredate da un'immagine, e di ottenere una risposta in italiano con l'indicazione delle pagine consultate e, ove presenti e pertinenti, delle figure del manuale.
+
+Un esempio di manuale d'uso è riportato in Figura~\ref{fig:manuale}.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=.98\linewidth]{manuale_tesla_model_y_luci.png}
+\caption{Esempio di manuale d'uso della Tesla Model Y.}
+\label{fig:manuale}
+\end{figure}

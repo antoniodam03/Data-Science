@@ -1,0 +1,98 @@
+\chapter{Embedding e indicizzazione con ChromaDB}
+\label{cap:chroma}
+
+\begin{preamble}
+\emph{Una volta terminata la fase di preprocessing, si è proceduto alla rappresentazione vettoriale dei blocchi di testo e delle immagini. Il presente capitolo descrive le modalità di indicizzazione dei dati all'interno di ChromaDB e riporta i risultati di due ricerche effettuate sul manuale dell'Audi A4.}
+\end{preamble}
+
+\section{Rappresentazione vettoriale dei documenti}
+
+Per la rappresentazione dei blocchi di testo è stato utilizzato il modello multilingua \textbf{BGE-M3}. In particolare, per ciascun blocco è stato calcolato un vettore denso di 1.024 componenti, successivamente normalizzato.
+
+Per le immagini sono stati utilizzati i vettori di 512 componenti ottenuti mediante CLIP. Le rappresentazioni prodotte dai due modelli appartengono a spazi vettoriali differenti. Pertanto, per ricercare una porzione di testo, la domanda viene codificata mediante BGE-M3, mentre per ricercare una figura la stessa domanda viene codificata mediante l'encoder testuale di CLIP.
+
+\section{Creazione delle raccolte e indicizzazione in gruppi}
+
+Per il salvataggio dei vettori è stato utilizzato \textbf{ChromaDB}. In particolare, mediante la classe \texttt{PersistentClient} è stato possibile mantenere i dati nella cartella \texttt{chroma\_db} anche a seguito della chiusura del notebook.
+
+Come mostrato in Tabella \ref{tab:raccolte}, sono state utilizzate due raccolte distinte, una per i testi e una per le immagini. In entrambe è stata adottata la distanza del coseno. Per la raccolta testuale è stata considerata la versione \texttt{v3}, attivata dal codice al termine dell'indicizzazione. La precedente versione \texttt{v2} è stata mantenuta nel database ed esclusa dai conteggi.
+
+\begin{table}[H]
+\tabtesina
+\begin{tabularx}{\linewidth}{|Y|c|r|r|}
+\hline
+\testata \textbf{Raccolta} & \textbf{Modello} & \textbf{Dimensione} & \textbf{Vettori} \\ \hline
+\texttt{manuali\_testi\_bge\_m3\_layout\_v3} & BGE-M3 & 1.024 & 12.559 \\ \hline
+\texttt{manuali\_figure\_clip} & CLIP & 512 & 2.988 \\ \hline
+\end{tabularx}
+\caption{Caratteristiche delle due raccolte utilizzate per la ricerca in ChromaDB.}
+\label{tab:raccolte}
+\end{table}
+
+\subsection{Aggiornamento delle raccolte}
+
+Per evitare di ricalcolare tutti gli embedding a ogni esecuzione, a ciascun elemento è associata una firma SHA-256 basata su modello, metadati e contenuto. Se la firma cambia, ad esempio dopo una modifica al titolo di sezione o al file PNG, il relativo vettore viene aggiornato.
+
+Gli elementi nuovi o modificati vengono inseriti con \texttt{upsert()} in gruppi di 128 testi o 64 immagini. Al termine si rimuovono gli identificativi non più presenti e si verifica che il numero di elementi salvati corrisponda a quello atteso.
+
+\section{Ricerca nel manuale riconosciuto dalla domanda}
+
+La presenza di più manuali all'interno della stessa raccolta rende necessaria l'individuazione della vettura a cui la domanda si riferisce. Tale operazione è stata effettuata mediante la funzione \texttt{identifica\_auto()}, che associa a ciascuno dei dieci modelli una specifica espressione regolare ed il corrispondente identificativo del documento.
+
+La funzione permette di riconoscere anche formulazioni differenti dello stesso nome, quali \emph{A4} e \emph{A 4}. Qualora non venga riconosciuto alcun modello, ne venga individuato più di uno o la marca indicata sia incompatibile con il modello, viene richiesto di specificare una sola vettura tra quelle disponibili.
+
+\subsection{Ricerca testuale}
+
+Si consideri la domanda \emph{«Come si regola il volante dell'Audi A4?»}. Una volta individuato il manuale, vengono rimossi dalla domanda la marca, il modello e la relativa preposizione. Il testo utilizzato per la ricerca diventa pertanto \emph{«come si regola il volante»}. La restrizione al solo manuale dell'Audi A4 viene applicata mediante il campo \texttt{doc\_id}.
+
+Come mostrato in Tabella \ref{tab:audi}, i primi quattro risultati della ricerca mediante BGE-M3 fanno tutti riferimento a pagina 81 del PDF.
+
+\begin{table}[H]
+\tabtesina
+\begin{tabularx}{\linewidth}{|r|c|Y|}
+\hline
+\testata \textbf{Similarità} & \textbf{Pagina} & \textbf{Inizio del contenuto recuperato} \\ \hline
+0,732 & 81 & ATTENZIONE -- Prima di mettersi in marcia, assicurarsi che il volante sia impostato correttamente [\ldots] \\ \hline
+0,682 & 81 & freccia. Spostare il volante nella posizione desiderata. Premere completamente verso l'alto la leva [\ldots] \\ \hline
+0,680 & 81 & ATTENZIONE -- Regolare il volante solo prima di mettersi in marcia [\ldots] Premere la leva saldamente verso l'alto [\ldots] \\ \hline
+0,651 & 81 & ATTENZIONE -- Regolare il volante solo prima di mettersi in marcia: pericolo d'incidente! \\ \hline
+\end{tabularx}
+\caption{Primi quattro risultati della ricerca testuale della sezione 7.2, riprodotta sull'indice locale.}
+\label{tab:audi}
+\end{table}
+
+Il primo blocco contiene un'avvertenza relativa alla posizione del volante, mentre nel secondo sono riportate alcune delle operazioni necessarie per effettuarne la regolazione. Se si fosse considerato esclusivamente il primo risultato, si sarebbe quindi fornita al generatore una precauzione da osservare prima di mettersi in marcia, senza indicare come effettuare la regolazione richiesta.
+
+\subsection{Ricerca delle immagini}
+
+Per effettuare una prima ricerca delle immagini è stata utilizzata la richiesta \emph{«Plancia dell'Audi A4 con volante, quadro strumenti e display centrale»}. In questo caso il testo della ricerca è stato codificato mediante CLIP e confrontato con i vettori delle figure appartenenti al manuale dell'Audi A4.
+
+Come mostrato in Figura \ref{fig:logclip}, alle prime tre immagini sono stati associati valori di similarità molto vicini tra loro.
+
+\begin{figure}[H]
+\centering
+\begin{minipage}{.88\linewidth}
+\small
+\begin{verbatim}
+Candidati CLIP prima della verifica visiva
+CLIP 0.290 | Berlina - Manuale Audi A4 | PDF p. 176
+CLIP 0.288 | Berlina - Manuale Audi A4 | PDF p. 30
+CLIP 0.288 | Berlina - Manuale Audi A4 | PDF p. 13
+\end{verbatim}
+\end{minipage}
+\caption{Output della ricerca delle prime tre immagini mediante CLIP, riprodotta sull'indice locale.}
+\label{fig:logclip}
+\end{figure}
+
+Come mostrato in Figura \ref{fig:plancia}, la prima immagine rappresenta un particolare del quadro strumenti, la seconda il display centrale e solamente la terza permette di osservare contemporaneamente tutti gli elementi richiesti.
+
+\begin{figure}[H]
+\centering
+\subfloat[Quadro strumenti, pag. 176]{\includegraphics[width=.47\linewidth]{berlina_manuale_audi_a4-p176-f2.png}}\hfill
+\subfloat[Display centrale, pag. 30]{\includegraphics[width=.49\linewidth]{berlina_manuale_audi_a4-p030-f0.png}}\\[3mm]
+\subfloat[Plancia dell'Audi A4, pag. 13]{\includegraphics[width=.65\linewidth]{clip2.png}}
+\caption{Figure proposte da CLIP in ordine decrescente di similarità con la richiesta.}
+\label{fig:plancia}
+\end{figure}
+
+L'immagine della plancia, che nel confronto limitato alle sei figure del Capitolo \ref{cap:clip} era risultata la prima per la ricerca relativa al cruscotto, compare in questo caso al terzo posto. Nella seconda prova sono cambiati sia il testo della richiesta sia il numero di immagini considerate. Per la selezione delle figure da mostrare all'utente si è quindi tenuto conto anche dei paragrafi recuperati e delle relative pagine di provenienza.

@@ -1,0 +1,78 @@
+\chapter{Configurazione dell'ambiente di lavoro}
+\label{cap:configurazione}
+
+\begin{preamble}
+\emph{Il presente capitolo descrive le operazioni preliminari effettuate per la realizzazione del sistema RAG multimodale. In particolare, vengono illustrate le librerie utilizzate, l'organizzazione dei dati e la scelta dei parametri impiegati nelle successive fasi di elaborazione dei manuali.}
+\end{preamble}
+
+\section{Installazione delle dipendenze}
+
+Per lo sviluppo del progetto è stato utilizzato il linguaggio di programmazione Python. Le diverse fasi di elaborazione sono state implementate all'interno di un unico Notebook, denominato \texttt{RAG\_Multimodale.ipynb}.
+
+Inizialmente si è proceduto all'installazione delle librerie e alla verifica delle relative versioni. Quest'ultima operazione è stata effettuata mediante la funzione \texttt{version()} del modulo \texttt{importlib.metadata}, in modo da individuare le versioni dei pacchetti effettivamente disponibili nell'ambiente Python utilizzato dal notebook.
+
+Di seguito viene riportato l'output ottenuto eseguendo il controllo nell'ambiente locale del progetto, come mostrato in Figura \ref{fig:versioni}.
+
+\begin{figure}[H]
+\centering
+\begin{minipage}{.69\linewidth}
+\begin{lstlisting}[
+  basicstyle=\small\ttfamily,
+  backgroundcolor=\color{gray!15},
+  frame=single,
+  rulecolor=\color{gray!45},
+  xleftmargin=0pt,
+  xrightmargin=0pt,
+  aboveskip=0pt,
+  belowskip=0pt
+]
+langchain-core             1.9.6
+langchain-text-splitters   1.2.0
+langchain-huggingface      1.3.0
+langchain-openrouter       0.3.1
+langchain-chroma           1.2.0
+chromadb                   1.5.9
+pymupdf                    2.3
+sentence-transformers      6.3.0
+transformers               5.27.1
+torch                      2.16.0
+ragas                      0.4.3
+huggingface-hub            2.8.0
+\end{lstlisting}
+\end{minipage}
+\caption{Output del controllo delle versioni delle librerie installate nell'ambiente locale.}
+\label{fig:versioni}
+\end{figure}
+
+Per l'estrazione del testo e delle immagini dai PDF sono state impiegate le librerie \textit{PyMuPDF} e \textit{Pillow}. Per la gestione dei dati in forma tabellare, il calcolo delle statistiche descrittive e la rappresentazione grafica dei risultati sono state utilizzate, rispettivamente, \textit{Pandas}, \textit{NumPy} e \textit{Matplotlib}.
+
+\section{Organizzazione dei dati}
+
+Una volta importate le librerie, sono stati definiti i percorsi relativi alle cartelle di lavoro. In particolare, all'interno della cartella \texttt{Documentazione} i manuali sono suddivisi per categoria di automobile. A partire da questi ultimi vengono prodotte le copie dei PDF utilizzate per l'analisi e le immagini estratte dalle singole pagine.
+
+Come mostrato in Tabella \ref{tab:percorsi}, le immagini utilizzate per formulare le domande sono state mantenute separate da quelle estratte dai manuali. Tale distinzione è necessaria in quanto, qualora si indicizzasse anche l'immagine fornita dall'utente, il sistema potrebbe restituire in risposta alla domanda il ritaglio stesso.
+
+\begin{table}[H]
+\tabtesina
+\begin{tabularx}{\linewidth}{|l|Y|}
+\hline
+\testata \textbf{Percorso} & \textbf{Contenuto} \\ \hline
+\texttt{Documentazione/} & Manuali originali suddivisi nelle cartelle \texttt{Berlina} e \texttt{SUV}. \\ \hline
+\texttt{data/pdf/} & Copie dei manuali rinominate mediante un identificativo univoco. \\ \hline
+\texttt{data/figures/} & Figure estratte e descrizioni generate per un sottoinsieme delle stesse. \\ \hline
+\texttt{data/query\_images/} & Immagini allegate alle domande multimodali. \\ \hline
+\texttt{data/ground\_truth.csv} & Domande, risposte attese e riferimenti ai manuali. \\ \hline
+\texttt{chroma\_db/} & Database contenente le rappresentazioni vettoriali dei testi e delle figure. \\ \hline
+\end{tabularx}
+\caption{Organizzazione dei dati utilizzati nelle diverse fasi del progetto.}
+\label{tab:percorsi}
+\end{table}
+
+\section{Scelta dei modelli e dei parametri}
+
+Per la rappresentazione dei testi è stato scelto il modello \textbf{BGE-M3}, mentre per il confronto tra il contenuto di una domanda e le immagini dei manuali è stato utilizzato \textbf{CLIP}. Il calcolo delle rappresentazioni vettoriali, dette \textit{embedding}, viene eseguito in locale. A tale scopo viene verificata la disponibilità di CUDA e, sui dispositivi Apple, di MPS (\textit{Metal Performance Shaders}). In assenza di entrambi viene utilizzata la CPU.
+
+I parametri relativi alla suddivisione del testo e al recupero delle informazioni sono stati definiti all'inizio del notebook.
+
+È opportuno distinguere il numero di figure che possono corredare una risposta dal numero di figure descritte preventivamente dal modello. Quest'ultimo è stato limitato a quattro, in modo da contenere il numero di richieste effettuate ai servizi esterni durante la preparazione del dataset. La possibilità di ricercare le immagini mediante CLIP è stata mantenuta anche per le figure prive di descrizione.
+ 

@@ -1,0 +1,56 @@
+\chapter{Accesso a OpenRouter e Google Gemini}
+\label{cap:accesso}
+
+\begin{preamble}
+\emph{In questo capitolo vengono descritte le modalità di accesso ai servizi utilizzati per la generazione delle risposte e l'analisi delle figure. Vengono inoltre presentati i criteri impiegati per individuare, tra i modelli disponibili su OpenRouter, quelli in grado di elaborare anche le immagini.}
+\end{preamble}
+
+\section{Verifica dell'accesso ai servizi}
+
+Le operazioni di estrazione, indicizzazione e ricerca dei contenuti dei manuali vengono effettuate localmente. Per la descrizione delle figure e la generazione delle risposte si è invece fatto ricorso a modelli accessibili tramite API.
+
+Sono state previste due modalità di accesso. La prima prevede l'utilizzo di \textbf{OpenRouter}, attraverso il quale è possibile interrogare differenti modelli mediante una stessa interfaccia. La seconda consente di interrogare direttamente \textbf{Google Gemini}.
+
+Le chiavi necessarie per l'autenticazione vengono ricercate nelle variabili d'ambiente o, nel caso di esecuzione su Kaggle, nei relativi \textit{Secrets}. Per Gemini è prevista anche la lettura da un file locale. Qualora la chiave non sia disponibile, è possibile inserirla mediante la funzione \texttt{getpass()}, che ne impedisce la visualizzazione in chiaro nella cella di output.
+
+Come mostrato in Tabella \ref{tab:accesso}, la verifica dell'accesso è stata effettuata interrogando i due servizi senza inviare il contenuto dei manuali.
+
+\begin{table}[H]
+\tabtesina
+\begin{tabularx}{\linewidth}{|l|l|Y|}
+\hline
+\testata \textbf{Servizio} & \textbf{Risorsa interrogata} & \textbf{Informazioni richieste} \\ \hline
+OpenRouter & \texttt{/api/v1/key} & Tipologia di account, utilizzo, limite e disponibilità residua della chiave. \\ \hline
+Google Gemini & \texttt{/v1beta/models} & Elenco dei modelli accessibili mediante la chiave configurata. \\ \hline
+\end{tabularx}
+\caption{Richieste effettuate per verificare l'accesso a OpenRouter e Google Gemini.}
+\label{tab:accesso}
+\end{table}
+
+Il controllo della risposta HTTP consente di distinguere un problema di connessione da una richiesta per la quale il servizio ha restituito un codice diverso da 200. L'esito positivo di questa verifica è relativo all'accesso al servizio. La disponibilità del singolo modello viene verificata al momento dell'interrogazione.
+
+\section{Individuazione dei modelli gratuiti disponibili}
+
+Per individuare i modelli gratuiti è stato interrogato il catalogo di OpenRouter. Sono stati selezionati i modelli il cui identificativo termina con il suffisso \texttt{:free} e quelli per i quali il costo indicato sia per il testo in ingresso (\textit{prompt}) sia per quello generato (\textit{completion}) è pari a zero.
+
+Per ciascuno di essi è stato costruito un record del DataFrame \texttt{df\_free}. Come mostrato in Tabella \ref{tab:catalogo}, oltre all'identificativo del modello sono state considerate tre caratteristiche.
+
+\begin{table}[H]
+\tabtesina
+\begin{tabularx}{\linewidth}{|l|Y|}
+\hline
+\testata \textbf{Nome colonna} & \textbf{Descrizione} \\ \hline
+\texttt{id} & Identificativo da utilizzare per effettuare la richiesta. \\ \hline
+\texttt{contesto} & Lunghezza della finestra di contesto, espressa in token. \\ \hline
+\texttt{immagini} & Indica se tra le modalità di ingresso è presente anche l'immagine. \\ \hline
+\texttt{response\_format} & Indica se è supportato il parametro per la specifica del formato della risposta. \\ \hline
+\end{tabularx}
+\caption{Struttura del DataFrame ottenuto in seguito all'interrogazione del catalogo di OpenRouter.}
+\label{tab:catalogo}
+\end{table}
+
+La necessità di considerare la modalità di ingresso risulta evidente se si confrontano due domande relative ad uno stesso argomento. Nel caso in cui venga richiesto il significato della spia della luce retronebbia, il nome della spia è già contenuto nella domanda e la ricerca può essere effettuata a partire dal solo testo. Nel caso in cui venga allegata l'immagine della spia e venga richiesto che cosa essa indichi, il modello deve essere in grado di analizzare anche il simbolo.
+
+Per tale motivo è stato previsto l'impiego di un \textit{Vision Language Model} (VLM), ossia di un modello in grado di elaborare congiuntamente informazioni testuali e visive. In particolare, nel progetto sono stati configurati \texttt{gemini-3.5-flash-lite} e, tramite OpenRouter, \texttt{nvidia/nemotron-3.5-super-vl:free}.
+
+Il numero di modelli gratuiti restituiti dal catalogo può variare nel tempo. Inoltre, un modello presente nell'elenco potrebbe risultare momentaneamente indisponibile a causa del numero di richieste ricevute. Per questo motivo, in fase di generazione, è stata prevista la possibilità di effettuare un secondo tentativo utilizzando l'altro modello disponibile, secondo le modalità descritte nel Capitolo \ref{cap:generatore}.

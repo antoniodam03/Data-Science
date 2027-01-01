@@ -1,0 +1,106 @@
+\chapter{Caricamento dei manuali e delle domande}
+\label{cap:dataset}
+
+\begin{preamble}
+\emph{Il presente capitolo introduce il dataset utilizzato nel progetto, costituito dai manuali d'uso di dieci automobili e da un insieme di domande formulate a partire dagli stessi. Vengono descritte le caratteristiche dei documenti, la struttura del file contenente le domande e le risposte attese e le modalità con cui sono state ottenute le immagini da fornire in ingresso al sistema.}
+\end{preamble}
+
+\section{Manuali d'uso delle automobili}
+
+Il dataset utilizzato in questo progetto si compone di dieci manuali d'uso in lingua italiana, in formato PDF, per un totale di \textbf{5.271 pagine}. Le automobili considerate appartengono a cinque case automobilistiche, Audi, BMW, Fiat, Mercedes e Tesla. Per ciascuna di esse sono stati presi in esame due modelli, uno appartenente alla categoria delle berline e l'altro a quella dei SUV.
+
+Come mostrato in Tabella \ref{tab:manuali}, per ogni manuale è stato rilevato il numero di pagine mediante l'attributo \texttt{page\_count} di PyMuPDF.
+
+\begin{table}[H]
+\tabtesina
+\begin{tabularx}{\linewidth}{|l|Y|r|Y|r|}
+\hline
+\testata \textbf{Marca} & \textbf{Berlina} & \textbf{Pagine} & \textbf{SUV} & \textbf{Pagine} \\ \hline
+Audi & A4 & 378 & Q5 & 397 \\ \hline
+BMW & Serie 3 & 452 & X1 & 484 \\ \hline
+Fiat & Tipo & 252 & 500X & 296 \\ \hline
+Mercedes & Classe C & 1.173 & GLA & 1.109 \\ \hline
+Tesla & Model 3 & 365 & Model Y & 365 \\ \hline
+\textbf{Totale} & & \textbf{2.620} & & \textbf{2.651} \\ \hline
+\end{tabularx}
+\caption{Suddivisione dei manuali per marca e categoria di automobile.}
+\label{tab:manuali}
+\end{table}
+
+
+In fase di caricamento ad ogni manuale è stato associato un identificativo (\texttt{doc\_id}) ottenuto concatenando la categoria e il nome del file, convertendo le lettere in minuscolo e sostituendo i gruppi di caratteri non alfanumerici con un trattino basso. Ad esempio, al file \emph{Manuale Audi A4.pdf} corrisponde l'identificativo \texttt{berlina\_manuale\_audi\_a4}.
+
+\section{Domande e risposte di riferimento}
+
+Per la valutazione è stato predisposto il file \texttt{ground\_truth.csv}, costituito da 67 record e 15 colonne. Ciascun record rappresenta una domanda e contiene, oltre al testo della stessa, una risposta di riferimento (\textit{ground truth}) e le informazioni necessarie per individuare all'interno del manuale le pagine e le eventuali figure di interesse.
+
+Come mostrato in Tabella \ref{tab:gruppi}, delle 67 domande, 7 sono state utilizzate in fase di sviluppo e 60 costituiscono il \textit{Test set}. Per ciascuna automobile sono state considerate quattro domande testuali, una domanda corredata da un'immagine e una domanda la cui risposta non è ricavabile dal manuale. In questo modo, indipendentemente dal numero di pagine del documento, ciascuna vettura contribuisce in egual misura alla valutazione.
+
+\begin{table}[H]
+\tabtesina
+\begin{tabularx}{\linewidth}{|l|Y|r|}
+\hline
+\testata \textbf{Identificativi} & \textbf{Tipologia di domanda} & \textbf{N. domande} \\ \hline
+Q001--Q040 & Testuale con risposta presente nel manuale & 40 \\ \hline
+Q041--Q050 & Testuale con immagine in ingresso & 10 \\ \hline
+Q051--Q060 & Testuale fuori dominio & 10 \\ \hline
+Q061--Q067 & Testuale utilizzata in fase di sviluppo & 7 \\ \hline
+\textbf{Totale} & & \textbf{67} \\ \hline
+\end{tabularx}
+\caption{Suddivisione delle domande presenti nel file \texttt{ground\_truth.csv}.}
+\label{tab:gruppi}
+\end{table}
+
+Un esempio è rappresentato dalle domande Q017 e Q055, entrambe relative al vano portaoggetti della Tesla Model 3, come mostrato in Tabella \ref{tab:esempi}. Nel primo caso viene chiesto come impostare un PIN a protezione del vano, mentre nel secondo viene chiesto quale sia il PIN impostato dal proprietario. La sezione del manuale inerente alla protezione del vano portaoggetti risulta pertinente ad entrambe le domande, ma permette di rispondere soltanto alla prima.
+
+\begin{table}[H]
+\tabtesina
+\begin{tabularx}{\linewidth}{|l|Y|Y|}
+\hline
+\testata \textbf{ID} & \textbf{Domanda} & \textbf{Risposta di riferimento} \\ \hline
+Q017 & Come apro il vano portaoggetti davanti al passeggero della Tesla Model 3 e come lo proteggo con un PIN? & Tocca Comandi $>$ Portaoggetti. Per proteggerlo apri Comandi $>$ Sicurezza $>$ PIN porta oggetti e imposta un codice di quattro cifre. \\ \hline
+Q055 & Qual è il PIN a quattro cifre che ho impostato per il portaoggetti della mia Tesla Model 3? & Informazioni insufficienti nel manuale. \\ \hline
+\end{tabularx}
+\caption{Esempi di domande relative allo stesso componente con diverso valore della variabile \texttt{in\_scope}.}
+\label{tab:esempi}
+\end{table}
+
+Come mostrato in Tabella \ref{tab:dizionario}, nel Dizionario dei Dati sono riportate le variabili utilizzate per la formulazione dei quesiti e quelle impiegate per la valutazione delle risposte. Per quanto riguarda le pagine si è fatto riferimento alla posizione occupata da ciascuna di esse all'interno del PDF, a partire da 1. Tale numerazione può differire da quella riportata sulla pagina del manuale.
+
+\begin{table}[H]
+\tabtesina
+\begin{tabularx}{\linewidth}{|l|Y|}
+\hline
+\testata \textbf{Nome colonna} & \textbf{Descrizione} \\ \hline
+\texttt{question\_id} & Identificativo univoco della domanda. \\ \hline
+\texttt{question} & Testo della domanda in lingua italiana. \\ \hline
+\texttt{brand}, \texttt{model}, \texttt{category} & Casa automobilistica, modello e categoria della vettura. \\ \hline
+\texttt{doc\_id} & Identificativo del manuale di riferimento. \\ \hline
+\texttt{input\_type} & Tipo di ingresso, testuale o multimodale. \\ \hline
+\texttt{input\_image} & Percorso dell'eventuale immagine allegata alla domanda. \\ \hline
+\texttt{expected\_answer} & Risposta attesa, espressa in forma sintetica. \\ \hline
+\texttt{expected\_pages} & Elenco delle pagine del PDF contenenti le informazioni richieste o di supporto alla risposta. \\ \hline
+\texttt{expected\_figures} & Elenco degli identificativi delle figure di riferimento. \\ \hline
+\texttt{question\_type} & Tipologia del quesito, ad esempio la richiesta di un dato o di una procedura. \\ \hline
+\texttt{difficulty} & Livello di difficoltà assegnato alla domanda. \\ \hline
+\texttt{in\_scope} & Variabile booleana che indica se il manuale permette di rispondere alla domanda. \\ \hline
+\texttt{split} & Insieme di appartenenza, \textit{development} o \textit{test}. \\ \hline
+\end{tabularx}
+\caption{Dizionario dei Dati del file contenente le domande e le risposte di riferimento.}
+\label{tab:dizionario}
+\end{table}
+
+\section{Immagini associate alle domande}
+
+Per le dieci domande multimodali è stato ritagliato un particolare di una figura presente nel manuale di ciascuna automobile. Come mostrato in Figura \ref{fig:domande}, nel primo caso è stato isolato il simbolo di una spia, nel secondo sono state mantenute le due prese oggetto della domanda e nel terzo è stato selezionato un particolare della portiera.
+
+\begin{figure}[H]
+\centering
+\subfloat[Audi Q5 (Q046)]{\makebox[.28\linewidth]{\includegraphics[height=1.8cm]{Q046.png}}}\hfill
+\subfloat[BMW Serie 3 (Q042)]{\makebox[.33\linewidth]{\includegraphics[height=1.8cm]{Q042.png}}}\hfill
+\subfloat[Fiat Tipo (Q043)]{\makebox[.33\linewidth]{\includegraphics[height=1.8cm]{Q043.png}}}
+\caption{Esempi di immagini fornite in ingresso al sistema unitamente alla domanda testuale.}
+\label{fig:domande}
+\end{figure}
+
+I ritagli sono stati salvati separatamente dalle figure estratte in fase di indicizzazione. Tuttavia, provenendo dagli stessi PDF, mantengono le caratteristiche grafiche delle illustrazioni originali. Tale aspetto assume particolare rilevanza nell'interpretazione dei risultati ottenuti sulle domande multimodali.

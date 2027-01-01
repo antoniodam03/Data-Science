@@ -1,0 +1,30 @@
+\chapter{Configurazione del generatore}
+\label{cap:generatore}
+
+\begin{preamble}
+\emph{Il presente capitolo descrive la configurazione dei modelli utilizzati per rispondere alle domande dell'utente. Vengono illustrate le modalità di invio delle richieste testuali e multimodali e la gestione delle eventuali indisponibilità dei servizi.}
+\end{preamble}
+
+\section{Scelta del modello per la generazione delle risposte}
+
+I risultati ottenuti nella fase di ricerca sono costituiti da un insieme di estratti del manuale e di eventuali figure. Il compito del generatore è quello di individuare, tra le informazioni ricevute, quelle necessarie per formulare la risposta alla domanda posta dall'utente.
+
+Sono state definite due liste, \texttt{modelli\_testo} e \texttt{modelli\_visivi}, utilizzate rispettivamente per l'elaborazione dei messaggi testuali e dei messaggi contenenti immagini. Come mostrato in Tabella \ref{tab:modelli}, qualora sia configurata la chiave di Google, Gemini viene inserito in prima posizione in entrambe le liste.
+
+\begin{table}[H]
+\tabtesina
+\begin{tabularx}{\linewidth}{|Y|l|l|}
+\hline
+\testata \textbf{Operazione} & \textbf{Prima scelta} & \textbf{Seconda scelta} \\ \hline
+Generazione da estratti testuali & 	Gemini 3.5 Flash-Lite & Nemotron 3.5 Super VL \\ \hline
+Descrizione e verifica delle figure & 	Gemini 3.5 Flash-Lite & Nemotron 3.5 Super VL \\ \hline
+Risposta a domande con immagini & 	Gemini 3.5 Flash-Lite & Nemotron 3.5 Super VL \\ \hline
+\end{tabularx}
+\caption{Ordine di interrogazione dei modelli in presenza di entrambe le chiavi API. Gemini viene interrogato direttamente e Nemotron tramite OpenRouter.}
+\label{tab:modelli}
+\end{table}
+
+Per entrambi i modelli è stato impostato un valore del parametro \textit{temperature} pari a 0,1. Tale scelta è legata alla tipologia di risposte che si intende ottenere. Ad esempio, nella descrizione di una procedura è necessario mantenere invariati l'ordine delle operazioni, i tempi di attesa e le denominazioni delle voci dei menù presenti nel manuale.
+
+Per la generazione di una risposta sono stati previsti al più 2.048 token in uscita. Per la descrizione preliminare e per la verifica delle figure, che richiedono un output più breve, il limite è stato fissato a 512 token.
+

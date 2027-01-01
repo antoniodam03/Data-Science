@@ -1,0 +1,152 @@
+\chapter{Chunking dei manuali}
+\label{cap:chunking}
+
+\begin{preamble}
+\emph{In questo capitolo viene affrontato il problema della suddivisione del testo estratto dai manuali in blocchi di dimensioni contenute. A tal fine vengono confrontate tre diverse strategie di chunking. Una volta individuata la strategia da utilizzare, vengono analizzati gli effetti della rimozione degli indici, dell'accorpamento dei blocchi brevi e dell'eliminazione dei duplicati.}
+\end{preamble}
+
+La suddivisione dei documenti in porzioni di testo, dette \textit{chunk}, costituisce una fase particolarmente importante nella realizzazione di un sistema RAG. La dimensione del blocco influenza sia il contenuto dell'informazione recuperata sia la quantità di testo fornita al modello in fase di generazione.
+
+Si consideri, ad esempio, la descrizione di una procedura composta da più operazioni. Un blocco di dimensioni eccessivamente ridotte potrebbe contenere l'istruzione relativa alla pressione di un pulsante, senza specificare in quali condizioni questa debba essere effettuata. Al contrario, considerando un'intera pagina si potrebbero includere, insieme alla procedura richiesta, le istruzioni relative ad altri componenti della vettura.
+
+\section{Suddivisione del testo in token}
+
+Per misurare la lunghezza dei blocchi è stato utilizzato lo stesso \textit{tokenizer} del modello BGE-M3. Un token può rappresentare una parola, una parte di essa o un segno di punteggiatura. Di conseguenza due testi aventi lo stesso numero di caratteri possono essere costituiti da un diverso numero di token.
+
+Il tokenizer restituisce, per ciascun token, le posizioni iniziale e finale all'interno del testo originale. Tali posizioni sono state confrontate con quelle in cui si verifica un cambio di pagina, memorizzate durante la fase di estrazione. In questo modo è stato possibile risalire, per ciascun blocco, alla prima e all'ultima pagina del PDF da cui è stato estratto.
+
+Ad esempio, un blocco contenente la parte finale della descrizione della luce retronebbia e le successive informazioni sugli indicatori di direzione della Fiat Tipo ha come pagina iniziale la 25 e come pagina finale la 26. Associando il blocco alla sola pagina iniziale si perderebbe il riferimento alla pagina contenente la seconda parte del testo.
+
+\section{Confronto tra tre strategie di chunking}
+
+Il confronto è stato effettuato sul testo dei dieci manuali prima della rimozione degli indici e della pulizia dei dati. Le descrizioni delle immagini sono state escluse da questa fase, in modo da applicare le tre strategie allo stesso insieme di testi.
+
+\begin{enumerate}
+\item \textbf{Suddivisione a caratteri fissi}. Le sezioni di ciascun manuale sono state concatenate e il testo ottenuto è stato suddiviso in blocchi di 1.000 caratteri, con una sovrapposizione di 100 caratteri tra due blocchi consecutivi.
+\item \textbf{Suddivisione per sezioni e token}. Ciascuna sezione è stata elaborata separatamente, fissando la dimensione massima del blocco a 384 token. Nell'ultimo quarto del blocco viene ricercata la fine di una frase o di un paragrafo. Il blocco successivo riprende gli ultimi 64 token del precedente.
+\item \textbf{Suddivisione ricorsiva per sezione}. Per mantenere integri i paragrafi si è utilizzata la classe \texttt{RecursiveCharacter\allowbreak TextSplitter} di LangChain. Qualora un paragrafo superi il limite imposto, la suddivisione viene effettuata considerando progressivamente le righe, le frasi, le parole ed infine i singoli caratteri. La sovrapposizione impostata è pari a 64 token. Quella effettiva può risultare inferiore, in quanto dipende dalla lunghezza delle porzioni di testo mantenute intere.
+\end{enumerate}
+
+Per ciascuna strategia sono stati calcolati il numero di blocchi ottenuti, il numero medio di token per blocco, il 95\textsuperscript{o} percentile della lunghezza, la percentuale di blocchi aventi come primo carattere una lettera minuscola e il numero di blocchi di lunghezza superiore a 384 token.
+
+Come mostrato in Tabella \ref{tab:strategie}, il numero di blocchi ottenuti con le tre strategie è molto simile. La differenza tra il numero massimo e minimo di blocchi è, infatti, di sole 62 unità.
+
+\begin{table}[H]
+\tabtesina
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{|Y|r|r|r|r|r|}
+\hline
+\testata \textbf{Strategia} & \textbf{Blocchi} & \textbf{Media} & \textbf{P95} & \textbf{Minuscola} & \textbf{Oltre 384} \\ \hline
+Caratteri fissi & 11.510 & 246,1 & 277 & 86,7\% & 263 \\ \hline
+Sezioni e token & 11.529 & 247,4 & 383 & 29,1\% & 0 \\ \hline
+\textbf{Sezioni e ricorsivo} & \textbf{11.467} & \textbf{238,5} & \textbf{382} & \textbf{3,8\%} & \textbf{0} \\ \hline
+\end{tabularx}
+\caption{Confronto delle tre strategie di chunking sui dieci manuali. La media e il 95\textsuperscript{o} percentile sono espressi in token.}
+\label{tab:strategie}
+\end{table}
+
+Una differenza più marcata si riscontra analizzando la distribuzione delle lunghezze. Come mostrato in Figura \ref{fig:chunking}, nel caso della suddivisione a caratteri fissi si osserva una concentrazione dei blocchi in corrispondenza di valori prossimi ai 250 token. Sono tuttavia presenti 263 blocchi che superano il limite di 384 token.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{confronto.pdf}
+\caption{Distribuzione percentuale dei blocchi in funzione del numero di token. Grafico riprodotto eseguendo localmente il confronto della sezione 6.1 del notebook.}
+\label{fig:chunking}
+\end{figure}
+
+Basandosi sui risultati ottenuti si è utilizzata la \textbf{suddivisione ricorsiva per sezione}. Per confrontare le prestazioni delle tre strategie in fase di ricerca sarebbe invece necessario indicizzare separatamente i blocchi ottenuti con ciascuna di esse ed effettuare le stesse interrogazioni sui tre indici.
+
+\section{Pulizia dei testi e preparazione dei documenti}
+
+\subsection{Rimozione degli indici e dei caratteri non significativi}
+
+Analizzando i blocchi ottenuti è stata riscontrata la presenza di numerose voci degli indici dei manuali. A titolo di esempio, come mostrato in Figura \ref{fig:indice}, tra i primi blocchi del manuale dell'Audi A4 contenenti la parola \emph{volante} compare un elenco di argomenti con i relativi numeri di pagina.
+
+\begin{figure}[H]
+\centering
+\begin{minipage}{.90\linewidth}
+\small\ttfamily
+Corretta posizione a sedere \dotfill{} 75\\
+Sedili anteriori \dotfill{} 75\\
+Volante \dotfill{} 79\\
+Poggiatesta \dotfill{} 79\\
+Cinture di sicurezza \dotfill{} 81\\
+Funzione memory \dotfill{} 84
+\end{minipage}
+\caption{Estratto dell'output precedente alla pulizia del manuale dell'Audi A4, pagina 4 del PDF. Sono state riallineate le voci dell'indice.}
+\label{fig:indice}
+\end{figure}
+
+Un blocco di questo tipo, pur contenendo il termine ricercato, non fornisce alcuna indicazione su come effettuare la regolazione del volante. Per individuare le pagine da escludere sono stati analizzati i segnalibri del PDF e la presenza di sequenze di punti seguite da numeri di pagina. Complessivamente sono state individuate 369 pagine di indice.
+
+La rimozione è stata effettuata prima di ripetere il chunking, separando le porzioni di testo poste a monte e a valle delle pagine escluse. Sono state inoltre eliminate le sequenze di punti residue e i caratteri appartenenti all'area ad uso privato di Unicode, frequentemente associati alle icone dei comandi. Sono stati mantenuti i numeri, le unità di misura e la distinzione tra maiuscole e minuscole.
+
+\subsection{Separazione delle avvertenze e gestione dei blocchi brevi}
+
+Una stessa sezione può contenere più avvertenze consecutive. Sono state pertanto ricercate, ad inizio di paragrafo, le diciture \emph{AVVERTENZA}, \emph{ATTENZIONE}, \emph{PERICOLO} e \emph{AVVISO}. La suddivisione è stata mantenuta qualora almeno due delle parti ottenute fossero costituite da almeno 15 token ciascuna.
+
+Per i blocchi con meno di 20 token è stata valutata l'unione con un blocco adiacente della stessa sezione, senza superare 384 token e senza duplicare le parti in comune. Quelli non unibili sono stati mantenuti: ad esempio, l'istruzione \emph{«Premere il tasto.»} a pagina 306 della BMW Serie 3 è comprensibile sotto il titolo \emph{Apertura del bracciolo centrale}.
+
+\subsection{Eliminazione dei duplicati e analisi dei risultati}
+
+Per evitare di eliminare istruzioni identiche riferite a componenti diversi, i duplicati sono stati individuati all'interno di ciascun manuale confrontando sia il percorso dei titoli sia il testo, dopo averne uniformato gli spazi.
+
+Come mostrato in Tabella \ref{tab:pulizia}, a seguito della pulizia il numero di token diminuisce, mentre il numero dei blocchi aumenta. A tale incremento contribuisce anche la separazione delle avvertenze precedentemente contenute nello stesso blocco.
+
+\begin{table}[H]
+\tabtesina
+\begin{tabularx}{\linewidth}{|Y|r|r|r|r|}
+\hline
+\testata \textbf{Fase} & \textbf{Blocchi} & \textbf{Token totali} & \textbf{Sotto 20} & \textbf{Con puntini}\\ \hline
+Prima della pulizia & 11.467 & 2.735.345 & 184 & 574\\ \hline
+Dopo la pulizia & 12.868 & 2.482.406 & 311 & 0\\ \hline
+Dopo le unioni & 12.726 & 2.481.545 & 181 & 0\\ \hline
+Dopo la deduplicazione & \textbf{12.555} & \textbf{2.467.847} & \textbf{169} & \textbf{0}\\ \hline
+\end{tabularx}
+\caption{Variazione del numero di blocchi, dei token complessivi, dei blocchi con meno di 20 token e di quelli contenenti sequenze di punti.}
+\label{tab:pulizia}
+\end{table}
+
+Il preprocessing ha prodotto \textbf{12.555 blocchi} (196,6 token in media), dopo 142 unioni e la rimozione di 171 duplicati.
+
+Con le quattro descrizioni delle figure, i documenti da inserire nella raccolta testuale di ChromaDB sono 12.559, come mostrato in Figura \ref{fig:logchunk}.
+
+\begin{figure}[H]
+\centering
+\begin{minipage}{.91\linewidth}
+\small
+\begin{verbatim}
+Unioni effettuate: 142
+Pagine di indice rilevate: 369 | Duplicati rimossi: 171
+Documenti per ChromaDB: 12559 (incluse 4 figure)
+\end{verbatim}
+\end{minipage}
+\caption{Output della fase di preparazione dei documenti, ottenuto rieseguendo in locale la sezione 6.2.}
+\label{fig:logchunk}
+\end{figure}
+
+\subsection{Distribuzione dei blocchi per manuale}
+
+La distribuzione dei blocchi per manuale è riportata in Tabella \ref{tab:blocchimodello}. La BMW Serie 3 e la BMW X1 presentano il maggior numero di blocchi (1.649 e 1.677) e le lunghezze medie più basse.
+
+\begin{table}[H]
+\tabtesina
+\begin{tabularx}{\linewidth}{|Y|r|r|r|r|}
+\hline
+\testata \textbf{Automobile} & \textbf{Blocchi} & \textbf{Token medi} & \textbf{Sotto 20} & \textbf{Su più pagine}\\ \hline
+Audi A4 & 1.041 & 230,9 & 0 & 308 \\ \hline
+BMW Serie 3 & 1.649 & 111,2 & 104 & 246 \\ \hline
+Fiat Tipo & 451 & 217,7 & 0 & 144 \\ \hline
+Mercedes Classe C & 1.548 & 289,5 & 1 & 946 \\ \hline
+Tesla Model 3 & 1.512 & 164,0 & 8 & 54 \\ \hline
+Audi Q5 & 1.197 & 227,9 & 1 & 339 \\ \hline
+BMW X1 & 1.677 & 126,3 & 47 & 286 \\ \hline
+Fiat 500X & 561 & 215,1 & 0 & 155 \\ \hline
+Mercedes GLA & 1.396 & 283,4 & 2 & 850 \\ \hline
+Tesla Model Y & 1.523 & 163,4 & 6 & 48 \\ \hline
+\textbf{Totale} & \textbf{12.555} & \textbf{196,6} & \textbf{169} & \textbf{3.376}\\ \hline
+\end{tabularx}
+\caption{Distribuzione dei blocchi testuali dopo il preprocessing, ottenuta dai metadati della raccolta attiva. Per il totale è indicata la media calcolata sui singoli blocchi.}
+\label{tab:blocchimodello}
+\end{table}
+

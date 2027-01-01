@@ -1,0 +1,138 @@
+\chapter{Estrazione del testo e delle figure con PyMuPDF}
+\label{cap:estrazione}
+
+\begin{preamble}
+\emph{Il presente capitolo descrive l'analisi preliminare effettuata sui manuali d'uso delle automobili. A partire dalle differenti modalità con cui vengono organizzati i contenuti all'interno dei PDF, vengono illustrate le problematiche riscontrate nell'estrazione del testo e delle figure e le soluzioni adottate per ricostruire l'ordine di lettura delle singole pagine.}
+\end{preamble}
+
+\section{Analisi della struttura dei documenti}
+
+Una prima analisi condotta sui manuali ha evidenziato come le informazioni relative ad un determinato componente possano essere riportate all'interno di un paragrafo, di una tabella o direttamente in una figura. A ciò si aggiunge il fatto che l'organizzazione dei contenuti all'interno della pagina varia a seconda della casa automobilistica.
+
+Come mostrato in Figura \ref{fig:tipo}, nel manuale della Fiat Tipo la prima colonna contiene le informazioni relative agli indicatori di direzione e al dispositivo \textit{Follow Me Home}, la seconda riporta due avvertenze, mentre la terza è dedicata alla plafoniera anteriore.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=.66\linewidth]{tipo_26.png}
+\caption{Organizzazione del testo su tre colonne nel manuale della Fiat Tipo (pagina 26 del PDF, corrispondente a pagina 24 del manuale).}
+\label{fig:tipo}
+\end{figure}
+
+Un'estrazione del testo che procedesse riga per riga da sinistra verso destra introdurrebbe, all'interno della descrizione degli indicatori di direzione, sia le avvertenze sulle luci diurne sia le istruzioni relative alla plafoniera. Si otterrebbe pertanto un testo in cui le singole parole sono state estratte correttamente, ma le frasi che ne derivano sono prive di significato.
+
+Una seconda problematica riguarda l'associazione tra le figure e il testo. Come mostrato in Figura \ref{fig:bmw}, nella stessa pagina del manuale della BMW Serie 3, vengono descritte le prese USB situate in tre differenti posizioni all'interno dell'abitacolo. Le caratteristiche riportate per le singole prese sono molto simili tra loro, al punto che le espressioni \emph{«Per la ricarica di dispositivi mobili»} e \emph{«Corrente di carica»} compaiono più volte nella pagina.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=.58\linewidth]{bmw_301.png}
+\caption{Disposizione delle figure e delle relative specifiche tecniche nel manuale della BMW Serie 3 (pagina 301 del PDF).}
+\label{fig:bmw}
+\end{figure}
+
+La presa situata nella parte anteriore della consolle centrale è di tipo A e fornisce una corrente massima di 1,5 A. Quelle posteriori, invece, sono di tipo C e forniscono una corrente massima di 3 A ciascuna. In assenza del titolo del paragrafo, l'informazione relativa alla corrente erogata risulterebbe difficilmente associabile alla presa a cui si riferisce. Si è quindi ritenuto opportuno mantenere, per ciascuna porzione di testo, anche il titolo della sezione di appartenenza.
+
+\section{Estrazione delle figure mediante PyMuPDF}
+
+Per l'estrazione dei dati dai PDF è stata utilizzata la libreria Python \textbf{PyMuPDF}. In una prima fase sono state individuate le regioni della pagina occupate dalle figure. Le coordinate così ottenute sono state successivamente utilizzate anche in fase di estrazione del testo, per evitare di includere all'interno di una frase eventuali scritte e numeri presenti nelle illustrazioni.
+
+In particolare, sono state considerate due tipologie di contenuti grafici.
+\begin{itemize}
+    \item \textbf{Immagini raster}. Per ciascuna immagine incorporata nel PDF è stato individuato, mediante il metodo \texttt{get\_image\_info()}, il rettangolo che la delimita (\textit{bounding box}).
+    \item \textbf{Disegni vettoriali}. Un disegno può essere costituito da un insieme di linee, curve e poligoni. I singoli tracciati, ottenuti mediante il metodo \texttt{get\_drawings()}, sono stati raggruppati tenendo conto della loro vicinanza. Sono stati presi in considerazione i raggruppamenti contenenti almeno dieci tracciati.
+\end{itemize}
+
+Le figure sono state salvate in formato PNG, Come mostrato in Figura \ref{fig:ritagli}.
+
+\begin{figure}[H]
+\centering
+\subfloat[Prese USB posteriori]{\makebox[.47\linewidth]{\includegraphics[width=.42\linewidth]{berlina_manuale_bmw_serie_3-p301-f3.png}}}\hfill
+\subfloat[Ventilazione del sedile]{\makebox[.47\linewidth]{\includegraphics[width=.38\linewidth]{berlina_manuale_mercedes_classe_c-p263-f1.png}}}
+\caption{Esempi di figure estratte dai manuali della BMW Serie 3 (pagina 301) e della Mercedes Classe C (pagina 263).}
+\label{fig:ritagli}
+\end{figure}
+
+Ad ogni figura è stato assegnato un identificativo costituito dall'identificativo del manuale, dal numero di pagina e da un progressivo all'interno della stessa. Sono state inoltre memorizzate le coordinate del rettangolo, le dimensioni dell'immagine e l'eventuale didascalia.
+
+\subsection{Individuazione delle didascalie}
+
+Per associare una didascalia ad una figura sono stati ricercati i blocchi di testo che iniziano con espressioni quali \emph{Fig.}, \emph{Figura} o \emph{Tabella}, seguite da un numero. Tra i blocchi aventi una sovrapposizione orizzontale con la figura è stato selezionato quello più vicino, entro una distanza massima di 70 punti.
+
+Come mostrato in Tabella \ref{tab:figure}, a fronte di \textbf{2.988 figure estratte}, è stato possibile associare una didascalia solamente a 390 di esse (13,05\%).
+
+\begin{table}[H]
+\tabtesina
+\begin{tabularx}{\linewidth}{|Y|r|r|r|}
+\hline
+\testata \textbf{Automobile} & \textbf{Figure estratte} & \textbf{Con didascalia} & \textbf{Senza didascalia} \\ \hline
+Audi A4 & 292 & 213 & 79 \\ \hline
+BMW Serie 3 & 318 & 0 & 318 \\ \hline
+Fiat Tipo & 201 & 3 & 198 \\ \hline
+Mercedes Classe C & 527 & 0 & 527 \\ \hline
+Tesla Model 3 & 161 & 0 & 161 \\ \hline
+Audi Q5 & 240 & 172 & 68 \\ \hline
+BMW X1 & 293 & 0 & 293 \\ \hline
+Fiat 500X & 231 & 2 & 229 \\ \hline
+Mercedes GLA & 546 & 0 & 546 \\ \hline
+Tesla Model Y & 179 & 0 & 179 \\ \hline
+\textbf{Totale} & \textbf{2.988} & \textbf{390} & \textbf{2.598} \\ \hline
+\end{tabularx}
+\caption{Numero di figure estratte per manuale e suddivisione in base alla presenza di una didascalia riconosciuta automaticamente.}
+\label{tab:figure}
+\end{table}
+
+Delle 390 didascalie riconosciute, 385 appartengono ai due manuali Audi. Una lettura di tale risultato potrebbe indurre a ritenere che le figure degli altri manuali siano prive di una descrizione.
+
+\subsection{Individuazione dell'ordine di lettura}
+
+Per individuare le colonne sono state considerate le proiezioni orizzontali delle righe di testo, escludendo da questa analisi le righe molto brevi e quelle poste nella parte superiore della pagina. La presenza di uno spazio libero tra due gruppi di righe permette di individuare una possibile separazione tra le colonne.
+
+Il riordinamento viene effettuato quando si individuano due o tre colonne, ciascuna costituita da almeno tre righe e di larghezza pari ad almeno il 16\% della pagina. Le colonne vengono lette da sinistra verso destra e, all'interno di ciascuna di esse, si procede dall'alto verso il basso, mantenendo unite le righe di uno stesso blocco.
+
+Particolare attenzione è stata posta alle tabelle. Si consideri, ad esempio, una tabella avente nella prima colonna il simbolo di una spia e nella seconda il relativo significato. Leggendo prima tutti i simboli e successivamente tutte le descrizioni si perderebbe la corrispondenza tra i due elementi. In presenza di più blocchi disposti su colonne diverse alla stessa altezza, o qualora la suddivisione in colonne risulti ambigua, viene quindi mantenuto l'ordine originario del PDF.
+
+\subsection{Identificazione dei titoli e dei paragrafi}
+
+La dimensione del carattere utilizzata per il corpo del testo è stata determinata separatamente per ciascun manuale, considerando la dimensione a cui corrisponde il maggior numero di caratteri. Sono state identificate come possibili titoli le righe di lunghezza non superiore a 160 caratteri, contenenti almeno tre lettere consecutive e con una dimensione del carattere superiore o uguale al 120\% di quella del corpo del testo.
+
+In base alla dimensione dei titoli è stata ricostruita una gerarchia di al più tre livelli. Le righe di testo appartenenti alla stessa sezione sono state quindi accorpate, ricongiungendo, ove possibile, le parole spezzate a fine riga. Per ciascuna sezione sono state memorizzate le posizioni in cui si verifica un cambio di pagina.
+
+Si consideri nuovamente l'esempio della BMW Serie 3. Le informazioni relative alle prese anteriori e posteriori appartengono alla stessa pagina e alla stessa sezione principale, \emph{Allestimento interno}. I sottotitoli \emph{Nella zona anteriore della consolle centrale} e \emph{Nella zona posteriore della consolle centrale} consentono di distinguere i due paragrafi anche una volta estratti dal PDF.
+
+\subsection{Analisi dei risultati dell'estrazione}
+
+Come mostrato in Tabella \ref{tab:colonne}, delle 5.271 pagine analizzate, 3.387 sono state riordinate su due colonne e 483 su tre colonne. Per le restanti 1.401 pagine è stato mantenuto l'ordine di lettura del PDF. In quest'ultima categoria rientrano sia le pagine ad una sola colonna sia quelle per le quali non è stato possibile individuare una separazione tra le colonne sufficientemente netta.
+
+\begin{table}[H]
+\tabtesina
+\begin{tabularx}{\linewidth}{|Y|r|r|r|r|}
+\hline
+\testata \textbf{Automobile} & \textbf{2 colonne} & \textbf{3 colonne} & \textbf{Ordine PDF} & \textbf{Sezioni} \\ \hline
+Audi A4 & 321 & 0 & 57 & 204 \\ \hline
+BMW Serie 3 & 388 & 0 & 64 & 1.434 \\ \hline
+Fiat Tipo & 22 & 131 & 99 & 88 \\ \hline
+Mercedes Classe C & 763 & 98 & 312 & 682 \\ \hline
+Tesla Model 3 & 195 & 0 & 170 & 904 \\ \hline
+Audi Q5 & 352 & 3 & 42 & 237 \\ \hline
+BMW X1 & 422 & 0 & 62 & 1.453 \\ \hline
+Fiat 500X & 23 & 157 & 116 & 98 \\ \hline
+Mercedes GLA & 702 & 94 & 313 & 657 \\ \hline
+Tesla Model Y & 199 & 0 & 166 & 905 \\ \hline
+\textbf{Totale} & \textbf{3.387} & \textbf{483} & \textbf{1.401} & \textbf{6.662} \\ \hline
+\end{tabularx}
+\caption{Numero di pagine per ordine di lettura e numero di sezioni ottenute per manuale, ricalcolati sui dieci PDF.}
+\label{tab:colonne}
+\end{table}
+
+È interessante osservare come il numero di sezioni ottenute non sia proporzionale al numero di pagine del documento. Ad esempio, dalle 452 pagine della BMW Serie 3 sono state ricavate 1.434 sezioni, mentre dalle 1.173 pagine della Mercedes Classe C ne sono state ricavate 682. Tale differenza dipende anche dalla modalità con cui vengono formattati i titoli nei singoli manuali. Una sezione individuata automaticamente può quindi contenere una singola istruzione o estendersi su più pagine.
+
+\section{Controllo visivo dei ritagli}
+
+Al fine di verificare le modalità con cui sono state estratte le figure, è stato selezionato un campione casuale di nove immagini. Come mostrato in Figura \ref{fig:campione}, in alcuni casi all'interno di una stessa illustrazione sono presenti sia una rappresentazione d'insieme sia un ingrandimento del particolare a cui si riferisce l'istruzione.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{campione.pdf}
+\caption{Controllo visivo di nove figure estratte dai manuali. Riproduzione del campionamento della sezione 4.2 del notebook con seme pari a 42.}
+\label{fig:campione}
+\end{figure}
+

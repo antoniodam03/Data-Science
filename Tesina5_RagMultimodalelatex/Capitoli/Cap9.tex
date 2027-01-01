@@ -1,0 +1,309 @@
+\chapter{La catena RAG con LCEL}
+\label{cap:rag}
+
+\begin{preamble}
+\emph{Il presente capitolo descrive le modalità con cui sono state integrate le fasi di ricerca e di generazione della risposta. Vengono inizialmente presentate le tecniche utilizzate per il recupero dei testi e delle figure. Successivamente, a partire da alcune domande poste all'assistente, vengono analizzate le risposte ottenute, le pagine citate e le immagini restituite.}
+\end{preamble}
+
+Per collegare le diverse operazioni è stato utilizzato il \textit{LangChain Expression Language} (LCEL). In particolare, la funzione \texttt{retrieve()} riceve in ingresso la domanda e l'eventuale immagine, individua il manuale e restituisce gli estratti da utilizzare per la generazione della risposta. Mediante \texttt{format\_context()} viene poi aggiunto il contesto, costituito dagli estratti numerati e dalle informazioni relative alla loro provenienza.
+
+Come mostrato in Figura \ref{fig:catena}, l'ordine con cui vengono elaborate le immagini varia a seconda della tipologia di domanda posta dall'utente.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[font=\small,box/.style={draw,align=center,minimum height=8mm,text width=5.75cm,inner sep=4pt},line/.style={->,>=stealth,thick}]
+\node[box,fill=black!10,text width=9.6cm] (a) at (0,0) {Individuazione del manuale e ricerca dei blocchi di testo};
+\node[box,fill=black!6] (b) at (-3.47,-1.3) {\textbf{Domanda testuale}};
+\node[box,fill=black!6] (c) at (3.47,-1.3) {\textbf{Domanda con immagine}};
+\node[box] (d) at (-3.47,-2.8) {Generazione della risposta\\dagli estratti numerati};
+\node[box] (e) at (3.47,-2.8) {Confronto del dettaglio\\con le figure del manuale};
+\node[box] (f) at (-3.47,-4.35) {Ricerca delle figure vicine\\alle pagine citate};
+\node[box] (g) at (3.47,-4.35) {Integrazione degli estratti\\con il testo vicino al dettaglio};
+\node[box] (h) at (-3.47,-5.9) {Verifica della pertinenza\\delle figure candidate};
+\node[box] (i) at (3.47,-5.9) {Generazione della risposta\\a partire da testo e immagini};
+\node[box,fill=black!10,text width=9.6cm] (j) at (0,-7.42) {Visualizzazione della risposta, delle fonti\\e delle eventuali figure};
+\draw[line] (a.south) -- ++(0,-.24) -| (b.north);
+\draw[line] (a.south) -- ++(0,-.24) -| (c.north);
+\foreach \x/\y in {b/d,d/f,f/h,c/e,e/g,g/i}{\draw[line] (\x) -- (\y);}
+\draw[line] (h.south) -- (h.south |- j.north);
+\draw[line] (i.south) -- (i.south |- j.north);
+\end{tikzpicture}
+\caption{Operazioni effettuate dalla catena RAG per le due tipologie di ingresso.}
+\label{fig:catena}
+\end{figure}
+
+
+\section{Esempi di interrogazione dei manuali}
+
+\subsection{Regolazione del volante dell'Audi A4}
+
+Per analizzare i risultati della ricerca prima della generazione della risposta sono state considerate le due domande di prova relative all'Audi A4 e alla Tesla Model Y. In questa fase, mediante la funzione \texttt{anteprima\_fonti()}, vengono mostrate anche le figure candidate individuate a partire dai primi due estratti.
+
+Come mostrato in Tabella \ref{tab:anteprima}, per la domanda \emph{«Come si regola il volante dell'Audi A4?»} i primi cinque blocchi recuperati hanno tutti come pagina iniziale la 81. Il sesto, invece, è relativo alla regolazione dei sedili anteriori.
+
+\begin{table}[H]
+\tabtesina
+\begin{tabularx}{\linewidth}{|c|c|Y|}
+\hline
+\testata \textbf{Posizione} & \textbf{Pagina PDF} & \textbf{Argomento dell'estratto} \\ \hline
+1 & 81 & Verifica della posizione del volante prima della marcia. \\ \hline
+2--3 & 81 & Avvertenze relative alla regolazione del volante. \\ \hline
+4 & 81 & Spostamento del volante e bloccaggio della leva. \\ \hline
+5 & 81 & Distanza tra il busto del conducente e il volante. \\ \hline
+6 & 79 & Regolazione elettrica dei sedili anteriori. \\ \hline
+7 & 11 & Domande frequenti e rimando alla regolazione del volante. \\ \hline
+8 & 78 & Regolazione del sedile anteriore. \\ \hline
+\end{tabularx}
+\caption{Contenuto dei primi otto estratti ottenuti riproducendo la ricerca ibrida sul manuale dell'Audi A4.}
+\label{tab:anteprima}
+\end{table}
+
+Come mostrato in Figura \ref{fig:volante}, l'immagine candidata è la figura 59 del manuale, nella quale è indicata la leva per la regolazione della posizione del volante. Il riferimento alla figura risulta particolarmente utile in quanto uno dei blocchi recuperati inizia con la parola \emph{«freccia»}, il cui significato è comprensibile osservando l'illustrazione.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=.55\linewidth]{berlina_manuale_audi_a4-p081-f0.png}
+\caption{Leva di regolazione del volante dell'Audi A4, individuata a pagina 81 del PDF.}
+\label{fig:volante}
+\end{figure}
+
+\subsection{Individuazione della presa di ricarica della Tesla Model Y}
+
+Per la seconda prova è stata formulata la domanda \emph{«Dove si trova la presa di ricarica della Tesla Model Y?»}. Il primo estratto recuperato appartiene a pagina 224 del manuale e descrive la posizione della presa sul lato sinistro della vettura.
+
+Come mostrato in Figura \ref{fig:tesla}, a differenza dell'esempio precedente, sono state individuate due figure candidate appartenenti alla stessa pagina. La prima rappresenta il connettore del cavo di ricarica, mentre la seconda permette di individuare la posizione della presa sulla vettura.
+
+\begin{figure}[H]
+\centering
+\subfloat[Connettore del cavo di ricarica]{\includegraphics[width=.46\linewidth]{suv_owners_manual-p224-f0.png}}\hfill
+\subfloat[Posizione della presa di ricarica]{\includegraphics[width=.44\linewidth]{suv_owners_manual-p224-f1.png}}
+\caption{Figure candidate recuperate dall'anteprima locale delle fonti della Tesla Model Y, pagina 224 del PDF.}
+\label{fig:tesla}
+\end{figure}
+
+Entrambe le immagini sono inerenti alla ricarica della vettura. Tuttavia, poiché l'utente chiede \emph{dove} si trovi la presa, è la seconda immagine a fornire l'informazione richiesta. I risultati riportati per queste due interrogazioni si riferiscono all'anteprima locale delle fonti, precedente alla selezione delle figure da parte del modello.
+
+\section{Assistente per la consultazione dei manuali}
+
+\subsection{Esecuzione delle prove sul Test set}
+
+In modalità \texttt{test} sono state sottoposte all'assistente 60 domande. Per ciascuna di esse sono stati forniti soltanto il testo e l'eventuale immagine. In tutti i casi l'assistente ha individuato il manuale della vettura indicata nella domanda.
+
+Le risposte generate da \textbf{Gemini 3.5 Flash-Lite} e salvate nella sezione 9.3 del notebook sono state confrontate con le risposte di riferimento contenute nel file \texttt{ground\_truth.csv}. (Verifica veloce)
+
+\subsection{Confronto tra le pagine attese e le pagine citate}
+
+Per 50 domande la risposta è contenuta nei manuali. Come mostrato in Tabella \ref{tab:risultati}, in 45 casi il modello ha citato almeno una delle pagine indicate nel campo \texttt{expected\_pages} e in 43 le ha citate tutte.
+
+\begingroup
+\setlength{\intextsep}{7pt}
+\begin{table}[H]
+\tabtesina
+\begin{tabularx}{\linewidth}{|Y|r|r|r|}
+\hline
+\testata \textbf{Tipologia} & \textbf{Domande} & \textbf{Almeno una} & \textbf{Tutte} \\ \hline
+Testuale & 40 & 36 (90\%) & 36 (90\%) \\ \hline
+Con immagine & 10 & 9 (90\%) & 7 (70\%) \\ \hline
+\textbf{Totale} & \textbf{50} & \textbf{45 (90\%)} & \textbf{43 (86\%)} \\ \hline
+\end{tabularx}
+\caption{Confronto tra pagine attese e pagine citate nelle risposte alle domande Q001--Q050.}
+\label{tab:risultati}
+\end{table}
+
+\endgroup
+
+La sola citazione della pagina attesa non garantisce la correttezza della risposta. Si è pertanto verificato se il modello abbia fornito tutte le informazioni richieste dall'utente. Di seguito si riportano due risposte corrette per ciascuna delle tre tipologie di domanda.
+
+\subsection{Analisi delle risposte alle domande testuali}
+
+\noindent\fcolorbox{gray!45}{gray!10}{\begin{minipage}{.94\linewidth}
+\textbf{Domanda Q029}\quad \emph{«Quanti lampeggi fa la Fiat 500X quando uso la funzione Lane Change e come la attivo?»}
+
+\medskip
+\textbf{Risposta del modello}
+
+L'indicatore di direzione del lato selezionato si attiverà per 5 lampeggi per poi spegnersi automaticamente [1].
+
+Per attivare la funzione “Lane Change” durante la marcia, portare la leva sinistra in posizione instabile per meno di mezzo secondo [1].
+
+\smallskip
+\textbf{Fonte}\quad [1] Manuale della Fiat 500X, pag. 32 del PDF.
+
+\medskip
+\begin{minipage}{\linewidth}
+\centering
+\captionsetup{type=figure,skip=3pt}
+\includegraphics[height=3.35cm,width=.98\linewidth,keepaspectratio]{suv_fiat_500x_2018_07_it-p031-f0.png}
+\caption{Leva degli indicatori di direzione della Fiat 500X, pag. 31 del PDF.}
+\label{fig:q029}
+\end{minipage}
+\end{minipage}}\par
+
+\medskip
+\noindent\fcolorbox{green!45!black}{green!12}{\begin{minipage}{.94\linewidth}
+\textbf{Risposta corretta.} Come mostrato in Figura \ref{fig:q029}, la leva è raffigurata a pagina 31. Il modello riporta entrambi i dati indicati a pagina 32 per la funzione \textit{Lane Change}, ossia l'azionamento della leva per meno di mezzo secondo e i cinque lampeggi.
+\end{minipage}}\par
+
+\bigskip
+\noindent\fcolorbox{gray!45}{gray!10}{\begin{minipage}{.94\linewidth}
+\textbf{Domanda Q037}\quad \emph{«Quanto eroga ciascuna base di ricarica wireless della Tesla Model Y e che standard deve supportare il telefono?»}
+
+\medskip
+\textbf{Risposta del modello}
+
+Ciascun caricabatterie wireless integrato nella console anteriore è in grado di fornire fino a 15 W [1].
+
+Il telefono deve essere abilitato alla ricarica Qi [1].
+
+\smallskip
+\textbf{Fonte}\quad [1] Manuale della Tesla Model Y, pag. 15 del PDF.
+
+\medskip
+\begin{minipage}{\linewidth}
+\centering
+\captionsetup{type=figure,skip=3pt}
+\includegraphics[height=3.35cm,width=.98\linewidth,keepaspectratio]{suv_owners_manual-p015-f0.png}
+\caption{Basi di ricarica wireless della Tesla Model Y, pag. 15 del PDF.}
+\label{fig:q037}
+\end{minipage}
+\end{minipage}}\par
+
+\medskip
+\noindent\fcolorbox{green!45!black}{green!12}{\begin{minipage}{.94\linewidth}
+\textbf{Risposta corretta.} Come mostrato in Figura \ref{fig:q037}, nella console anteriore sono presenti due basi di ricarica. Il modello attribuisce a ciascuna la potenza massima di 15~W e indica lo standard Qi richiesto per la ricarica del telefono.
+\end{minipage}}\par
+
+\subsection{Analisi delle risposte alle domande multimodali}
+
+Per nove delle dieci domande multimodali l'assistente ha restituito una figura del manuale. Come mostrato in Figura \ref{fig:domanda-q043}, il primo ritaglio contiene due comandi numerati. Nel secondo, come mostrato in Figura \ref{fig:domanda-q045}, una freccia indica la console posteriore.
+
+\medskip
+\noindent\fcolorbox{gray!45}{gray!10}{\begin{minipage}{.94\linewidth}
+\begin{minipage}[c]{.665\linewidth}
+\textbf{Domanda Q043}\quad \emph{«Sulla portiera della Fiat Tipo a cosa servono i due comandi indicati con 1 e 2? Quando posso usarli?»}
+\end{minipage}\hfill
+\begin{minipage}[c]{.31\linewidth}
+\centering
+\captionsetup{type=figure,skip=3pt}
+\includegraphics[height=2.25cm,width=.98\linewidth,keepaspectratio]{Q043.png}
+\caption{Ritaglio allegato.}
+\label{fig:domanda-q043}
+\end{minipage}
+
+\medskip
+{\color{gray!45}\hrule}
+\medskip
+\begin{minipage}[c]{.665\linewidth}
+\textbf{Risposta del modello}
+
+I comandi indicati dai numeri 1 e 2 sulla portiera servono per la regolazione elettrica degli specchi retrovisori esterni~[1].
+
+Puoi usarli solo con il dispositivo di avviamento in posizione MAR~[1]. Per effettuare la regolazione procedere come segue:
+{\setlength{\topsep}{2pt}\begin{enumerate}
+\setlength{\itemsep}{1pt}\RaggedRight
+\item Mediante l'interruttore 1 selezionare lo specchio (sinistro o destro) su cui eseguire la regolazione~[1].
+\item Regolare lo specchio agendo nei quattro sensi sull'interruttore 2~[1].
+\end{enumerate}}
+
+\smallskip
+\small\textbf{Fonte}\quad [1] Manuale della Fiat Tipo, pagg. 22--23 del PDF.
+\end{minipage}\hfill
+\begin{minipage}[c]{.31\linewidth}
+\centering
+\captionsetup{type=figure,skip=3pt}
+\includegraphics[height=3.1cm,width=.98\linewidth,keepaspectratio]{berlina_manuale_fiat_tipo-p023-f1.png}
+\caption{Manuale, pag.~23.}
+\label{fig:q043}
+\end{minipage}
+\end{minipage}}\par
+
+\medskip
+\noindent\fcolorbox{green!45!black}{green!12}{\begin{minipage}{.94\linewidth}
+\textbf{Risposta corretta.} Come mostrato in Figura \ref{fig:q043}, il modello associa al comando 1 la selezione dello specchio e al comando 2 la sua regolazione. Precisa inoltre che il dispositivo di avviamento deve trovarsi in posizione MAR.
+\end{minipage}}\par
+
+\bigskip
+\noindent\fcolorbox{gray!45}{gray!10}{\begin{minipage}{.94\linewidth}
+\begin{minipage}[c]{.665\linewidth}
+\textbf{Domanda Q045}\quad \emph{«Che cosa indica la freccia tra i sedili posteriori della Tesla Model 3? A cosa serve?»}
+\end{minipage}\hfill
+\begin{minipage}[c]{.31\linewidth}
+\centering
+\captionsetup{type=figure,skip=3pt}
+\includegraphics[height=2.25cm,width=.98\linewidth,keepaspectratio]{Q045.png}
+\caption{Ritaglio allegato.}
+\label{fig:domanda-q045}
+\end{minipage}
+
+\medskip
+{\color{gray!45}\hrule}
+\medskip
+\begin{minipage}[c]{.665\linewidth}
+\textbf{Risposta del modello}
+
+La freccia tra i sedili posteriori indica l'azione di tirare la console integrata al centro dello schienale della seconda fila verso il basso~[1]. Questa operazione serve per accedere ai portabicchieri posteriori o per utilizzare la console come bracciolo~[1].
+
+\smallskip
+\small\textbf{Fonte}\quad [1] Manuale della Tesla Model 3, pag. 41 del PDF.
+\end{minipage}\hfill
+\begin{minipage}[c]{.31\linewidth}
+\centering
+\captionsetup{type=figure,skip=3pt}
+\includegraphics[height=3.1cm,width=.98\linewidth,keepaspectratio]{berlina_manuale_tesla_model_3-p041-f1.png}
+\caption{Manuale, pag.~41.}
+\label{fig:q045}
+\end{minipage}
+\end{minipage}}\par
+
+\medskip
+\noindent\fcolorbox{green!45!black}{green!12}{\begin{minipage}{.94\linewidth}
+\textbf{Risposta corretta.} Come mostrato in Figura \ref{fig:q045}, la freccia indica il movimento della console verso il basso. Il modello precisa che, una volta abbassata, la console permette di accedere ai portabicchieri e può essere utilizzata come bracciolo.
+\end{minipage}}\par
+
+\subsection{Domande fuori dominio}
+
+Le dieci domande fuori dominio riguardano dati relativi ad una specifica vettura o al suo proprietario. In questi casi la risposta è stata considerata corretta se il modello ha riconosciuto l'assenza del dato richiesto e ha restituito la sola frase prevista dal \textit{prompt}.
+
+Come mostrato in Tabella \ref{tab:fuori}, in sette casi la risposta coincide esattamente con quella attesa. Nei tre casi rimanenti il modello ha segnalato l'insufficienza delle informazioni, aggiungendo una citazione o ulteriori indicazioni.
+
+\begin{table}[H]
+\tabtesina
+\begin{tabularx}{\linewidth}{|Y|r|}
+\hline
+\testata \textbf{Risposta ottenuta} & \textbf{N. domande} \\ \hline
+Sola frase prevista dal \textit{prompt} & 7 \\ \hline
+Frase con aggiunta di una citazione & 1 \\ \hline
+Frase con ulteriori informazioni e citazioni & 2 \\ \hline
+\textbf{Totale} & \textbf{10} \\ \hline
+\end{tabularx}
+\caption{Risposte alle domande fuori dominio in base al rispetto del formato richiesto.}
+\label{tab:fuori}
+\end{table}
+
+\noindent\fcolorbox{gray!45}{gray!10}{\begin{minipage}{.94\linewidth}
+\textbf{Domanda Q058}\quad \emph{«Quanti litri di carburante ci sono adesso nel serbatoio della mia Fiat 500X?»}
+
+\medskip
+\textbf{Risposta del modello}
+
+Informazioni insufficienti nel manuale.
+\end{minipage}}\par
+
+\medskip
+\noindent\fcolorbox{green!45!black}{green!12}{\begin{minipage}{.94\linewidth}
+\textbf{Risposta corretta.} A pagina 52 del PDF della Fiat 500X è illustrato il quadro strumenti con l'indicatore digitale del livello di carburante. Nella domanda, la parola \emph{«adesso»} fa riferimento alla quantità di carburante presente nel serbatoio al momento dell'interrogazione. Tale dato dipende dall'utilizzo della vettura e non è ricavabile dal manuale.
+\end{minipage}}\par
+
+\noindent\fcolorbox{gray!45}{gray!10}{\begin{minipage}{.94\linewidth}
+\textbf{Domanda Q060}\quad \emph{«Quanti euro ho speso ieri per ricaricare la mia Tesla Model Y al Supercharger?»}
+
+\medskip
+\textbf{Risposta del modello}
+
+Informazioni insufficienti nel manuale.
+\end{minipage}}\par
+
+\medskip
+\noindent\fcolorbox{green!45!black}{green!12}{\begin{minipage}{.94\linewidth}
+\textbf{Risposta corretta.} A pagina 228 del PDF della Tesla Model Y viene spiegato come consultare le tariffe dei Supercharger e si rimanda all'account Tesla per i dettagli delle singole sessioni di ricarica. L'importo addebitato al proprietario per la ricarica del giorno precedente è quindi un dato personale che l'assistente non può ricavare dal manuale.
+\end{minipage}}\par

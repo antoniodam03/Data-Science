@@ -1,0 +1,90 @@
+\chapter{Ricerca e descrizione delle figure}
+\label{cap:clip}
+
+\begin{preamble}
+\emph{Il presente capitolo descrive le modalità con cui è stata effettuata la ricerca delle immagini a partire da una domanda posta in linguaggio naturale. Viene inizialmente presentato il modello CLIP, analizzando i risultati ottenuti su un campione di figure. Successivamente viene illustrato l'impiego di un Vision Language Model per la generazione delle descrizioni delle immagini.}
+\end{preamble}
+
+\section{Rappresentazione del testo e delle immagini mediante CLIP}
+
+Dall'analisi effettuata nel capitolo precedente è emerso che, per 2.598 delle 2.988 figure estratte, non è stata individuata una didascalia attraverso la quale poter effettuare la ricerca. Si è quindi posto il problema di come individuare una determinata immagine a partire da una descrizione testuale fornita dall'utente.
+
+A tale scopo è stato utilizzato \textbf{CLIP} (\textit{Contrastive Language-Image Pre-training}). Il modello permette di rappresentare un'immagine e un testo mediante due vettori appartenenti allo stesso spazio vettoriale. In particolare, per la codifica delle immagini è stato impiegato \texttt{clip-ViT-B-32}, mentre per le domande in lingua italiana è stata utilizzata la versione multilingua dell'encoder testuale, \texttt{clip-ViT-B-32-multilingual-v1}.
+
+La classe \texttt{MultilingualCLIPEmbeddings} implementa entrambe le operazioni. Il metodo \texttt{embed\_query()} riceve in ingresso il testo della domanda, mentre \texttt{embed\_image()} carica le immagini, le converte nel formato RGB e ne calcola gli embedding. In entrambi i casi si ottiene un vettore normalizzato di 512 componenti.
+
+Indicando con $\mathbf{q}$ il vettore associato alla domanda e con $\mathbf{v}_i$ quello associato all'$i$-esima figura, la similarità del coseno è data da
+\[
+  \operatorname{sim}(\mathbf{q},\mathbf{v}_i)=
+  \frac{\mathbf{q}^{T}\mathbf{v}_i}{\|\mathbf{q}\|_2\,\|\mathbf{v}_i\|_2}.
+\]
+Essendo i vettori normalizzati, il denominatore è pari ad 1. È quindi sufficiente calcolare il prodotto scalare tra i due vettori e ordinare le figure in ordine decrescente rispetto al valore ottenuto.
+
+\section{Analisi delle similarità tra domande e figure}
+
+Per verificare il funzionamento del modello sono state considerate le prime sei immagini estratte dal manuale dell'Audi A4. Come mostrato in Figura \ref{fig:clip}, le prime due rappresentano rispettivamente il display centrale e l'abitacolo dell'automobile, mentre le restanti quattro contengono le spie del quadro strumenti.
+
+\begin{figure}[H]
+\centering
+\begin{tabular}{@{}ccc@{}}
+\includegraphics[width=.31\linewidth,height=3.35cm,keepaspectratio]{clip1.png}&
+\includegraphics[width=.31\linewidth,height=3.35cm,keepaspectratio]{clip2.png}&
+\includegraphics[width=.31\linewidth,height=3.35cm,keepaspectratio]{clip3.png}\\
+\small F1 (pag. 10)&\small F2 (pag. 13)&\small F3 (pag. 15)\\[2mm]
+\includegraphics[height=4.2cm]{clip4.png}&
+\includegraphics[height=4.2cm]{clip5.png}&
+\includegraphics[height=4.2cm]{clip6.png}\\
+\small F4 (pag. 15)&\small F5 (pag. 15)&\small F6 (pag. 16)
+\end{tabular}
+\caption{Prime sei immagini estratte dal manuale dell'Audi A4. Per semplicità gli identificativi delle figure sono stati abbreviati da F1 a F6.}
+\label{fig:clip}
+\end{figure}
+
+Per ciascuna delle quattro ricerche è stata calcolata la similarità con tutte e sei le immagini. Come mostrato in Tabella \ref{tab:clip}, si è ottenuta una matrice di dimensione $4\times6$, in cui l'elemento di posizione $(i,j)$ rappresenta la similarità tra l'$i$-esima richiesta e la $j$-esima immagine.
+
+\begin{table}[H]
+\tabtesina
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabularx}{\linewidth}{|Y|r|r|r|r|r|r|}
+\hline
+\testata \textbf{Testo della ricerca} & \textbf{F1} & \textbf{F2} & \textbf{F3} & \textbf{F4} & \textbf{F5} & \textbf{F6}\\ \hline
+Cruscotto, volante e plancia dell'auto & 0,224 & \textbf{0,273} & 0,252 & 0,237 & 0,237 & 0,245 \\ \hline
+Vano motore e apertura cofano & 0,218 & \textbf{0,251} & 0,240 & 0,232 & 0,226 & 0,220 \\ \hline
+Sedili, porte e cinture di sicurezza & 0,237 & \textbf{0,262} & 0,243 & 0,241 & 0,227 & 0,252 \\ \hline
+Tabella con icone e spie di avvertimento & 0,254 & 0,243 & 0,249 & 0,265 & 0,258 & \textbf{0,271} \\ \hline
+\end{tabularx}
+\caption{Similarità del coseno tra le quattro richieste e le sei figure, ricalcolata mediante CLIP. In grassetto è riportato il valore massimo di ciascuna riga.}
+\label{tab:clip}
+\end{table}
+
+\section{Generazione delle descrizioni mediante un VLM}
+
+Un'ulteriore modalità di rappresentazione delle figure consiste nell'associare a ciascuna di esse una descrizione testuale. A differenza della didascalia, estratta direttamente dal documento, la descrizione viene generata dal modello a partire dal contenuto dell'immagine.
+
+Per contenere il numero di chiamate alle API sono state considerate quattro figure, dando precedenza a quelle provviste di didascalia e, a parità di tale condizione, a quelle caratterizzate da un maggior numero di tracciati vettoriali. Al modello è stato richiesto di descrivere in italiano i simboli e i riferimenti leggibili utilizzando al più 100 parole e di segnalare l'eventuale presenza di immagini aventi funzione esclusivamente decorativa.
+
+Come mostrato in Figura \ref{fig:descrizione}, per la tabella estratta dal manuale dell'Audi Q5 il modello ha associato a ciascun riferimento numerico il tipo di corrente e la relativa spina.
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[c]{.43\linewidth}
+\includegraphics[width=\linewidth]{suv_audi_q5_2026_09_it-p134-f1.png}
+\end{minipage}\hfill
+\begin{minipage}[c]{.53\linewidth}
+\small\emph{La tabella «Significato» elenca quattro contrassegni identificati da numeri rossi in cerchio:}
+\begin{enumerate}
+\item Vettura: contrassegno per corrente elettrica alternata (AC) e spina di tipo 2.
+\item Stazione di ricarica: contrassegno per corrente elettrica alternata (AC) e spina di tipo 2.
+\item Vettura: contrassegno per corrente elettrica continua (DC) e spina CCS con tensione da 50 a 500 V.
+\item Vettura: contrassegno per corrente elettrica continua (DC) e spina CCS con tensione da 200 a 920 V.
+\end{enumerate}
+\end{minipage}
+\caption{Figura estratta a pagina 134 del manuale dell'Audi Q5 e relativa descrizione generata da Gemini, riportata dal file \texttt{descriptions.json}.}
+\label{fig:descrizione}
+\end{figure}
+
+\subsection{Salvataggio delle descrizioni in cache}
+
+Le descrizioni sono state generate sequenzialmente e salvate al termine di ciascuna richiesta. In particolare, all'interno del file \texttt{descriptions.json} ad ogni identificativo è stato associato il testo prodotto, mentre nel file \texttt{description\_models.json} sono stati memorizzati il modello richiesto e quello effettivamente utilizzato.
+
+Le quattro descrizioni disponibili sono relative alla pagina 33 del manuale dell'Audi A4 e alle pagine 134, 310 e 360 del manuale dell'Audi Q5. In tutti e quattro i casi è stato utilizzato Gemini e nessuna delle figure è stata classificata come decorativa. Nelle esecuzioni successive le descrizioni già presenti vengono lette dai file, evitando di effettuare nuovamente le medesime richieste.
